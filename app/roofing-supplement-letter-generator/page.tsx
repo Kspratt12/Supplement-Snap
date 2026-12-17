@@ -8,7 +8,7 @@ import { LetterClient } from "./letter-client"
 const URL = "https://supplementsnap.io/roofing-supplement-letter-generator"
 const TITLE = "Free Roofing Supplement Letter and Email Generator"
 const DESCRIPTION =
-  "Free tool: fill in the claim details and the items you documented, and get a supplement request, follow-up or reinspection request email to copy or print. No login."
+  "Free tool: fill in the claim details and the items you documented, and get a supplement request, follow-up or reinspection email to copy or print. No login."
 
 export const metadata: Metadata = {
   title: TITLE,

@@ -62,8 +62,8 @@ describe("homepage title", () => {
     const titles = [...home.matchAll(/^ {2,4}title: "([^"]+)",/gm)].map((m) => m[1]).slice(0, 3)
     expect(titles).toHaveLength(3)
     for (const t of titles) {
-      expect(t).toBe("Roofing Supplement Software for Tear-Off Damage | Supplement Snap")
-      expect(t.length).toBeLessThanOrEqual(65)
+      expect(t).toBe("Roofing Supplement Software for Tear-Offs | Supplement Snap")
+      expect(t.length).toBeLessThanOrEqual(60)
     }
   })
 })
