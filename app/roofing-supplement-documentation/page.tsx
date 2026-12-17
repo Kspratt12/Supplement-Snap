@@ -42,7 +42,7 @@ export default function SupplementDocumentationPage() {
         </h1>
 
         <p className="mt-6 text-base leading-relaxed text-zinc-600">
-          Insurance adjusters approve supplements based on the quality of the documentation they receive. A supplement request without clear evidence is likely to be denied or delayed. Understanding what adjusters expect, and capturing it during tear-off, is the key to getting supplements approved.
+          Adjusters review supplements based on the documentation they receive. A request without clear evidence is more likely to be delayed, questioned or denied. Knowing what adjusters look for, and capturing it during tear-off, gives each finding the best chance of a fair review. Approval is always the carrier&apos;s decision.
         </p>
 
         <h2 className="mt-12 text-xl font-bold text-zinc-900">What documentation adjusters expect</h2>
@@ -105,6 +105,59 @@ export default function SupplementDocumentationPage() {
         </p>
         <p className="mt-3 text-base leading-relaxed text-zinc-600">
           Mobile-friendly tools allow crews to do this from the roof without slowing down the job. The goal is to make documentation part of the tear-off workflow, not an afterthought.
+        </p>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">A photo set for each finding</h2>
+        <p className="mt-3 text-base leading-relaxed text-zinc-600">
+          One photo rarely tells the whole story. For each finding, aim for a small set that answers three questions: where is it, what is it, and how much of it is there.
+        </p>
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-zinc-600">
+          <li><strong className="text-zinc-900">Location shot:</strong> a wide photo with a landmark in frame, such as the chimney, a valley or the ridge.</li>
+          <li><strong className="text-zinc-900">Condition shot:</strong> a close-up of the damage itself, in focus and in good light.</li>
+          <li><strong className="text-zinc-900">Scale shot:</strong> a tape measure, chalk marks or a hand next to the damage, so size is clear.</li>
+          <li><strong className="text-zinc-900">Extent shot:</strong> when the damage runs along an eave or valley, a photo that shows how far it goes.</li>
+        </ul>
+        <p className="mt-4 text-base leading-relaxed text-zinc-600">
+          The{" "}
+          <Link href="/blog/roofing-photo-documentation-checklist" className="font-medium text-indigo-600 underline hover:text-indigo-500">roofing photo documentation checklist</Link>{" "}
+          has the full list of shots to take before, during and after tear-off.
+        </p>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">What a good finding description looks like</h2>
+        <p className="mt-3 text-base leading-relaxed text-zinc-600">
+          Compare two notes for the same condition:
+        </p>
+        <div className="mt-4 space-y-3">
+          <div className="rounded-xl border border-red-100 bg-red-50 p-4 text-sm leading-relaxed text-zinc-700">
+            <strong>Weak:</strong> &quot;Bad decking on front. Needs replacing.&quot;
+          </div>
+          <div className="rounded-xl border border-green-100 bg-green-50 p-4 text-sm leading-relaxed text-zinc-700">
+            <strong>Clear:</strong> &quot;Front slope, along the eave: three sheets of 7/16 OSB are soft and delaminated, found after shingle and felt removal. Photos 4 to 7. Replacement needed before new underlayment can be installed.&quot;
+          </div>
+        </div>
+        <p className="mt-4 text-base leading-relaxed text-zinc-600">
+          The clear version gives the location, the material, the quantity, when it was found and which photos show it. It describes what the crew saw without guessing at the cause. That example is fictional; write yours from your own field notes. For the full request, see{" "}
+          <Link href="/blog/how-to-write-a-roofing-supplement" className="font-medium text-indigo-600 underline hover:text-indigo-500">how to write a roofing supplement</Link>.
+        </p>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">Common documentation gaps</h2>
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-zinc-600">
+          <li>Photos that cannot be matched to a roof area or to a line on the estimate.</li>
+          <li>No quantities, so the adjuster has to guess how much material is involved.</li>
+          <li>Code items listed without checking what the local code or manufacturer actually requires.</li>
+          <li>Notes spread across texts, emails and paper, so the office rebuilds the story from memory.</li>
+          <li>A long delay between the finding and the request. See{" "}
+            <Link href="/blog/roofing-supplement-mistakes-that-delay-payment" className="font-medium text-indigo-600 underline hover:text-indigo-500">supplement mistakes that delay payment</Link>.
+          </li>
+        </ul>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">Sending it to the adjuster</h2>
+        <p className="mt-3 text-base leading-relaxed text-zinc-600">
+          Group findings by roof area, put the photos next to the finding they support, and keep the cover email short: the claim number, the address, what was found and what you are asking the adjuster to review. The{" "}
+          <Link href="/blog/roofing-supplement-email-to-adjuster" className="font-medium text-indigo-600 underline hover:text-indigo-500">supplement email to an adjuster</Link>{" "}
+          guide has wording you can adapt, and the{" "}
+          <Link href="/free-roofing-supplement-checklist" className="font-medium text-indigo-600 underline hover:text-indigo-500">free supplement checklist</Link>{" "}
+          helps you check everything is attached before you send it.
         </p>
 
         <div className="mt-16 rounded-2xl border border-zinc-200 bg-zinc-50 p-8 text-center">

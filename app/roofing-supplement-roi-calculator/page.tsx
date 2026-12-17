@@ -22,6 +22,8 @@ const FAQ = [
   { q: "What should I put for extra recovered per supplement?", a: "Use your own records, such as the average amount added after a supplement. If you do not track it, start with a low number or use the free supplement tracker." },
   { q: "Does the calculator guarantee a result?", a: "No. Carriers decide what to pay, and every job is different. It is a way to check your own assumptions." },
   { q: "Is my information saved?", a: "No. The calculation happens in your browser and nothing you enter is sent anywhere." },
+  { q: "What if I do not know my numbers?", a: "Start with the most cautious figures you can defend, then track a month of real supplements and run it again. A low estimate you trust is more useful than a high one you do not." },
+  { q: "Does it include the value of my time?", a: "Yes, if you enter hours saved and a value per hour. Leave them at zero to see the result from recovered amounts alone." },
 ]
 
 const schemas = [
@@ -66,6 +68,28 @@ export default function RoiCalculatorPage() {
           <p className="mt-2 text-sm leading-relaxed text-zinc-600">
             Extra recovered per month = supplements per month x share the software helps with x extra recovered per supplement. Time value = supplements x hours saved x the value of an hour. Net = extra recovered + time value - the monthly cost. Read the full walk-through in{" "}
             <Link href="/blog/is-roofing-supplement-software-worth-it" className="font-medium text-indigo-600 underline hover:text-indigo-800">Is roofing supplement software worth it?</Link>
+          </p>
+        </section>
+
+        <section className="mt-10">
+          <h2 className="text-xl font-bold">Choosing your numbers</h2>
+          <p className="mt-3 text-base leading-relaxed text-zinc-600">
+            The result is only as good as what you enter. A few ways to get inputs you can trust:
+          </p>
+          <ul className="mt-4 list-disc space-y-3 pl-5 text-base leading-relaxed text-zinc-600">
+            <li><strong className="text-zinc-900">Supplements per month:</strong> count the requests you actually sent in the last three months and divide by three. Busy storm months can make the average misleading, so try a slow month too.</li>
+            <li><strong className="text-zinc-900">Extra recovered per supplement:</strong> compare the original estimate with the final approved amount on a handful of recent jobs. If you do not track it, the{" "}
+              <Link href="/blog/roofing-supplement-tracker-template" className="font-medium text-indigo-600 underline hover:text-indigo-800">supplement tracker template</Link>{" "}
+              is a simple way to start.
+            </li>
+            <li><strong className="text-zinc-900">Share the software helps with:</strong> be conservative. Software helps most on findings that used to go undocumented or were sent late, not on the ones you already handle well.</li>
+            <li><strong className="text-zinc-900">Hours saved:</strong> time how long one supplement takes today, from sorting photos to sending the email, then estimate the difference.</li>
+          </ul>
+          <p className="mt-4 text-base leading-relaxed text-zinc-600">
+            Run it twice: once with numbers you are confident in and once with cautious ones. If the cautious version only breaks even, a free trial on real jobs is the better test. For a broader look at costs, see{" "}
+            <Link href="/blog/roofing-supplement-software-cost" className="font-medium text-indigo-600 underline hover:text-indigo-800">what roofing supplement software costs</Link>{" "}
+            and{" "}
+            <Link href="/blog/how-to-measure-roofing-supplement-results" className="font-medium text-indigo-600 underline hover:text-indigo-800">how to measure supplement results</Link>.
           </p>
         </section>
 
