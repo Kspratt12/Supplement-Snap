@@ -828,9 +828,9 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "best-roof-estimating-software",
-    title: "7 Best Roof Estimating Software Options in 2026 (Compared)",
-    metaTitle: "7 Best Roof Estimating Software Options (2026)",
-    metaDescription: "Seven roof estimating tools compared for 2026: Roofr, EagleView, RoofSnap, Hover, Xactimate, AccuLynx and JobNimbus. What each does and who it fits.",
+    title: "7 Best Roof Estimating Software Options in 2027 (Compared)",
+    metaTitle: "7 Best Roof Estimating Software Options (2027)",
+    metaDescription: "Seven roof estimating tools compared for 2027: Roofr, EagleView, RoofSnap, Hover, Xactimate, AccuLynx and JobNimbus. What each does and who it fits.",
     publishedDate: "2026-02-17",
     updatedDate: "2026-10-26",
     externalLinks: [
@@ -978,7 +978,7 @@ const ARTICLES: Article[] = [
   {
     slug: "roofing-software-comparison",
     title: "Roofing Software Comparison: CRM vs. Estimating vs. Supplement Tools",
-    metaTitle: "Roofing Software for Contractors Compared (2026)",
+    metaTitle: "Roofing Software for Contractors Compared (2027)",
     metaDescription: "Roofing software for contractors compared: CRM, estimating and supplement tools. What each does, when you need it, and where the gaps are.",
     publishedDate: "2026-03-03",
     externalLinks: [
@@ -994,7 +994,7 @@ const ARTICLES: Article[] = [
     sections: [
       {
         heading: "The three categories of roofing software",
-        content: "If you run a roofing company in 2026, you have more software options than ever. But most of it falls into three distinct categories, each solving a different part of your business:\n\n• CRM (Customer Relationship Management): manages your leads, appointments, follow-ups, and sales pipeline\n• Estimating software: helps you measure roofs, calculate materials, and produce quotes\n• Supplement tools: document hidden damage found during tear-off and generate insurance supplement reports\n\nEach category solves a real problem. But most roofing contractors invest heavily in one or two of these categories while completely ignoring the third, and that blind spot is costing them thousands of dollars per job.\n\nUnderstanding what each type of software actually does, where they overlap, and where the gaps are is the first step to building a tech stack that doesn't leave money on the table."
+        content: "If you run a roofing company in 2027, you have more software options than ever. But most of it falls into three distinct categories, each solving a different part of your business:\n\n• CRM (Customer Relationship Management): manages your leads, appointments, follow-ups, and sales pipeline\n• Estimating software: helps you measure roofs, calculate materials, and produce quotes\n• Supplement tools: document hidden damage found during tear-off and generate insurance supplement reports\n\nEach category solves a real problem. But most roofing contractors invest heavily in one or two of these categories while completely ignoring the third, and that blind spot is costing them thousands of dollars per job.\n\nUnderstanding what each type of software actually does, where they overlap, and where the gaps are is the first step to building a tech stack that doesn't leave money on the table."
       },
       {
         heading: "CRM software: managing leads and customers",
@@ -1194,9 +1194,9 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "best-roofing-crm",
-    title: "7 Best Roofing CRMs in 2026 (Compared by Who They Fit)",
-    metaTitle: "7 Best Roofing CRM Software Options (2026)",
-    metaDescription: "Seven roofing CRMs compared for 2026: JobNimbus, AccuLynx, Roofr, Leap, RoofLink, ServiceTitan and a general CRM. Who each fits and what to check.",
+    title: "7 Best Roofing CRMs in 2027 (Compared by Who They Fit)",
+    metaTitle: "7 Best Roofing CRM Software Options (2027)",
+    metaDescription: "Seven roofing CRMs compared for 2027: JobNimbus, AccuLynx, Roofr, Leap, RoofLink, ServiceTitan and a general CRM. Who each fits and what to check.",
     publishedDate: "2026-03-17",
     updatedDate: "2026-10-26",
     externalLinks: [
@@ -1297,8 +1297,8 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "storm-damage-roof-repair",
-    title: "Storm Damage Roof Repair: What Contractors Need to Know in 2026",
-    metaTitle: "Storm Damage Roof Repair: Contractor Guide (2026)",
+    title: "Storm Damage Roof Repair: What Contractors Need to Know in 2027",
+    metaTitle: "Storm Damage Roof Repair: Contractor Guide (2027)",
     metaDescription: "Complete guide to storm damage roof repair for contractors: identify wind, hail and debris damage, document it for insurance claims and decide what to repair.",
     publishedDate: "2026-03-20",
     externalLinks: [
@@ -1452,7 +1452,7 @@ const ARTICLES: Article[] = [
   {
     slug: "roof-inspection-report",
     title: "Roof Inspection Report: What to Include and How to Write One",
-    metaTitle: "How to Write a Roof Inspection Report (2026 Guide)",
+    metaTitle: "How to Write a Roof Inspection Report (2027 Guide)",
     metaDescription: "How to write a professional roof inspection report that supports a claim: what to document, report structure, common mistakes and software tools.",
     publishedDate: "2026-03-27",
     updatedDate: "2026-10-25",
@@ -2181,8 +2181,8 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "companycam-alternative-roofing-supplements",
-    title: "5 CompanyCam Alternatives for Roofers (2026)",
-    metaTitle: "5 CompanyCam Alternatives for Roofers (2026)",
+    title: "5 CompanyCam Alternatives for Roofers (2027)",
+    metaTitle: "5 CompanyCam Alternatives for Roofers (2027)",
     metaDescription: "Five CompanyCam alternatives for roofers: Manifold, LibreCam, Roof Report Pro, Supplement Snap and your CRM's photos. What each does and its listed cost.",
     publishedDate: "2026-10-22",
     updatedDate: "2026-10-26",
@@ -3600,8 +3600,8 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "best-roofing-supplement-software",
-    title: "Best Roofing Supplement Software (2026): 5 Types of Tools Compared",
-    metaTitle: "Best Roofing Supplement Software: 5 Types (2026)",
+    title: "Best Roofing Supplement Software (2027): 5 Types of Tools Compared",
+    metaTitle: "Best Roofing Supplement Software: 5 Types (2027)",
     metaDescription: "Compare roofing supplement software, estimating tools, photo apps and supplement services. What each does, what it costs to run and how to choose.",
     publishedDate: "2026-10-23",
     updatedDate: "2026-10-23",
@@ -4121,7 +4121,7 @@ const ARTICLES: Article[] = [
   {
     slug: "ai-roofing-supplement-tools-compared",
     title: "AI Roofing Supplement Tools Compared: What Each One Actually Does",
-    metaTitle: "AI Roofing Supplement Tools Compared (2026)",
+    metaTitle: "AI Roofing Supplement Tools Compared (2027)",
     metaDescription: "AI roofing supplement tools compared by job: estimate audits, storm CRMs and field documentation, with listed prices and gaps marked. We make Supplement Snap.",
     publishedDate: "2026-10-24",
     updatedDate: "2026-10-24",
@@ -4207,9 +4207,9 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "roofing-supplement-software-cost",
-    images: { 0: { src: "/blog/roofing-supplement-software-cost/card.png", alt: "Key points from the guide: How Much Does Roofing Supplement Software Cost? A 2026 Price Guide", width: 1200, height: 630 } },
-    title: "How Much Does Roofing Supplement Software Cost? A 2026 Price Guide",
-    metaTitle: "Roofing Supplement Software Cost: 2026 Price Guide",
+    images: { 0: { src: "/blog/roofing-supplement-software-cost/card.png", alt: "Key points from the guide: How Much Does Roofing Supplement Software Cost? A 2027 Price Guide", width: 1200, height: 630 } },
+    title: "How Much Does Roofing Supplement Software Cost? A 2027 Price Guide",
+    metaTitle: "Roofing Supplement Software Cost: 2027 Price Guide",
     metaDescription: "What roofing supplement software costs: monthly plans, per-claim credits and outsourced services, using prices companies publish. We make Supplement Snap.",
     publishedDate: "2026-10-24",
     updatedDate: "2026-10-24",
@@ -4302,8 +4302,8 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "best-app-to-document-roof-damage-for-insurance",
-    title: "5 Best Apps to Document Roof Damage for Insurance Claims (2026)",
-    metaTitle: "5 Best Apps to Document Roof Damage (2026)",
+    title: "5 Best Apps to Document Roof Damage for Insurance Claims (2027)",
+    metaTitle: "5 Best Apps to Document Roof Damage (2027)",
     metaDescription: "Roof damage documentation apps compared: CompanyCam, Manifold, LibreCam, Roof Report Pro and Supplement Snap, with listed prices. We make Supplement Snap.",
     publishedDate: "2026-10-24",
     updatedDate: "2026-10-24",
