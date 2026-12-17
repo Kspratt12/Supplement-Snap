@@ -1026,7 +1026,7 @@ const ARTICLES: Article[] = [
     slug: "xactimate-roof-estimate-supplements",
     title: "How to Build an Xactimate Roof Estimate for Insurance Supplements",
     metaTitle: "Xactimate Roof Estimates for Insurance Supplements",
-    metaDescription: "How to build an Xactimate-format roof estimate for insurance supplements: common line items, how to structure each line, price lists and the mistakes that get supplements denied.",
+    metaDescription: "How to build an Xactimate-format roof estimate for supplements: common line items, how to structure each line, price lists and mistakes that get them denied.",
     publishedDate: "2026-03-07",
     externalLinks: [
       { text: "Verisk Xactimate Official Documentation", url: "https://www.verisk.com/insurance/products/xactimate/" },
@@ -2183,7 +2183,7 @@ const ARTICLES: Article[] = [
     slug: "companycam-alternative-roofing-supplements",
     title: "5 CompanyCam Alternatives for Roofers (2026)",
     metaTitle: "5 CompanyCam Alternatives for Roofers (2026)",
-    metaDescription: "Five CompanyCam alternatives for roofers compared: Manifold, LibreCam, Roof Report Pro, Supplement Snap and your CRM's photos. What each does and costs as listed.",
+    metaDescription: "Five CompanyCam alternatives for roofers: Manifold, LibreCam, Roof Report Pro, Supplement Snap and your CRM's photos. What each does and its listed cost.",
     publishedDate: "2026-10-22",
     updatedDate: "2026-10-26",
     related: ["best-app-to-document-roof-damage-for-insurance", "best-roofing-supplement-software", "supplement-snap-vs-roof-report-pro", "roofing-photo-documentation-checklist", "roofing-software-comparison", "best-roofing-crm"],
@@ -7959,7 +7959,7 @@ const ARTICLES: Article[] = [
     images: { 0: { ...{ src: "/templates/previews/roof-repair-estimate-template-preview.jpg", alt: "First page of the free roof repair estimate template (PDF version), a blank form ready to fill in", width: 900, height: 1165 }, contain: true } },
     title: "Roof Repair Estimate Template: Free PDF, Fillable PDF and Word",
     metaTitle: "Roof Repair Estimate Template: Free PDF & Word",
-    metaDescription: "Free roof repair estimate template as a printable PDF, fillable PDF and Word file, plus what a repair estimate should say that a full replacement estimate does not.",
+    metaDescription: "Free roof repair estimate template as a printable PDF, fillable PDF and Word file, plus what a repair estimate should say that a replacement estimate does not.",
     publishedDate: "2026-10-24",
     updatedDate: "2026-10-24",
     externalLinks: [
