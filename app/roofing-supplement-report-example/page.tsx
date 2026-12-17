@@ -108,6 +108,41 @@ export default function SupplementReportExamplePage() {
           On paid plans, Supplement Snap builds a PDF report from the photos and field notes you capture during tear-off. The app drafts a description for each finding with AI. You review and correct it, and check photos, quantities and any code references, before you download the PDF or email it to the adjuster.
         </p>
 
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">How to read the example</h2>
+        <ul className="mt-4 list-disc space-y-3 pl-5 text-base leading-relaxed text-zinc-600">
+          <li><strong className="text-zinc-900">The header</strong> identifies the job: property, address and inspection date. Add the claim number and the carrier&apos;s reference in a real report, so the adjuster can match it to the file.</li>
+          <li><strong className="text-zinc-900">Each finding is one item.</strong> One condition, one roof area. Mixing the chimney flashing and the valley in one paragraph makes both harder to review.</li>
+          <li><strong className="text-zinc-900">The title names the item and the place</strong>, such as &quot;Decking: Front Slope&quot;, so the adjuster can find it on the estimate and on the photos.</li>
+          <li><strong className="text-zinc-900">The description says what was seen</strong>, how much, and when it was found. It does not argue the claim.</li>
+          <li><strong className="text-zinc-900">Code language is careful.</strong> Finding 3 says code and the manufacturer&apos;s instructions &quot;may require&quot; ice and water shield. In a real report, check the requirement for that address before you state it.</li>
+        </ul>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">Putting the photos in order</h2>
+        <p className="mt-3 text-base leading-relaxed text-zinc-600">
+          Place photos next to the finding they support, in the order an adjuster would walk the roof: a wide location shot, then the close-up, then a photo with a tape measure for scale. Label each one with the finding number. A report where photo 6 clearly belongs to finding 2 is much faster to review than a folder of unlabeled images at the end.
+        </p>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">Check before you send</h2>
+        <ol className="mt-4 list-decimal space-y-2 pl-5 text-base leading-relaxed text-zinc-600">
+          <li>Every finding has at least one photo, a roof area and a quantity.</li>
+          <li>The descriptions match your field notes. Correct anything an AI draft or a teammate got wrong.</li>
+          <li>Any code reference has been checked for the job&apos;s location.</li>
+          <li>Claim number, address and dates are correct on every page.</li>
+          <li>The cover email is short and lists what you are asking the adjuster to review. See the{" "}
+            <Link href="/blog/roofing-supplement-email-to-adjuster" className="font-medium text-indigo-600 underline hover:text-indigo-500">supplement email to an adjuster</Link>{" "}guide.
+          </li>
+        </ol>
+        <p className="mt-4 text-base leading-relaxed text-zinc-600">
+          If you are building the report by hand, the{" "}
+          <Link href="/blog/roofing-supplement-template" className="font-medium text-indigo-600 underline hover:text-indigo-500">roofing supplement template</Link>{" "}
+          and the{" "}
+          <Link href="/blog/roof-tear-off-findings-log-template" className="font-medium text-indigo-600 underline hover:text-indigo-500">tear-off findings log</Link>{" "}
+          follow the same structure. For what to capture on the roof in the first place, read{" "}
+          <Link href="/roofing-supplement-documentation" className="font-medium text-indigo-600 underline hover:text-indigo-500">roofing supplement documentation</Link>{" "}
+          and{" "}
+          <Link href="/hidden-roof-damage-tear-off" className="font-medium text-indigo-600 underline hover:text-indigo-500">hidden roof damage found during tear-off</Link>.
+        </p>
+
         <p className="mt-4 text-base leading-relaxed text-zinc-600">
           See how capture, review and sending fit together, and what each plan includes, on the <Link href="/roofing-supplement-software" className="font-medium text-indigo-600 underline hover:text-indigo-500">roofing supplement software workflow page</Link>.
         </p>

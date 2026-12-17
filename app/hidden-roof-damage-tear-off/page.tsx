@@ -42,7 +42,10 @@ export default function HiddenRoofDamagePage() {
         </h1>
 
         <p className="mt-6 text-base leading-relaxed text-zinc-600">
-          Some of the most costly roof damage is invisible until the shingles come off. During tear-off, roofing crews regularly discover conditions that were concealed beneath existing materials, damage that was not and could not be identified during the initial insurance inspection. These findings often qualify for supplement claims if properly documented.
+          Some of the most costly roof damage is invisible until the shingles come off. During tear-off, roofing crews regularly discover conditions that were concealed beneath existing materials, damage that could not be seen during the initial insurance inspection. When a finding is documented clearly, it can be added to a supplement request for the adjuster to review. Whether it is approved is the carrier&apos;s decision, but an undocumented finding usually never reaches that point.
+        </p>
+        <p className="mt-4 text-base leading-relaxed text-zinc-600">
+          This page covers the conditions crews most often uncover when the old roof comes off, how to document each one while it is still exposed, and the mistakes that make good findings hard to use later.
         </p>
 
         <h2 className="mt-12 text-xl font-bold text-zinc-900">Common discoveries during tear-off</h2>
@@ -86,7 +89,7 @@ export default function HiddenRoofDamagePage() {
               <h3 className="text-base font-semibold text-zinc-900">Missing ice and water shield</h3>
             </div>
             <p className="mt-3 text-sm leading-relaxed text-zinc-500">
-              Current building codes require ice and water shield membrane in valleys, along eaves, and around penetrations. Older roofs were often installed without it. When tear-off reveals the absence of required underlayment, the contractor must install it to bring the roof into code compliance. This is an additional cost that qualifies for supplemental coverage.
+              Many local codes and shingle manufacturers call for ice and water shield in valleys, along eaves in colder climates, and around penetrations. Older roofs were often installed without it. When tear-off shows it is missing where your local code or the manufacturer&apos;s instructions require it, installing it is an added cost you can document and include in a supplement request. Check the requirement for your jurisdiction before you cite it.
             </p>
           </div>
 
@@ -105,9 +108,64 @@ export default function HiddenRoofDamagePage() {
           </div>
         </div>
 
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">Other conditions crews find once the shingles are off</h2>
+        <ul className="mt-4 list-disc space-y-3 pl-5 text-base leading-relaxed text-zinc-600">
+          <li>
+            <strong className="text-zinc-900">More than one layer of shingles.</strong> A second or third layer adds tear-off labor and disposal weight that the original estimate may not include. Photograph the cut edge so the layers can be counted. See{" "}
+            <Link href="/blog/how-to-document-multiple-roof-layers-during-tear-off" className="font-medium text-indigo-600 underline hover:text-indigo-500">how to document multiple roof layers</Link>.
+          </li>
+          <li>
+            <strong className="text-zinc-900">Deck damage from old underlayment and fasteners.</strong> Brittle felt, rusted nails and old staples can leave decking that will not hold new fasteners well.{" "}
+            <Link href="/blog/document-deck-damage-from-old-underlayment-and-fasteners" className="font-medium text-indigo-600 underline hover:text-indigo-500">How to document deck damage from old fasteners</Link>.
+          </li>
+          <li>
+            <strong className="text-zinc-900">Rotted fascia and sub-fascia.</strong> Often found when the drip edge or gutters come off at the eaves.{" "}
+            <Link href="/blog/document-rotted-fascia-and-sub-fascia-roof-claim" className="font-medium text-indigo-600 underline hover:text-indigo-500">Documenting rotted fascia</Link>.
+          </li>
+          <li>
+            <strong className="text-zinc-900">Step flashing tucked behind siding.</strong> Replacing it can mean removing and resetting siding, which is easy to miss on the first estimate.{" "}
+            <Link href="/blog/step-flashing-behind-siding-roof-claim" className="font-medium text-indigo-600 underline hover:text-indigo-500">Step flashing behind siding</Link>.
+          </li>
+          <li>
+            <strong className="text-zinc-900">Cracked pipe boots, vents and penetrations.</strong> Boots that look fine from the ground are often split at the base.{" "}
+            <Link href="/blog/roof-flashing-vents-pipe-jacks-insurance-supplement" className="font-medium text-indigo-600 underline hover:text-indigo-500">Flashing, vents and pipe jacks on a supplement</Link>.
+          </li>
+          <li>
+            <strong className="text-zinc-900">Missing or damaged drip edge.</strong> Where it is required and was never installed, or is bent and rusted.{" "}
+            <Link href="/blog/drip-edge-roofing-supplement" className="font-medium text-indigo-600 underline hover:text-indigo-500">Drip edge on a roofing supplement</Link>.
+          </li>
+        </ul>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">How to document a hidden finding while it is exposed</h2>
+        <ol className="mt-4 list-decimal space-y-3 pl-5 text-base leading-relaxed text-zinc-600">
+          <li><strong className="text-zinc-900">Stop before it gets covered.</strong> Once new underlayment goes down, the evidence is gone. Make documentation part of the tear-off, not a task for the end of the day.</li>
+          <li><strong className="text-zinc-900">Take a wide shot first.</strong> Show where on the roof the finding is, with a ridge, chimney or eave in frame, so the adjuster can place it.</li>
+          <li><strong className="text-zinc-900">Then a close-up.</strong> Show the condition itself: the soft decking, the split boot, the corroded flashing. Add a tape measure or a hand for scale.</li>
+          <li><strong className="text-zinc-900">Measure or count.</strong> Number of sheets, linear feet of flashing, number of layers. Quantities are what turn a photo into a line item.</li>
+          <li><strong className="text-zinc-900">Write a short, factual note.</strong> What you found, where, and how much. Leave out guesses about cause unless you can support them.</li>
+          <li><strong className="text-zinc-900">Keep it with the job.</strong> File photos and notes under the project and roof area, so the office is not searching a group text later.</li>
+        </ol>
+        <p className="mt-4 text-base leading-relaxed text-zinc-600">
+          The{" "}
+          <Link href="/blog/document-rotted-roof-decking-tear-off" className="font-medium text-indigo-600 underline hover:text-indigo-500">rotted decking guide</Link>{" "}
+          walks through these steps for the most common finding, and the{" "}
+          <Link href="/blog/roofing-photo-documentation-checklist" className="font-medium text-indigo-600 underline hover:text-indigo-500">roofing photo documentation checklist</Link>{" "}
+          lists the shots to take on every job.
+        </p>
+
+        <h2 className="mt-12 text-xl font-bold text-zinc-900">Mistakes that make good findings hard to use</h2>
+        <ul className="mt-4 list-disc space-y-2 pl-5 text-base leading-relaxed text-zinc-600">
+          <li>Close-ups with no wide shot, so nobody can tell where on the roof the damage was.</li>
+          <li>No quantity: &quot;bad decking&quot; instead of &quot;three sheets along the front eave.&quot;</li>
+          <li>Photos taken after new material is already down, or not taken at all.</li>
+          <li>Notes that overstate the cause or cite a code requirement nobody checked.</li>
+          <li>Findings sent days later, after the crew has moved on and details are forgotten.</li>
+        </ul>
+
         <h2 className="mt-12 text-xl font-bold text-zinc-900">Why documenting these conditions matters</h2>
         <p className="mt-3 text-base leading-relaxed text-zinc-600">
-          Every hidden condition discovered during tear-off is a potential supplement item, but only if the contractor documents it with clear photos, a description of the damage, and the location on the roof. Without documentation, the damage goes unreported, the supplement is never filed, and the contractor covers the cost out of pocket.
+          Every hidden condition discovered during tear-off is a potential supplement item, but only if the contractor documents it with clear photos, a description of the damage, and the location on the roof. Without documentation, the damage often goes unreported, no supplement is filed for it, and the contractor may end up covering the cost. For what happens after you send it, see{" "}
+          <Link href="/how-roofing-supplements-work" className="font-medium text-indigo-600 underline hover:text-indigo-500">how roofing supplements work</Link>.
         </p>
         <p className="mt-3 text-base leading-relaxed text-zinc-600">
           The best time to capture this evidence is the moment the damage is exposed, before the new materials go down and the evidence is covered again.
