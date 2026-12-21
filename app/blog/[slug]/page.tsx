@@ -271,18 +271,18 @@ function ComparisonMatrix({ headers, rows, label = "Feature" }: { headers: strin
       <table className="w-full text-sm">
         <thead>
           <tr className="bg-zinc-50 border-b border-zinc-200">
-            <th className="px-4 py-3 text-left font-semibold text-zinc-900">{label}</th>
+            <th className="px-2.5 py-3 sm:px-4 text-left font-semibold text-zinc-900">{label}</th>
             {headers.map((h, i) => (
-              <th key={i} className="px-4 py-3 text-center font-semibold text-zinc-900">{h}</th>
+              <th key={i} className="px-2.5 py-3 sm:px-4 text-center font-semibold text-zinc-900">{h}</th>
             ))}
           </tr>
         </thead>
         <tbody className="divide-y divide-zinc-100">
           {rows.map((row, i) => (
             <tr key={i} className="bg-white">
-              <td className="whitespace-nowrap px-4 py-3 text-zinc-700">{row.feature}</td>
+              <td className="px-2.5 sm:whitespace-nowrap sm:px-4 py-3 text-zinc-700">{row.feature}</td>
               {row.values.map((val, j) => (
-                <td key={j} className="px-4 py-3 text-center">
+                <td key={j} className="px-2.5 py-3 sm:px-4 text-center">
                   {val === true ? (
                     <svg className="mx-auto h-4 w-4 text-green-700" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2.5}><path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" /></svg>
                   ) : val === false ? (
@@ -891,7 +891,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "2. EagleView: aerial roof measurement reports",
-        content: "EagleView is one of the best-known names in aerial roof measurement. You order a report for an address and get the roof's size, pitch, edges and related details without climbing the roof.\n\n• Good fit when: You want measurements that suppliers and insurers already recognize, or you measure many roofs and want to skip site visits for estimates.\n• Watch for: A measurement report is not an estimate by itself. You still price the job in your own system. Confirm with the carrier which measurements they accept on a claim.\n• Cost: Check EagleView's current pricing, which depends on how you order.\n\nImagery can be older than a recent storm or addition, so verify against the roof when it matters.",
+        content: "EagleView is one of the best-known names in aerial roof measurement. You order a report for an address and get the roof's size, pitch, edges and related details without climbing the roof.\n\n• Good fit when: You want measurements that suppliers and insurers already recognize, or you measure many roofs and want to skip site visits for estimates.\n• Watch for: A measurement report is not an estimate by itself. You still price the job in your own system. Confirm with the carrier which measurements they accept on a claim.\n• Cost: Reports are priced by type, roof size and tier. See <a href='/blog/eagleview-pricing'>EagleView pricing</a> for the full list.\n\nImagery can be older than a recent storm or addition, so verify against the roof when it matters.",
       },
       {
         heading: "3. RoofSnap: draw, measure and estimate the roof",
@@ -903,7 +903,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "5. Xactimate: the estimating format insurers use",
-        content: "Xactimate, made by Verisk, is the estimating software that most of the largest US property insurers report using. It builds an estimate from line items with quantities, units and regional pricing. If you work insurance claims, you will read Xactimate estimates all the time.\n\n• Good fit when: You handle claims and need to match, review or supplement an adjuster's estimate line by line.\n• Watch for: It takes time to learn, and it prices the work. It does not capture or organize photos and notes from the roof.\n• Cost: Check Verisk's current licensing.\n\nFor the basics, see the <a href='/blog/xactimate-roofing-software-explained'>explainer on what Xactimate does and does not do</a>.",
+        content: "Xactimate, made by Verisk, is the estimating software that most of the largest US property insurers report using. It builds an estimate from line items with quantities, units and regional pricing. If you work insurance claims, you will read Xactimate estimates all the time.\n\n• Good fit when: You handle claims and need to match, review or supplement an adjuster's estimate line by line.\n• Watch for: It takes time to learn, and it prices the work. It does not capture or organize photos and notes from the roof.\n• Cost: Pro was $350 a month or $2,690 a year when we last checked. See <a href='/blog/xactimate-pricing'>Xactimate pricing</a>.\n\nFor the basics, see the <a href='/blog/xactimate-roofing-software-explained'>explainer on what Xactimate does and does not do</a>.",
       },
       {
         heading: "6. AccuLynx: a full roofing business platform",
@@ -2208,6 +2208,222 @@ const ARTICLES: Article[] = [
     ]
   },
   {
+    slug: "xactimate-pricing",
+    socialImage: { src: "/blog/xactimate-pricing/card.png", alt: "Key points from the guide: Xactimate Pricing in 2027: What Each Plan Costs and Which Term to Buy", width: 1200, height: 630 },
+    title: "Xactimate Pricing in 2027: What Each Plan Costs and Which Term to Buy",
+    metaTitle: "Xactimate Pricing 2027: Cost of Each Plan and Term",
+    metaDescription: "Xactimate Pro costs $350 a month or $2,690 a year. See every term, the Standard price, the XactAI add-on, and when the annual plan is worth it.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "Xactimate store (Verisk)", url: "https://verisk.subscription-suite.io/shop/Xactimate" },
+      { text: "Xactimate product page and pricing", url: "https://www.xactware.com/home/products/xactimate.html" },
+      { text: "XactAI pricing", url: "https://www.xactware.com/home/xactai.html" },
+    ],
+    highlight: { label: "Disclosure", value: "We are not Verisk", subtext: "Supplement Snap is a different product. Prices come from Verisk's own store and product pages, seen on December 21, 2026. Check them before you buy." },
+    midCtaAfter: 2,
+    midCtaTitle: "Xactimate prices the work. You still have to prove it.",
+    midCtaBody: "Supplement Snap keeps your crew's tear-off photos and notes together by finding, then drafts a report for you to review. Your first project is free.",
+    visuals: {
+      0: { type: "matrix", data: {
+        label: "Plan and term",
+        headers: ["Price","Works out to per month"],
+        rows: [
+          { feature: "Pro, 1 month", values: ["$350","$350"] },
+          { feature: "Pro, 3 months", values: ["$880","$293"] },
+          { feature: "Pro, 6 months", values: ["$1,725","$288"] },
+          { feature: "Pro, 12 months", values: ["$2,690","$224"] },
+          { feature: "Standard, 6 months", values: ["$1,575","$263"] },
+        ],
+      }},
+      1: { type: "matrix", data: {
+        label: "Months you need it",
+        headers: ["Lowest total for Pro","How to buy it"],
+        rows: [
+          { feature: "1 month", values: ["$350","One 1-month term"] },
+          { feature: "3 months", values: ["$880","One 3-month term"] },
+          { feature: "5 months", values: ["$1,580","3 months, then two single months"] },
+          { feature: "6 months", values: ["$1,725","One 6-month term"] },
+          { feature: "9 months", values: ["$2,605","6 months, then 3 months"] },
+          { feature: "10 to 12 months", values: ["$2,690","One 12-month term"] },
+        ],
+      }},
+      4: { type: "matrix", data: {
+        label: "Estimates per year",
+        headers: ["Software cost per estimate"],
+        rows: [
+          { feature: "12", values: ["$224"] },
+          { feature: "24", values: ["$112"] },
+          { feature: "50", values: ["$54"] },
+          { feature: "100", values: ["$27"] },
+        ],
+      }},
+      7: { type: "checklist", data: { title: "Ask Verisk before you pay", items: [
+        { text: "Does each person who writes estimates need a separate license?", checked: true },
+        { text: "Does the subscription renew by itself, and how do I stop it?", checked: true },
+        { text: "What happens to my estimates if I let it lapse?", checked: true },
+        { text: "Which price lists are included for the areas I work in?", checked: true },
+        { text: "Is there a refund if I pick the wrong plan?", checked: true },
+      ]}},
+    },
+    sections: [
+      {
+        heading: "How much does Xactimate cost?",
+        content: "Xactimate Pro costs $350 for one month or $2,690 for a year. Verisk, the company that makes it, also sells 3-month and 6-month terms. Xactimate Standard was listed at $1,575 for six months, and that was the only Standard term in the store.\n\nThese are the prices shown in <a href='https://verisk.subscription-suite.io/shop/Xactimate'>Verisk's store</a> on December 21, 2026, before any tax. You may see other figures online, such as $330 a month. Those come from older pages, so go by the store.",
+      },
+      {
+        heading: "Which term is cheapest for you?",
+        content: "The annual plan has the lowest monthly cost, but it only pays off if you use it most of the year. We added up the store prices for different lengths of time, buying terms one after another.\n\nTen months is the turning point. Below that, combining shorter terms costs less than a full year. This assumes prices stay the same and that you can start a new term when the last one ends.\n\nA contractor who only works a spring storm season may do better with three or six months. A shop that writes estimates all year should price the annual plan first.",
+      },
+      {
+        heading: "Xactimate Pro vs. Standard",
+        content: "Standard works on one platform that you choose: desktop, online or mobile. Pro works on all three.\n\nPro also lists these extras:\n\n• XactScope: Helps fill in an estimate faster.\n• XactRebuild: Automates rebuild reports.\n• Sketch AR: Takes measurements with your phone's camera and sends them to Sketch.\n• Xactware Classroom: Online training at no added cost.\n• Time and Materials: Job cost tracking and reports.\n\nOver six months, Standard saves you $150. Over a year it costs more: two 6-month Standard terms come to $3,150, while a year of Pro is $2,690. If you need the software all year, Pro is the cheaper choice as well as the bigger one.",
+      },
+      {
+        heading: "What XactAI adds to the bill",
+        content: "XactAI is a separate add-on. <a href='https://www.xactware.com/home/xactai.html'>Verisk's page</a> lists it at $29 per user a month when billed annually, or $39 month to month, and calls that introductory pricing.\n\nIt includes tools such as photo labeling, a line-item advisor and sketch scanning. On the annual rate, one user adds $348 a year, so Pro plus XactAI comes to $3,038. Try Xactimate without it first if you are new. You can decide once you know which part of the work slows you down.",
+      },
+      {
+        heading: "What it costs per estimate",
+        content: "A yearly price is hard to judge until you divide it by your workload. The table spreads the $2,690 annual plan over the number of estimates you write.\n\nThe software is only part of the cost. Someone has to learn it, and someone has to spend the time on each estimate. If you handle one claim a month, paying an estimator per job may cost less. Compare both with our guide to <a href='/blog/roofing-supplement-software-cost'>what roofing supplement software and services cost</a>.",
+      },
+      {
+        heading: "Do roofers need to buy Xactimate?",
+        content: "It depends on who pays for your roofs.\n\n• Mostly retail jobs: Probably not. Homeowners want a clear price, and a simpler <a href='/blog/best-roof-estimating-software'>roof estimating tool</a> may suit you better.\n• A few insurance claims a year: You need to be able to read the carrier's estimate. You may not need your own license to do that.\n• Insurance work every week: It is easier to discuss a claim when both sides use the same line items, so the cost is easier to justify.\n\nIf you are deciding, start with <a href='/blog/xactimate-roofing-software-explained'>what Xactimate does and does not do</a>, then look at a <a href='/blog/xactimate-roofing-estimate-example'>sample roofing estimate</a>.",
+      },
+      {
+        heading: "Where Supplement Snap fits, and where it does not",
+        content: "We make Supplement Snap, so keep that in mind here. It does not replace Xactimate. It has no price lists, and it does not write a finished estimate.\n\nIt handles the step before that. Your crew photographs the damage found during tear-off, tags the roof area and adds a note. The app drafts a description for you to review. The Team and Pro plans can also export a starting list of line items as a CSV file, which you code and price yourself.\n\nPlans are $99 a month for one user, $199 for up to three and $299 for up to five. The first project is free. See <a href='/pricing'>our pricing</a> or open a <a href='/roofing-supplement-report-example'>sample report</a>.",
+      },
+      {
+        heading: "Before you buy",
+        content: "The store page did not show renewal, cancellation or refund terms next to the prices, and we did not see a free trial. Get answers first, especially on a 12-month plan. The store lists 800-424-9228 for help.",
+      },
+    ],
+    faq: [
+      { q: "How much is Xactimate per month?", a: "The 1-month Pro plan was $350 in Verisk's store on December 21, 2026. The 12-month plan works out to about $224 a month, but you pay for the full term." },
+      { q: "How much is Xactimate per year?", a: "Xactimate Pro was $2,690 for 12 months. Paying month to month for a full year would come to $4,200." },
+      { q: "Is there a free version of Xactimate?", a: "We did not see a free version or a free trial in the store on December 21, 2026. Call Verisk to ask if one is available." },
+      { q: "Can I buy Xactimate for one month?", a: "Yes. The store listed a 1-month Pro term for $350. It includes the same features as the longer Pro terms." },
+      { q: "What is the difference between Xactimate Standard and Pro?", a: "Standard runs on one platform that you choose. Pro runs on desktop, online and mobile, and adds tools such as XactScope, XactRebuild and Sketch AR." },
+    ],
+    related: ["xactimate-roofing-software-explained","xactimate-roofing-estimate-example","xactimate-codes-for-roofing-supplements","eagleview-pricing","roofing-supplement-software-cost"],
+  },
+  {
+    slug: "eagleview-pricing",
+    socialImage: { src: "/blog/eagleview-pricing/card.png", alt: "Key points from the guide: EagleView Pricing in 2027: What Each Roof Report Costs", width: 1200, height: 630 },
+    title: "EagleView Pricing in 2027: What Each Roof Report Costs",
+    metaTitle: "EagleView Pricing 2027: Cost of Each Roof Report",
+    metaDescription: "EagleView roof reports cost $18 for Bid Perfect and $24.25 to $87 for Premium. See every price by roof size and tier, plus the monthly cost for your crew.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "EagleView pricing (public page)", url: "https://www.eagleview.com/pricing/" },
+      { text: "EagleView residential reports", url: "https://www.eagleview.com/product/residential-property-reports-for-construction/" },
+      { text: "EagleView commercial reports", url: "https://www.eagleview.com/construction/commercial-construction-reports/" },
+    ],
+    highlight: { label: "Disclosure", value: "We are not EagleView", subtext: "Supplement Snap is a different product and does not measure roofs. Prices come from EagleView's public pages, seen on December 21, 2026. Check them before you order." },
+    midCtaAfter: 3,
+    midCtaTitle: "Got the measurements? Now document the damage.",
+    midCtaBody: "Attach your roof report to a project in Supplement Snap, then add tear-off photos and notes by finding. Your first project is free.",
+    visuals: {
+      0: { type: "matrix", data: {
+        label: "Residential report",
+        headers: ["Bronze","Silver","Gold"],
+        rows: [
+          { feature: "Bid Perfect", values: ["$18","$18","$18"] },
+          { feature: "Premium, small (20 squares)", values: ["$32.75","$27.50","$24.25"] },
+          { feature: "Premium, medium (40 squares)", values: ["$60","$54.75","$49"] },
+          { feature: "Premium, large (40+ squares)", values: ["$87","$81.25","$75.50"] },
+          { feature: "Gutter", values: ["$13.75","$13.75","$13.75"] },
+          { feature: "Walls", values: ["$40","$40","$40"] },
+          { feature: "Walls, Windows & Doors", values: ["$78","$72.25","$67.50"] },
+          { feature: "Full House", values: ["$105","$98","$91"] },
+        ],
+      }},
+      1: { type: "matrix", data: {
+        label: "What you get",
+        headers: ["Bid Perfect","Premium"],
+        rows: [
+          { feature: "Total roof area", values: ["Yes","Yes"] },
+          { feature: "Pitch", values: ["How pitch is spread across the roof","Pitch diagram"] },
+          { feature: "Facet count", values: ["Yes","Yes"] },
+          { feature: "Waste factor", values: ["Steep-slope roofs only","Not listed on the product page"] },
+          { feature: "Ridge, hip, valley, rake and eave lengths", values: ["Not listed","Yes"] },
+          { feature: "Good for", values: ["A quick bid","Ordering materials and claim work"] },
+        ],
+      }},
+      3: { type: "matrix", data: {
+        label: "Roofs per month",
+        headers: ["Bid Perfect","Premium at Bronze","Premium at Gold"],
+        rows: [
+          { feature: "5", values: ["$90","$300","$245"] },
+          { feature: "10", values: ["$180","$600","$490"] },
+          { feature: "20", values: ["$360","$1,200","$980"] },
+        ],
+      }},
+      4: { type: "matrix", data: {
+        label: "Commercial report",
+        headers: ["Bronze","Silver","Gold"],
+        rows: [
+          { feature: "Bid Perfect", values: ["$49","$49","$49"] },
+          { feature: "Premium", values: ["$89.50","$84.25","$79"] },
+          { feature: "Gutter", values: ["$23.25","$23.25","$23.25"] },
+          { feature: "Walls", values: ["$221.25","$221.25","$221.25"] },
+        ],
+      }},
+      7: { type: "checklist", data: { title: "Check before you order", items: [
+        { text: "Which tier is my account on right now?", checked: true },
+        { text: "How much do I save if I upgrade a Bid Perfect report?", checked: true },
+        { text: "How soon will this report arrive, and does faster delivery cost more?", checked: true },
+        { text: "How old are the images of this roof?", checked: true },
+        { text: "What happens if the measurements are wrong?", checked: true },
+      ]}},
+    },
+    sections: [
+      {
+        heading: "How much does an EagleView report cost?",
+        content: "A basic Bid Perfect roof report costs $18. A full Premium report for a house runs from $24.25 to $87, depending on the size of the roof and your pricing tier.\n\nThe table shows the residential prices on <a href='https://www.eagleview.com/pricing/'>EagleView's pricing page</a> on December 21, 2026. There is also a Platinum tier, but every Platinum price says to call.\n\nA square is 100 square feet of roof. The size labels are EagleView's own. The page does not say exactly where small ends and medium begins, so check the price at checkout for a roof near the line.",
+      },
+      {
+        heading: "Bid Perfect vs. Premium: which one do you need?",
+        content: "Bid Perfect tells you how big and how steep the roof is. Premium adds the lengths you need to order ridge cap, valley metal, drip edge and starter.\n\nMany jobs never get past the bid, so it can make sense to start with the $18 report. EagleView says you can upgrade a Bid Perfect to a Premium at a discount after you win the job. It does not say how much the discount is, so ask.",
+      },
+      {
+        heading: "What Bronze, Silver, Gold and Platinum mean",
+        content: "These are pricing tiers, not different reports. A Premium report costs less at Gold than at Bronze.\n\nEagleView says Silver, Gold and Platinum offer savings if you can plan how many reports you will order, and it asks for a monthly or yearly payment amount. It does not publish how much you must commit to reach each tier.\n\nWatch the \"starting at\" prices on its product pages. The $24.25 shown for a residential Premium report is the Gold price for a small roof. At Bronze, the same report is $32.75, and a large roof is $87.",
+      },
+      {
+        heading: "What it costs per month for your crew",
+        content: "This is where the choice of report matters most. The table uses the medium-size Premium price.\n\nSay you bid 20 medium roofs a month and win five. Ordering Premium for all 20 at Bronze costs $1,200. Ordering Bid Perfect for all 20 and Premium for the five you win costs $660, before any upgrade discount. That saves $540 a month.\n\nOn the other side, 20 medium reports at Gold cost $220 a month less than at Bronze. Ask what you have to prepay before you count on that.",
+      },
+      {
+        heading: "Commercial report prices",
+        content: "Commercial and multi-family reports are listed separately. The pricing page shows one Premium price per tier, with no size levels. EagleView's commercial product page says Premium starts at $80, which does not match the $79 to $89.50 on the pricing page. Confirm the price before you order.",
+      },
+      {
+        heading: "EagleView One and other ways to pay",
+        content: "EagleView One is a monthly subscription. EagleView describes it as flexible, with volume pricing, but we did not find a public price. You would need to ask for a quote.\n\nThe pricing page also says you may pay less when you order through one of its software partners or distributors. If you already use a roofing CRM, check the report price inside it before you order direct.",
+      },
+      {
+        heading: "Is EagleView worth it for insurance claims?",
+        content: "It can be. A measurement report gives you and the adjuster the same numbers to talk about, which helps when the first estimate is short on squares, ridge or starter. Ask the carrier which reports it accepts.\n\nA report from the air cannot show what is under the shingles. Rotten decking, extra layers and bad flashing only turn up during tear-off, so you still need photos, notes and measurements from the roof. Our <a href='/blog/roofing-photo-documentation-checklist'>photo checklist</a> covers what to take.\n\nWe make <a href='/roofing-supplement-software'>Supplement Snap</a>, which handles that second part. You can attach an EagleView report to a project and keep the damage photos and notes next to it. It does not measure roofs, so it is not a replacement for EagleView. The first project is free, and <a href='/pricing'>plans start at $99 a month</a>.",
+      },
+      {
+        heading: "What the pricing page does not tell you",
+        content: "We did not find delivery times, rush fees or a refund policy on the pages we read. Those matter when a homeowner is waiting. Ask before your first order, or call the number on EagleView's site, 866-659-8439.\n\nStill comparing tools? See our list of <a href='/blog/best-roof-estimating-software'>roof estimating software</a>, and what <a href='/blog/xactimate-pricing'>Xactimate costs</a> if you write insurance estimates.",
+      },
+    ],
+    faq: [
+      { q: "How much is one EagleView report?", a: "A residential Bid Perfect report was $18 on December 21, 2026. A residential Premium report was $32.75, $60 or $87 at the Bronze tier, depending on roof size." },
+      { q: "What is the cheapest EagleView roof report?", a: "For a house, Bid Perfect at $18 is the lowest-priced roof report on the page. The gutter report is $13.75, but it does not cover the roof." },
+      { q: "Does EagleView have a monthly subscription?", a: "Yes. EagleView One is a subscription, but we did not find a public price for it. You can also order single reports." },
+      { q: "Can homeowners order an EagleView report?", a: "The pricing page asks you to sign up for an account to order, and the reports are aimed at contractors. A homeowner can ask EagleView, or ask the roofer for a copy of the report used for the bid." },
+      { q: "Is a measurement report the same as an estimate?", a: "No. It gives you the size and shape of the roof. You still add materials, labor, overhead and profit to get a price." },
+    ],
+    related: ["best-roof-estimating-software","xactimate-pricing","roofing-photo-documentation-checklist","xactimate-roof-estimate-supplements","companycam-pricing"],
+  },
+  {
     slug: "companycam-pricing",
     title: "CompanyCam Pricing in 2027: Plans, Extra Users and Real Crew Costs",
     metaTitle: "CompanyCam Pricing 2027: Plans and Cost by Crew Size",
@@ -2739,7 +2955,7 @@ const ARTICLES: Article[] = [
     sections: [
       {
         heading: "What Xactimate is",
-        content: "Xactimate is estimating software widely used by insurance carriers and by contractors who work insurance claims. It organizes repair work into line items with quantities, units and regional price lists, so an adjuster and a contractor can compare two estimates line by line.\n\nThe important idea is the shared format. When both sides are looking at the same structure, a disagreement becomes a specific question about one line, not a vague argument about the whole job.\n\nXactimate is made by Verisk. Check their product page for current features and pricing, because both change over time.",
+        content: "Xactimate is estimating software widely used by insurance carriers and by contractors who work insurance claims. It organizes repair work into line items with quantities, units and regional price lists, so an adjuster and a contractor can compare two estimates line by line.\n\nThe important idea is the shared format. When both sides are looking at the same structure, a disagreement becomes a specific question about one line, not a vague argument about the whole job.\n\nXactimate is made by Verisk. For current costs, see <a href='/blog/xactimate-pricing'>Xactimate pricing by plan and term</a>.",
       },
       {
         heading: "Who uses it and why it matters for supplements",
