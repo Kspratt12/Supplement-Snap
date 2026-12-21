@@ -11,6 +11,7 @@
 //   /blog/roofing-supplement-template
 //   /blog/roof-damage-report-template
 //   /blog/roof-condition-report
+//   /blog/roofing-certificate-of-completion
 //   /blog/roof-repair-estimate-template
 //   /blog/good-better-best-roofing-proposal-template
 
@@ -203,6 +204,38 @@ const conditionReport = {
     { t: "h2", text: "Prepared by" },
     { t: "fields", rows: [["Name", "Company and license no."], ["Signature", "Date"]] },
     { t: "note", text: "This report describes visible conditions on the date of the visit. It is not a warranty, a certification or an engineering report, and it does not decide insurance coverage." },
+  ],
+}
+
+const completionCertificate = {
+  file: "roofing-certificate-of-completion",
+  title: "Roofing Certificate of Completion",
+  subtitle: "Fill this in when the work is finished. The owner should walk the property and see the photos before signing.",
+  blocks: [
+    { t: "h2", text: "Job details" },
+    { t: "fields", rows: [["Property address"], ["Owner name", "Owner phone or email"], ["Contractor", "License no. (if required)"], ["Contract or invoice no.", "Contract date"], ["Start date", "Completion date"]] },
+    { t: "h2", text: "Insurance claim, if there is one" },
+    { t: "fields", rows: [["Carrier", "Claim number"]] },
+    { t: "h2", text: "Work completed" },
+    { t: "note", text: "List what was done, including approved supplements. Example: Removed and replaced asphalt shingles on all slopes. Replaced three sheets of decking on the rear slope." },
+    { t: "table", cols: [["Work done and location", 60], ["Quantity", 18], ["Photo nos.", 22]], rows: 7 },
+    { t: "h2", text: "Before signing" },
+    { t: "checks", items: [
+      "All work in the contract and approved changes is finished",
+      "Site cleaned up and checked for nails",
+      "Owner has seen photos of the finished roof",
+      "Final inspection passed, or no permit was required",
+    ] },
+    { t: "fields", rows: [["Permit no.", "Final inspection date"]] },
+    { t: "h2", text: "Work still to be done" },
+    { t: "note", text: "Write None if everything is finished. Otherwise list each item and the date it will be done." },
+    { t: "lines", n: 2 },
+    { t: "h2", text: "Warranty" },
+    { t: "fields", rows: [["Workmanship warranty and start date"], ["Material warranty and start date"]] },
+    { t: "h2", text: "Sign-off" },
+    { t: "para", text: "The contractor states that the work listed above was completed at this address. The owner confirms that the work listed has been completed, except for any items under Work still to be done. Signing does not waive any warranty or any claim for defects found later." },
+    { t: "fields", rows: [["Contractor signature", "Date"], ["Contractor printed name"], ["Owner signature", "Date"], ["Owner printed name"]] },
+    { t: "note", text: "General guidance, not legal advice. A carrier, lender or state may require its own form or wording." },
   ],
 }
 
@@ -670,7 +703,7 @@ const crewChecklist = {
 
 const write = (name, buf) => { fs.writeFileSync(path.join(OUT, name), buf); console.log(name.padEnd(46), (buf.length / 1024).toFixed(1) + " KB") }
 
-for (const model of [estimate, supplement, damageReport, inspectionReport, conditionReport, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
+for (const model of [estimate, supplement, damageReport, inspectionReport, conditionReport, completionCertificate, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
   write(`${model.file}.pdf`, buildPdf(model))
   write(`${model.file}-fillable.pdf`, buildPdf(model, { fillable: true }))
   write(`${model.file}.docx`, await buildDocx(model))

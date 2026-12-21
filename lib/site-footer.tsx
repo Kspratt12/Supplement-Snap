@@ -44,6 +44,7 @@ export function SiteFooter() {
               <Link href="/roofing-supplement-report-example" className="inline-block py-1.5 text-xs text-zinc-600 hover:text-zinc-800">Supplement Report Example</Link>
               <Link href="/free-roofing-supplement-checklist" className="inline-block py-1.5 text-xs text-zinc-600 hover:text-zinc-800">Free Supplement Checklist</Link>
               <Link href="/free-roofing-templates" className="inline-block py-1.5 text-xs text-zinc-600 hover:text-zinc-800">Free Roofing Templates</Link>
+              <Link href="/roof-depreciation-calculator" className="inline-block py-1.5 text-xs text-zinc-600 hover:text-zinc-800">Roof Depreciation Calculator</Link>
               <Link href="/roofing-supplement-software-vs-spreadsheets" className="inline-block py-1.5 text-xs text-zinc-600 hover:text-zinc-800">Software vs. Spreadsheets</Link>
             </div>
           </div>
