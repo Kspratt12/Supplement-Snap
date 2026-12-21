@@ -887,7 +887,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "1. Roofr: measurements, estimates and proposals in one place",
-        content: "Roofr combines aerial roof measurement reports with an instant estimator, customer proposals and a CRM. For a small residential crew, that means one place to measure a roof, price it and send a proposal.\n\n• Good fit when: You mostly do residential retail roofs and want to measure, quote and follow up from one system.\n• Watch for: Insurance-claim work needs the carrier's estimating format on top, so check how it handles that.\n• Cost: Check Roofr's current plans, including whether a free or entry tier covers what you need.\n\nIt appears often in AI summaries and roundups of small-contractor roofing software, which is a reasonable sign it is worth a trial, not proof it is right for you.",
+        content: "Roofr combines aerial roof measurement reports with an instant estimator, customer proposals and a CRM. For a small residential crew, that means one place to measure a roof, price it and send a proposal.\n\n• Good fit when: You mostly do residential retail roofs and want to measure, quote and follow up from one system.\n• Watch for: Insurance-claim work needs the carrier's estimating format on top, so check how it handles that.\n• Cost: There is a free plan, and reports cost $13 to $19. See <a href='/blog/roofr-pricing'>Roofr pricing</a>.\n\nIt appears often in AI summaries and roundups of small-contractor roofing software, which is a reasonable sign it is worth a trial, not proof it is right for you.",
       },
       {
         heading: "2. EagleView: aerial roof measurement reports",
@@ -907,7 +907,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "6. AccuLynx: a full roofing business platform",
-        content: "AccuLynx is a business-management platform built for roofing contractors. It aims to cover the path from lead to job, including estimating, documents, scheduling, and workflow features for insurance work.\n\n• Good fit when: You have a crew and an office and want one system to run the business, not only to estimate.\n• Watch for: A broad platform takes longer to set up and is more than a solo roofer may need. Ask how deep its insurance and supplement features go for your process.\n• Cost: Check AccuLynx's current pricing.\n\nIf you are comparing business platforms, our <a href='/blog/best-roofing-crm'>list of the best roofing CRMs</a> covers it alongside the others.",
+        content: "AccuLynx is a business-management platform built for roofing contractors. It aims to cover the path from lead to job, including estimating, documents, scheduling, and workflow features for insurance work.\n\n• Good fit when: You have a crew and an office and want one system to run the business, not only to estimate.\n• Watch for: A broad platform takes longer to set up and is more than a solo roofer may need. Ask how deep its insurance and supplement features go for your process.\n• Cost: By quote. See <a href='/blog/acculynx-pricing'>what AccuLynx pricing includes</a>.\n\nIf you are comparing business platforms, our <a href='/blog/best-roofing-crm'>list of the best roofing CRMs</a> covers it alongside the others.",
       },
       {
         heading: "7. JobNimbus: CRM with estimates and project tracking",
@@ -1255,15 +1255,15 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "1. JobNimbus: a straightforward roofing CRM",
-        content: "JobNimbus is a CRM and project-management tool used by roofing and other contractors. It is known for a visual pipeline, estimates, e-signatures and a mobile app, and it is often chosen because setup is straightforward.\n\n• Good fit when: You want an organized pipeline for leads and jobs without a long setup.\n• Watch for: Confirm which integrations are current, and ask how it handles insurance-claim workflow if that is part of your business.\n• Cost: Check JobNimbus's current plans.",
+        content: "JobNimbus is a CRM and project-management tool used by roofing and other contractors. It is known for a visual pipeline, estimates, e-signatures and a mobile app, and it is often chosen because setup is straightforward.\n\n• Good fit when: You want an organized pipeline for leads and jobs without a long setup.\n• Watch for: Confirm which integrations are current, and ask how it handles insurance-claim workflow if that is part of your business.\n• Cost: By quote. See <a href='/blog/jobnimbus-pricing'>JobNimbus plans, user limits and fees</a>.",
       },
       {
         heading: "2. AccuLynx: a broad business-management platform",
-        content: "AccuLynx is built specifically for roofing contractors and aims to cover the whole path from lead to completed job, including estimating, documents, scheduling and workflow features for insurance work.\n\n• Good fit when: You have an office and crews and want a single system for the business.\n• Watch for: A broad platform can take longer to learn and may be more than a small crew needs. Ask how deep its claim and supplement features go for your process.\n• Cost: Check AccuLynx's current pricing.",
+        content: "AccuLynx is built specifically for roofing contractors and aims to cover the whole path from lead to completed job, including estimating, documents, scheduling and workflow features for insurance work.\n\n• Good fit when: You have an office and crews and want a single system for the business.\n• Watch for: A broad platform can take longer to learn and may be more than a small crew needs. Ask how deep its claim and supplement features go for your process.\n• Cost: By quote. See <a href='/blog/acculynx-pricing'>AccuLynx plans, add-ons and contract terms</a>.",
       },
       {
         heading: "3. Roofr: measurements, proposals and a CRM together",
-        content: "Roofr combines aerial roof measurements, instant estimates and proposals with a CRM. That makes it attractive to small residential crews that want to measure, quote and follow up in one place. We cover its estimating side in our list of the <a href='/blog/best-roof-estimating-software'>best roof estimating software</a>.\n\n• Good fit when: You run residential retail jobs and want quoting and customer tracking together.\n• Watch for: If you work insurance claims, check how it handles the carrier's estimating format.\n• Cost: Check Roofr's current plans, including any free tier.",
+        content: "Roofr combines aerial roof measurements, instant estimates and proposals with a CRM. That makes it attractive to small residential crews that want to measure, quote and follow up in one place. We cover its estimating side in our list of the <a href='/blog/best-roof-estimating-software'>best roof estimating software</a>.\n\n• Good fit when: You run residential retail jobs and want quoting and customer tracking together.\n• Watch for: If you work insurance claims, check how it handles the carrier's estimating format.\n• Cost: There is a free plan, and paid plans start at $109 a month. See <a href='/blog/roofr-pricing'>Roofr pricing</a>.",
       },
       {
         heading: "4. Leap: sales and customer tools for contractors",
@@ -2206,6 +2206,278 @@ const ARTICLES: Article[] = [
         "a": "Cite the specific code section or provide documentation from the local building department, and attach photos showing the item is missing."
       }
     ]
+  },
+  {
+    slug: "roofr-pricing",
+    socialImage: { src: "/blog/roofr-pricing/card.png", alt: "Key points from the guide: Roofr Pricing in 2027: Plans, Report Costs and Which One to Pick", width: 1200, height: 630 },
+    title: "Roofr Pricing in 2027: Plans, Report Costs and Which One to Pick",
+    metaTitle: "Roofr Pricing 2027: Plans, Report Costs and Add-Ons",
+    metaDescription: "Roofr is free to start, then $109 to $349 a month, plus $13 to $19 per roof report. See every plan, the add-on prices and the real monthly total.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "Roofr pricing (public page)", url: "https://roofr.com/pricing" },
+      { text: "Roofr delivery guarantee", url: "https://roofr.com/delivery" },
+      { text: "Roofr payment fees", url: "https://roofr.com/payments" },
+    ],
+    highlight: { label: "Disclosure", value: "We are not Roofr", subtext: "Supplement Snap is a different product. Prices and terms come from Roofr's own pages, seen on December 21, 2026. Check them before you buy." },
+    midCtaAfter: 3,
+    midCtaTitle: "Roofr measures the roof. Who documents the damage?",
+    midCtaBody: "Supplement Snap keeps your crew's tear-off photos and notes together by finding, then drafts a report for you to review. Your first project is free.",
+    visuals: {
+      0: { type: "matrix", data: {
+        label: "Plan",
+        headers: ["Billed monthly","Billed yearly, per month","Roof report"],
+        rows: [
+          { feature: "Starter", values: ["$0","$0","$19"] },
+          { feature: "Measure+, 6-hour", values: ["$109","$95","$13"] },
+          { feature: "Measure+, 2-hour", values: ["$169","$145","$13"] },
+          { feature: "Essentials", values: ["$249","$209","$13"] },
+          { feature: "Scale", values: ["$349","$299","$13"] },
+        ],
+      }},
+      1: { type: "matrix", data: {
+        label: "Reports",
+        headers: ["Starter","Measure+","Essentials","Scale"],
+        rows: [
+          { feature: "5", values: ["$95","$174","$314","$414"] },
+          { feature: "10", values: ["$190","$239","$379","$479"] },
+          { feature: "20", values: ["$380","$369","$509","$609"] },
+          { feature: "40", values: ["$760","$629","$769","$869"] },
+        ],
+      }},
+      4: { type: "matrix", data: {
+        label: "Add-on",
+        headers: ["Billed monthly","Billed yearly, per month"],
+        rows: [
+          { feature: "Instant Estimator", values: ["$149","$125"] },
+          { feature: "Roofr Sites (beta)", values: ["$99","$85"] },
+          { feature: "AI Receptionist (beta)", values: ["$99","$85"] },
+        ],
+      }},
+      7: { type: "checklist", data: { title: "Ask Roofr before you upgrade", items: [
+        { text: "Is there a limit on users for my plan?", checked: true },
+        { text: "What does text messaging cost on Essentials and Scale?", checked: true },
+        { text: "Which orders are not covered by the delivery guarantee?", checked: true },
+        { text: "Does QuickBooks work the way my bookkeeper needs?", checked: true },
+        { text: "When does the yearly plan renew, and how do I turn that off?", checked: true },
+      ]}},
+    },
+    sections: [
+      {
+        heading: "How much does Roofr cost?",
+        content: "Roofr has a free Starter plan and three paid ones: Measure+ from $109 a month, Essentials at $249 and Scale at $349. Paying for a year up front lowers those by up to 15 percent.\n\nRoof reports are extra on every plan. They cost $19 each on Starter and $13 on the paid plans. All prices are in US dollars from <a href='https://roofr.com/pricing'>Roofr's pricing page</a> on December 21, 2026.",
+      },
+      {
+        heading: "What you will pay each month with reports",
+        content: "The plan price is only half the bill if you order reports often. This table shows the total for 5 to 40 reports a month. It uses monthly billing, the 6-hour Measure+ plan and standard delivery, before tax.\n\nIf all you want is measurements, stay on Starter until you order about 19 reports a month. At that point Measure+ costs less.\n\nSpeed changes the answer. On Starter, 6-hour delivery adds $15 to a report, which makes it $34. If you need most reports that fast, Measure+ is cheaper from six reports a month.",
+      },
+      {
+        heading: "What each plan gives you",
+        content: "• Starter: Reports in about 24 hours, one basic job board, and 10 trial proposals, invoices and work orders in total.\n• Measure+: Cheaper reports with guaranteed 2-hour or 6-hour delivery, material calculations, waste factor and your logo on the report.\n• Essentials: Unlimited proposals, invoices and work orders, signatures, and card and bank payments.\n• Scale: Seven job boards, crew management, job costs, role permissions and a performance dashboard.\n\nEach plan includes what the one before it has. The plan cards say unlimited users, but the FAQ on the same page says plans include a set number of users. Get that in writing if you have a big team.",
+      },
+      {
+        heading: "Which Roofr plan fits your company?",
+        content: "• You only need measurements: Starter, then Measure+ when volume or speed calls for it.\n• You quote homeowners every week: Essentials, because the free plan stops at 10 proposals.\n• You run several crews: Scale, for crew management and job costs.\n\nPaying yearly saves $480 on Essentials and $600 on Scale over 12 months. Roofr's terms say fees already paid are not refunded, so try a month or two first.",
+      },
+      {
+        heading: "Roofr add-ons and their prices",
+        content: "These cost extra on top of your plan. Roofr says the Instant Estimator works with any plan, including Starter. Text messaging is also a paid extra on the bigger plans, so ask for the current rate.",
+      },
+      {
+        heading: "Payment fees",
+        content: "Roofr's payments page lists 2.8 percent plus $0.30 for Visa, Mastercard and Discover, and 3.25 percent plus $0.30 for American Express. Bank transfers cost 0.5 percent, with a $40 limit.\n\nOn a $15,000 roof, a Visa payment costs you $420.30. A bank transfer costs $40. Asking for a bank transfer on large jobs is an easy way to save.",
+      },
+      {
+        heading: "Does Roofr work for insurance jobs?",
+        content: "It covers part of the work. Roofr sells ESX files, the format Xactimate opens, for $12 a report on Starter and $10 on Measure+. That lets you bring measurements into an insurance estimate. See <a href='/blog/xactimate-pricing'>what Xactimate costs</a> if you need that too.\n\nMeasurements from above do not show rotten decking or extra layers. Those turn up during tear-off, and someone has to record them.\n\nWe make <a href='/roofing-supplement-software'>Supplement Snap</a> for that step. Your crew takes the photos, adds a note, and gets a drafted report to review. It is not a CRM and does not measure roofs, so it works next to Roofr and does not replace it. The first project is free, and <a href='/pricing'>plans start at $99 a month</a>.",
+      },
+      {
+        heading: "Before you upgrade",
+        content: "Roofr's delivery guarantee has exceptions. Its <a href='https://roofr.com/delivery'>delivery page</a> leaves out nights, weekends, holidays, multi-family buildings and roofs with more than 20 facets.\n\nTo compare report prices, see <a href='/blog/eagleview-pricing'>EagleView pricing</a>. To compare the CRM side, see our list of <a href='/blog/best-roofing-crm'>roofing CRMs</a>.",
+      },
+    ],
+    faq: [
+      { q: "Is Roofr free?", a: "The Starter plan is free with no time limit. You pay $19 for each roof report, and proposals, invoices and work orders are limited to 10 in total." },
+      { q: "How much is a Roofr roof report?", a: "It was $19 on the free Starter plan and $13 on every paid plan when we checked on December 21, 2026. Faster delivery costs extra on Starter." },
+      { q: "Does Roofr charge per user?", a: "Roofr says it does not charge per seat. The plan cards say unlimited users, while the FAQ mentions a set number, so confirm it for your team." },
+      { q: "Do I have to sign a contract with Roofr?", a: "No. Roofr offers month-to-month billing or a yearly plan at a lower rate." },
+      { q: "Is Roofr cheaper than EagleView?", a: "For a single basic report they are close: $13 to $19 at Roofr and $18 for EagleView's Bid Perfect. The reports do not include the same details, so compare a sample of each." },
+    ],
+    related: ["eagleview-pricing","best-roofing-crm","jobnimbus-pricing","acculynx-pricing","best-roof-estimating-software"],
+  },
+  {
+    slug: "acculynx-pricing",
+    socialImage: { src: "/blog/acculynx-pricing/card.png", alt: "Key points from the guide: AccuLynx Pricing in 2027: What Is Public and What to Ask For", width: 1200, height: 630 },
+    title: "AccuLynx Pricing in 2027: What Is Public and What to Ask For",
+    metaTitle: "AccuLynx Pricing 2027: Plans, Add-Ons and Contract",
+    metaDescription: "AccuLynx does not publish its prices. See what Pro and Elite include, which add-ons cost extra, the contract terms, and what to ask before you get a quote.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "AccuLynx plan options", url: "https://acculynx.com/plan-options/" },
+      { text: "AccuLynx add-ons", url: "https://acculynx.com/add-ons/" },
+      { text: "AccuLynx terms and conditions", url: "https://my.acculynx.com/signin/TermsView" },
+    ],
+    highlight: { label: "Disclosure", value: "We are not AccuLynx", subtext: "Supplement Snap is a different product. Plans and terms come from AccuLynx's own pages, seen on December 21, 2026. Any price from another site is marked." },
+    midCtaAfter: 3,
+    midCtaTitle: "Tracking a supplement is not the same as proving it.",
+    midCtaBody: "Supplement Snap helps your crew photograph hidden damage during tear-off and drafts the report for you to review. Your first project is free.",
+    visuals: {
+      1: { type: "matrix", data: {
+        label: "Feature",
+        headers: ["Pro","Elite"],
+        rows: [
+          { feature: "Leads, estimates, contracts and invoices", values: [true,true] },
+          { feature: "Mobile app, photos and documents", values: [true,true] },
+          { feature: "Automations and job messages", values: [true,true] },
+          { feature: "Job costs and profit reports", values: [true,true] },
+          { feature: "Supplement tracking", values: [false,true] },
+          { feature: "Mortgage check tracking", values: [false,true] },
+          { feature: "Permit tracking", values: [false,true] },
+          { feature: "Production calendar", values: [false,true] },
+          { feature: "Commissions", values: [false,true] },
+          { feature: "More than one location", values: [false,true] },
+        ],
+      }},
+      5: { type: "checklist", data: { title: "Get these answers in writing", items: [
+        { text: "The monthly price for my exact number of users", checked: true },
+        { text: "The smallest number of users I will be billed for", checked: true },
+        { text: "Which add-ons are in the quote, and what each one costs", checked: true },
+        { text: "Whether it is monthly or yearly, and what happens at renewal", checked: true },
+        { text: "What payment processing costs for cards and bank transfers", checked: true },
+        { text: "What it costs to export my data if I leave", checked: true },
+      ]}},
+    },
+    sections: [
+      {
+        heading: "How much does AccuLynx cost?",
+        content: "AccuLynx does not publish its prices. You fill in a form and get a custom quote for one of two plans, Pro or Elite.\n\nOne independent site, <a href='https://roofingsoftwareguide.com/reviews/acculynx-review/'>Roofing Software Guide</a>, reports outside estimates of $60 to $120 per user a month and calls them unverified. At that rate, five users would cost $300 to $600 a month and ten would cost $600 to $1,200. Use it as a rough range for planning, not as a quote.",
+      },
+      {
+        heading: "AccuLynx Pro vs. Elite",
+        content: "Both plans cover the basics of running a roofing company. Elite adds the tools that busier offices and insurance contractors tend to ask about.\n\nThe table shows some of the main differences from <a href='https://acculynx.com/plan-options/'>AccuLynx's plan page</a>. If you do insurance work, look closely at supplement tracking and mortgage check tracking. Both are only on Elite.",
+      },
+      {
+        heading: "Add-ons that can raise the price",
+        content: "AccuLynx lists these as extras you switch on in your account. No prices are shown for any of them:\n\n• Text messaging\n• Customer portal\n• Online payments (AccuPay)\n• Crew app\n• Document automation\n• Custom reports (ReportsPlus)\n• Data access (DataMart)\n• Connections to other apps\n\nWrite down the ones you need before the sales call. A quote without them can look much lower than the bill you end up paying.",
+      },
+      {
+        heading: "Contract terms worth reading",
+        content: "The plan page says there are no contracts and that you can pay monthly. The <a href='https://my.acculynx.com/signin/TermsView'>terms</a>, updated January 23, 2026, add some detail:\n\n• Canceling: Give notice at least 30 days before your billing period ends, or you pay for the next one.\n• Yearly plans: Fees you prepaid are not refunded.\n• Minimum users: If you drop below the number in your agreement, you still pay for that number.\n• Leaving: Companies with more than 15 base users can be charged a monthly fee for stored data.\n• Your data: Ask for your export in writing before you cancel. There may be a fee.\n\nThis is our plain summary, not legal advice. Read the version you are asked to sign.",
+      },
+      {
+        heading: "Setup, training and free trials",
+        content: "AccuLynx says one-on-one training and support are free with your account. We did not see a setup fee on the pages we read, but ask, since your quote decides what you pay.\n\nWe did not see a free trial. AccuLynx offers a live demo. Ask them to run one of your real jobs through it, not a sample.",
+      },
+      {
+        heading: "What to ask on the sales call",
+        content: "You have more room to compare when every company answers the same questions. Get a quote from at least one other CRM first. <a href='/blog/roofr-pricing'>Roofr publishes its prices</a>, which gives you a number to compare against. <a href='/blog/jobnimbus-pricing'>JobNimbus</a> also works by quote, but it publishes how many users each plan includes.",
+      },
+      {
+        heading: "Is AccuLynx worth it?",
+        content: "• Worth a quote when: You have an office, several crews, and too many jobs to track in separate tools.\n• Probably too much when: You are a one- or two-person company. AccuLynx's own FAQ describes customers with as few as three users.\n• Look at Elite when: Insurance claims are a big part of your work.\n\nFor other choices, see our list of <a href='/blog/best-roofing-crm'>roofing CRMs</a>.",
+      },
+      {
+        heading: "Where Supplement Snap fits",
+        content: "We make Supplement Snap, and it is not a CRM. AccuLynx Elite can track where a supplement stands. Supplement Snap helps you build the evidence that goes into it: tear-off photos, notes and a drafted report you review before it goes to the adjuster.\n\nSome companies will only need one of them. We compare the two in <a href='/blog/supplement-snap-vs-acculynx-supplements'>Supplement Snap vs. AccuLynx for supplements</a>. Our prices are public: <a href='/pricing'>$99 to $299 a month</a>, with the first project free.",
+      },
+    ],
+    faq: [
+      { q: "Does AccuLynx publish its prices?", a: "No. Its pricing page is a request form, and its plan page offers a custom quote. We found no plan or add-on prices on December 21, 2026." },
+      { q: "How much is AccuLynx per user?", a: "AccuLynx does not say. One independent site reports estimates of $60 to $120 per user a month and calls them unverified." },
+      { q: "Does AccuLynx have a free trial?", a: "We did not see one. It offers a demo." },
+      { q: "Can I cancel AccuLynx at any time?", a: "On a monthly plan you can cancel, but the terms ask for notice at least 30 days before the billing period ends. Prepaid yearly fees are not refunded." },
+      { q: "Which AccuLynx plan has supplement tracking?", a: "Elite. The plan page marks it as not included in Pro." },
+    ],
+    related: ["supplement-snap-vs-acculynx-supplements","jobnimbus-pricing","roofr-pricing","best-roofing-crm","roofing-software-comparison"],
+  },
+  {
+    slug: "jobnimbus-pricing",
+    socialImage: { src: "/blog/jobnimbus-pricing/card.png", alt: "Key points from the guide: JobNimbus Pricing in 2027: Plans, User Limits and Fees", width: 1200, height: 630 },
+    title: "JobNimbus Pricing in 2027: Plans, User Limits and Fees",
+    metaTitle: "JobNimbus Pricing 2027: Plans, User Limits and Fees",
+    metaDescription: "JobNimbus gives plan prices by quote only. See the user limit on each plan, the payment fees it does publish, the cancellation rules and what to ask.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "JobNimbus pricing (public page)", url: "https://www.jobnimbus.com/pricing" },
+      { text: "JobNimbus payment fees", url: "https://support.jobnimbus.com/what-are-the-fees-associated-with-jobnimbus-payments" },
+      { text: "JobNimbus terms of service", url: "https://www.jobnimbus.com/terms" },
+    ],
+    highlight: { label: "Disclosure", value: "We are not JobNimbus", subtext: "Supplement Snap is a different product. Plans, fees and terms come from JobNimbus's own pages, seen on December 21, 2026. Check them before you buy." },
+    midCtaAfter: 2,
+    midCtaTitle: "Your CRM runs the job. This covers the hidden damage.",
+    midCtaBody: "Supplement Snap keeps tear-off photos and notes together by finding, then drafts a report for you to review. Your first project is free.",
+    visuals: {
+      0: { type: "matrix", data: {
+        label: "Plan",
+        headers: ["Users","Project boards","Automations"],
+        rows: [
+          { feature: "Essentials", values: ["Up to 3","3","10 a month"] },
+          { feature: "Pro", values: ["Up to 10","5","30 a month"] },
+          { feature: "Premium", values: ["Up to 19","No limit","100 a month"] },
+          { feature: "Enterprise", values: ["20 or more","No limit","No limit"] },
+        ],
+      }},
+      2: { type: "matrix", data: {
+        label: "Payment on a $15,000 roof",
+        headers: ["JobNimbus","Roofr"],
+        rows: [
+          { feature: "Credit card (Visa)", values: ["$480.29","$420.30"] },
+          { feature: "Bank transfer", values: ["$50","$40"] },
+        ],
+      }},
+      5: { type: "checklist", data: { title: "Ask JobNimbus before you sign", items: [
+        { text: "What is the total price per month for my number of users?", checked: true },
+        { text: "What happens to the price when I hire one more person than my plan allows?", checked: true },
+        { text: "Is there a committed term, and what do I owe if I leave early?", checked: true },
+        { text: "Is any discount only for the first year?", checked: true },
+        { text: "What do texting, marketing and setup help cost?", checked: true },
+      ]}},
+    },
+    sections: [
+      {
+        heading: "How much does JobNimbus cost?",
+        content: "JobNimbus does not publish plan prices. Its <a href='https://www.jobnimbus.com/pricing'>pricing page</a> shows four plans, and each one says to request pricing.\n\nIt does publish the limits on each plan, and those tell you which one you will be quoted. You may see monthly figures on other websites, but we could not trace them to JobNimbus, so we left them out.",
+      },
+      {
+        heading: "Which plan will you need?",
+        content: "Start with your head count, because each plan has a user limit. An 11-person company is too big for Pro, even if it needs none of the extra features on Premium.\n\nThen check automations. Ten a month on Essentials will not go far if you want an automatic message at each step of a job. Connections to other apps are limited too: two on Essentials and five on Pro.\n\nEvery plan includes unlimited contacts, estimates, invoices, reports and documents, along with the mobile app and electronic signatures. JobNimbus says estimating through SumoQuote is part of every subscription.",
+      },
+      {
+        heading: "Payment fees JobNimbus does publish",
+        content: "If customers pay you through JobNimbus, these fees come out of each payment:\n\n• Credit and debit cards: 3.2 percent plus $0.29.\n• Bank transfers: 1 percent, up to $50.\n• One-time fee: $20, taken from your first payout.\n• Disputes: $15 for a chargeback.\n\nJobNimbus notes that some customers have different rates. The table compares the cost of one large payment with Roofr, which also publishes its fees.",
+      },
+      {
+        heading: "Contract and cancellation terms",
+        content: "JobNimbus offers monthly and yearly agreements and says there is no required setup fee. Its <a href='https://www.jobnimbus.com/terms'>terms</a>, updated November 3, 2026, include these points:\n\n• Renewal: Plans renew on their own at the current rate.\n• Canceling: Give at least 30 days' notice before the renewal date.\n• Leaving early: If you agreed to a set term, you may owe the rest of it.\n• Refunds: None for a partly used period.\n\nThis is our plain summary, not legal advice. Read the version you are asked to sign.",
+      },
+      {
+        heading: "Adding and removing users",
+        content: "This is easy to miss. Turning off someone's login does not lower your bill. You have to contact JobNimbus to remove the paid seat.\n\nIts help pages do not agree on what happens next. One says you get credit toward your next bill, and another says there are no credits partway through a billing period. If your crew size changes with the season, get the answer in writing.",
+      },
+      {
+        heading: "How to test it before you pay",
+        content: "JobNimbus lists a 14-day trial with no credit card. Two weeks is enough if you plan it:\n\n1. Add three real leads on the first day.\n2. Build one estimate and send it to yourself.\n3. Set up the two automations you would use most.\n4. Have a crew member add photos from a job site.\n5. Ask for a written quote before the trial ends.",
+      },
+      {
+        heading: "JobNimbus or something else?",
+        content: "JobNimbus makes sense to test if you want leads, jobs and estimates in one place and have between 3 and 20 people. If you want to see prices before you talk to anyone, <a href='/blog/roofr-pricing'>Roofr publishes its plans</a>. If you run a larger office, compare <a href='/blog/acculynx-pricing'>AccuLynx pricing and plans</a>. Our full list is in <a href='/blog/best-roofing-crm'>best roofing CRMs</a>.",
+      },
+      {
+        heading: "Where Supplement Snap fits",
+        content: "We make Supplement Snap. It is not a CRM and will not replace JobNimbus. It handles one step on insurance jobs: recording the damage your crew finds under the old roof, and turning the photos and notes into a report you can review and send.\n\nPlans are <a href='/pricing'>$99 to $299 a month</a>, and the first project is free. You can see a <a href='/roofing-supplement-report-example'>sample report</a> before you sign up.",
+      },
+    ],
+    faq: [
+      { q: "How much is JobNimbus per month?", a: "JobNimbus does not publish a monthly price. All four plans on its pricing page say to request pricing, as of December 21, 2026." },
+      { q: "Does JobNimbus have a free trial?", a: "Yes. Its website lists a 14-day trial with no credit card required." },
+      { q: "Does JobNimbus charge a setup fee?", a: "Its pricing page says there are no required setup or onboarding fees. Extra setup help is an optional paid service." },
+      { q: "How many users are included with JobNimbus?", a: "Essentials covers up to 3 users, Pro up to 10 and Premium up to 19. Enterprise is for 20 or more." },
+      { q: "What does JobNimbus charge for credit card payments?", a: "3.2 percent plus $0.29 for each card payment, and 1 percent up to $50 for bank transfers. Some accounts have different rates." },
+    ],
+    related: ["best-roofing-crm","roofr-pricing","acculynx-pricing","roofing-software-comparison","companycam-pricing"],
   },
   {
     slug: "xactimate-pricing",
@@ -8701,7 +8973,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "What AccuLynx describes",
-        content: "AccuLynx's supplements article describes a tracker that shows requested, approved and added amounts, with tasks and reminders for outstanding items. It says you can send supplements to adjusters, carriers or homeowners using templates, attach photos and documents, and tie supplement amounts to a financial worksheet. It also describes assigning team members as supplementers.\n\nThat is claim management. It helps a company with many open supplements keep track of who is chasing what. The article is published by AccuLynx, so treat it as a vendor's description. It shows no prices, only a Get Pricing button.",
+        content: "AccuLynx's supplements article describes a tracker that shows requested, approved and added amounts, with tasks and reminders for outstanding items. It says you can send supplements to adjusters, carriers or homeowners using templates, attach photos and documents, and tie supplement amounts to a financial worksheet. It also describes assigning team members as supplementers.\n\nThat is claim management. It helps a company with many open supplements keep track of who is chasing what. The article is published by AccuLynx, so treat it as a vendor's description. It shows no prices, only a Get Pricing button. AccuLynx's plan page lists supplement tracking on its Elite plan only. See <a href='/blog/acculynx-pricing'>AccuLynx plans and contract terms</a>.",
       },
       {
         heading: "What Supplement Snap does instead",
@@ -9026,7 +9298,7 @@ function RichContent({ text }: { text: string }) {
                 {rest.map((line, li) => {
                   const l = line.replace(/^•\s*/, "").trim()
                   const colonIdx = l.indexOf(":")
-                  const hasColon = colonIdx > 0 && colonIdx < 60
+                  const hasColon = colonIdx > 0 && colonIdx < 60 && !l.slice(0, colonIdx).includes("<")
                   return (
                     <p key={li} className="text-sm leading-relaxed text-zinc-600">
                       {hasColon ? (
@@ -9047,7 +9319,7 @@ function RichContent({ text }: { text: string }) {
             <div key={pi} className="space-y-3 my-4">
               {lines.map((line, li) => {
                 const ci = line.indexOf(":")
-                const hasColon = ci > 0 && ci < 40
+                const hasColon = ci > 0 && ci < 40 && !line.slice(0, ci).includes("<")
                 return (
                   <p key={li} className="text-base leading-relaxed text-zinc-600">
                     {hasColon ? (
@@ -9062,7 +9334,7 @@ function RichContent({ text }: { text: string }) {
 
         // Regular paragraph - also bold before first colon if it looks like a label
         const colonIdx = trimmed.indexOf(":")
-        const hasLabelColon = colonIdx > 0 && colonIdx < 40 && !trimmed.startsWith("http") && lines.length === 1
+        const hasLabelColon = colonIdx > 0 && colonIdx < 40 && !trimmed.slice(0, colonIdx).includes("<") && !trimmed.startsWith("http") && lines.length === 1
         return (
           <p key={pi} className="text-base leading-relaxed text-zinc-600">
             {hasLabelColon ? (
