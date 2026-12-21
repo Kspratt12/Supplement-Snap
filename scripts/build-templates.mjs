@@ -207,6 +207,33 @@ const conditionReport = {
   ],
 }
 
+const maintenanceChecklist = {
+  file: "roof-maintenance-checklist",
+  title: "Roof Maintenance Checklist",
+  subtitle: "Use it in spring, in fall and after a storm. Tick each item that is fine. If it is not, leave it blank and add it to the repair list.",
+  blocks: [
+    { t: "h2", text: "This visit" },
+    { t: "fields", rows: [["Property address"], ["Owner name", "Phone or email"], ["Date", "Weather"], ["Checked by", "Reason: spring, fall or storm"], ["Roof material", "Approximate age"]] },
+    { t: "h2", text: "From the ground" },
+    { t: "note", text: "Safe for a homeowner. Use binoculars and take one photo of each side of the building." },
+    { t: "checks", items: ["Photo taken of every side", "No missing, cracked, curled or lifted shingles", "Ridge line is straight and the caps are in place", "No shingles, branches or metal pieces on the ground", "Tree branches are clear of the roof"] },
+    { t: "h2", text: "Gutters and drainage" },
+    { t: "checks", items: ["Gutters are clear and firmly attached", "Downspouts drain away from the building", "No heavy build-up of shingle granules in the gutters", "Flat areas: drains are clear and there is no standing water"] },
+    { t: "h2", text: "On the roof" },
+    { t: "note", text: "For a roofer with fall protection. Do not walk on a wet, icy, steep or damaged roof." },
+    { t: "checks", items: ["Valleys are clear of leaves and debris", "Flashing is tight at the chimney, walls and skylights", "Pipe boots have no cracks or gaps", "Vents are secure and not blocked", "No soft spots, exposed nails or failed sealant", "No moss or algae that needs treatment"] },
+    { t: "h2", text: "Attic and ceilings" },
+    { t: "checks", items: ["No water stains or damp wood under the roof", "No daylight showing where it should not", "No musty smell or signs of mold", "No new stains on the top-floor ceilings"] },
+    { t: "h2", text: "Repair list" },
+    { t: "note", text: "When: now, soon or watch. Example: Rear slope, cracked pipe boot, replace, now, photo 6." },
+    { t: "table", cols: [["What and where", 42], ["Work needed", 26], ["When", 14], ["Photo nos.", 18]], rows: 6 },
+    { t: "h2", text: "Maintenance log" },
+    { t: "note", text: "Keep one log per property, together with the photos and invoices." },
+    { t: "table", cols: [["Date", 14], ["Checked by", 22], ["What was done", 44], ["Next visit", 20]], rows: 8 },
+    { t: "note", text: "This checklist records visible conditions on the date of the visit. It is not a warranty, a certification or an engineering report." },
+  ],
+}
+
 const completionCertificate = {
   file: "roofing-certificate-of-completion",
   title: "Roofing Certificate of Completion",
@@ -703,7 +730,7 @@ const crewChecklist = {
 
 const write = (name, buf) => { fs.writeFileSync(path.join(OUT, name), buf); console.log(name.padEnd(46), (buf.length / 1024).toFixed(1) + " KB") }
 
-for (const model of [estimate, supplement, damageReport, inspectionReport, conditionReport, completionCertificate, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
+for (const model of [estimate, supplement, damageReport, inspectionReport, conditionReport, maintenanceChecklist, completionCertificate, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
   write(`${model.file}.pdf`, buildPdf(model))
   write(`${model.file}-fillable.pdf`, buildPdf(model, { fillable: true }))
   write(`${model.file}.docx`, await buildDocx(model))

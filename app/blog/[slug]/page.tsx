@@ -4464,6 +4464,105 @@ const ARTICLES: Article[] = [
     related: ["roof-shingle-matching-insurance-claim", "how-insurance-adjusters-determine-roof-damage", "hail-damage-roof-insurance-claim-documentation", "roof-leak-insurance-claim-contractor-guide", "what-is-the-25-percent-rule-for-roofing"],
   },
   {
+    slug: "roof-maintenance-checklist",
+    socialImage: { src: "/blog/roof-maintenance-checklist/card.png", alt: "Key points from the guide: Roof Maintenance Checklist: Free Printable (PDF and Word)", width: 1200, height: 630 },
+    images: { 0: { src: "/templates/previews/roof-maintenance-checklist-preview.jpg", alt: "First page of the free roof maintenance checklist (PDF version), a blank form ready to fill in", width: 900, height: 1165, contain: true } },
+    downloads: "roof-maintenance-checklist",
+    title: "Roof Maintenance Checklist: Free Printable (PDF and Word)",
+    metaTitle: "Roof Maintenance Checklist: Free Printable PDF",
+    metaDescription: "Free roof maintenance checklist in PDF, fillable PDF and Word. See what to check in spring, in fall and after a storm, and which jobs to leave to a roofer.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "NRCA: roof inspection advice (Professional Roofing)", url: "https://www.professionalroofing.net/articles/article/2338" },
+      { text: "ARMA: asphalt roofing FAQ", url: "https://www.asphaltroofing.org/frequently-asked-questions/" },
+      { text: "Chubb: commercial roof inspection steps", url: "https://chubb.com/us-en/businesses/resources/3-steps-to-plan-your-commercial-roof-inspection.html" },
+      { text: "OSHA: fall protection", url: "https://www.osha.gov/fall-protection" },
+    ],
+    highlight: { label: "How often", value: "Twice a year", subtext: "NRCA, the national roofing contractors group, recommends checking a roof at least twice a year, ideally in spring and fall, and again after severe weather." },
+    midCtaAfter: 4,
+    midCtaTitle: "Found damage on a maintenance visit?",
+    midCtaBody: "Supplement Snap keeps the photos and notes together by finding, then drafts a report for you to review. Your first project is free.",
+    visuals: {
+      1: { type: "matrix", data: {
+        label: "When",
+        headers: ["Main job","Look for"],
+        rows: [
+          { feature: "Spring", values: ["Find winter damage","Lifted or missing shingles, loose flashing, new ceiling stains"] },
+          { feature: "Fall", values: ["Get ready for winter","Leaves in valleys and gutters, blocked drains, overhanging branches"] },
+          { feature: "After a storm", values: ["Record new damage","Missing shingles, dents in soft metal, fallen branches, leaks"] },
+        ],
+      }},
+      2: { type: "checklist", data: { title: "Roof maintenance checklist", items: [
+        { text: "Shingles: missing, cracked, curled or lifted", checked: true },
+        { text: "Ridge and hips: loose or missing caps", checked: true },
+        { text: "Valleys: leaves and debris cleared", checked: true },
+        { text: "Flashing: tight at the chimney, walls and skylights", checked: true },
+        { text: "Pipe boots: no cracks around the pipe", checked: true },
+        { text: "Gutters and downspouts: clear, attached and draining away from the house", checked: true },
+        { text: "Flat areas: drains clear and no standing water", checked: true },
+        { text: "Trees: branches trimmed back from the roof", checked: true },
+        { text: "Attic: no stains, damp wood, daylight or musty smell", checked: true },
+        { text: "Ceilings: no new stains on the top floor", checked: true },
+      ]}},
+      3: { type: "matrix", data: {
+        label: "Job",
+        headers: ["Owner, from the ground","Roofer"],
+        rows: [
+          { feature: "Look for missing or lifted shingles", values: ["Yes, with binoculars","Yes"] },
+          { feature: "Check the attic and ceilings", values: ["Yes","Yes"] },
+          { feature: "Trim small branches near the ground", values: ["Yes","Tree service for large ones"] },
+          { feature: "Clear valleys and roof drains", values: ["No","Yes"] },
+          { feature: "Reseal or replace flashing and pipe boots", values: ["No","Yes"] },
+          { feature: "Replace shingles", values: ["No","Yes"] },
+          { feature: "Treat moss or algae", values: ["No","Yes, following the shingle maker's instructions"] },
+        ],
+      }},
+    },
+    sections: [
+      {
+        heading: "Free roof maintenance checklist",
+        content: "This checklist covers a full roof check in the order you would do it: from the ground, at the gutters, on the roof and in the attic. It also has a page for repairs and a log, so you can see what was done and when.\n\nDownload it below as a PDF to print, a fillable PDF or a Word file. Homeowners can use the parts marked for the ground and the attic. Roofers can use the whole form on a maintenance visit.",
+      },
+      {
+        heading: "How often should you check a roof?",
+        content: "NRCA recommends at least <a href='https://www.professionalroofing.net/articles/article/2338'>two checks a year</a>, preferably in spring and fall. It also suggests an extra one after severe weather, such as hail, a tornado or a hurricane.\n\nSome roofs need more. An older roof, a roof under trees or a flat roof with equipment on it can develop problems between visits.",
+      },
+      {
+        heading: "What to check, in order",
+        content: "Work from the ground up. You will notice the obvious problems first, and you may not need to get on the roof at all.\n\nTake one photo of each side of the house on every visit, even when nothing is wrong. Next year you can compare them.",
+      },
+      {
+        heading: "Which jobs are safe for a homeowner?",
+        content: "Stay off the roof. NRCA does not recommend that homeowners walk on roofs without the right experience and equipment. ARMA, the asphalt roofing trade group, says walking on a roof is dangerous and can also damage it.\n\nBinoculars and a flashlight in the attic will show you a lot. Leave the rest to a roofer.\n\nBe careful with cleaning. High-pressure washing can strip the protective granules off asphalt shingles. Check the shingle maker's instructions before anyone cleans the roof.",
+      },
+      {
+        heading: "Keep a record of every visit",
+        content: "A dated record is worth more than a good memory. Keep the checklist, the photos and any repair invoices in one folder for each property.\n\n• Warranty: NRCA notes that most warranties require proper maintenance. Read yours to see what proof it asks for.\n• Insurance: Policies often do not pay for wear or neglect. Dated photos can help show what the roof looked like before a storm. The carrier still decides.\n• Selling: A buyer's inspector will have questions. A maintenance log answers many of them.\n\nFor a one-time snapshot of the roof, use the <a href='/blog/roof-condition-report'>roof condition report</a> instead.",
+      },
+      {
+        heading: "After a storm: what to do first",
+        content: "1. Wait until it is safe outside. Stay away from downed power lines.\n2. Walk around the property and take photos from every side.\n3. Look for shingles on the ground, dented gutters and fallen branches.\n4. Check the attic and the ceilings for water.\n5. If water is getting in, call a roofer about a temporary cover, and keep the receipts.\n6. Write the storm date on your checklist.\n\nIf you see damage, our guides to <a href='/blog/hail-damage-roof-inspection'>hail damage</a> and <a href='/blog/wind-damage-roof-insurance-claim-documentation'>wind damage claims</a> cover the next steps.",
+      },
+      {
+        heading: "For roofers: turn the checklist into a service",
+        content: "A maintenance visit is a reason to see a past customer again before they need a new roof. Keep the offer simple:\n\n• Offer two visits a year, in spring and fall.\n• Write down what is included and what costs extra.\n• Send the filled-in checklist and photos the same day.\n• Quote repairs separately, and mark each one as needed now, soon or worth watching.\n\nUse proper fall protection on every visit. For a deeper look before a repair or a claim, switch to our <a href='/blog/roof-inspection-checklist'>roof inspection checklist</a>. When you find work to do, the <a href='/blog/roof-repair-estimate-template'>roof repair estimate</a> gives you a form to price it.",
+      },
+      {
+        heading: "Where Supplement Snap fits",
+        content: "You do not need software to use this checklist. Print it and go.\n\nWe make <a href='/roofing-supplement-software'>Supplement Snap</a> for the jobs where a visit turns up damage and the owner files a claim. Your crew takes the photos, tags the roof area and adds a note. The app then drafts a description of each finding for you to review. It does not schedule maintenance visits or send reminders.\n\nThe first project is free. You can look at a <a href='/roofing-supplement-report-example'>sample report</a> first.",
+      },
+    ],
+    faq: [
+      { q: "What should be on a roof maintenance checklist?", a: "Shingles, ridge caps, valleys, flashing, pipe boots, gutters, drains, nearby trees, the attic and the top-floor ceilings. Add the date, photos and any repairs needed." },
+      { q: "How often should a roof be maintained?", a: "NRCA recommends checking a roof at least twice a year, preferably in spring and fall, and again after severe weather." },
+      { q: "Can I do roof maintenance myself?", a: "You can check from the ground and the attic. Leave anything that means getting on the roof to a roofer with the right equipment." },
+      { q: "Does roof maintenance affect my warranty?", a: "It can. NRCA says most warranties require the roof to be properly maintained. Read your warranty and keep dated records." },
+      { q: "What is the difference between a maintenance check and a roof inspection?", a: "A maintenance check is a regular visit to catch small problems early. An inspection is a more detailed look, often done before a sale, a repair or an insurance claim." },
+    ],
+    related: ["roof-inspection-checklist","roof-condition-report","roof-repair-estimate-template","storm-damage-roof-repair"],
+  },
+  {
     slug: "roofing-certificate-of-completion",
     socialImage: { src: "/blog/roofing-certificate-of-completion/card.png", alt: "Key points from the guide: Roofing Certificate of Completion: Free Template (PDF and Word)", width: 1200, height: 630 },
     images: { 0: { src: "/templates/previews/roofing-certificate-of-completion-preview.jpg", alt: "First page of the free roofing certificate of completion (PDF version), a blank form ready to fill in", width: 900, height: 1165, contain: true } },
@@ -4708,7 +4807,7 @@ const ARTICLES: Article[] = [
     sections: [
       {
         heading: "Why use a roof inspection checklist",
-        content: "A checklist keeps every inspection consistent, so you do not skip the same detail on a busy day. It also gives you a record you can show a homeowner or attach to an insurance claim.\n\nThis list is a general starting point. Adapt it to your roof types, local building codes and manufacturer requirements. For the report that follows the inspection, see <a href='/blog/roof-inspection-report'>how to write a roof inspection report</a>.",
+        content: "A checklist keeps every inspection consistent, so you do not skip the same detail on a busy day. It also gives you a record you can show a homeowner or attach to an insurance claim.\n\nThis list is a general starting point. Adapt it to your roof types, local building codes and manufacturer requirements. For routine spring and fall visits, use the shorter <a href='/blog/roof-maintenance-checklist'>roof maintenance checklist</a>. For the report that follows the inspection, see <a href='/blog/roof-inspection-report'>how to write a roof inspection report</a>.",
       },
       {
         heading: "Exterior roof surface",
@@ -9495,7 +9594,7 @@ export default async function BlogArticle({ params }: { params: Promise<{ slug: 
             <div className="flex h-9 w-9 items-center justify-center rounded-full bg-indigo-600 text-sm font-bold text-white">KS</div>
             <div>
               <p className="text-sm font-medium text-zinc-900">Kelvin Spratt</p>
-              <p className="text-xs text-zinc-500">Founder, Supplement Snap &middot; {new Date(article.publishedDate).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}{article.updatedDate && <> &middot; Updated {new Date(article.updatedDate).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</>}</p>
+              <p className="text-xs text-zinc-500">Founder, Supplement Snap &middot; {new Date(article.publishedDate).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}{article.updatedDate && <> &middot; Updated {new Date(article.updatedDate).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</>}</p>
             </div>
           </div>
         </div>

@@ -81,6 +81,7 @@ export default function sitemap(): MetadataRoute.Sitemap {
     { url: `${BASE_URL}/blog/xactimate-pricing`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog/eagleview-pricing`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog/companycam-pricing`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.8 },
+    { url: `${BASE_URL}/blog/roof-maintenance-checklist`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog/roofing-certificate-of-completion`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog/roof-condition-report`, lastModified: new Date("2026-12-21"), changeFrequency: "monthly", priority: 0.8 },
     { url: `${BASE_URL}/blog/roof-inspection-checklist`, lastModified: new Date("2026-10-23"), changeFrequency: "monthly", priority: 0.8 },

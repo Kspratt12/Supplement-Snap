@@ -58,6 +58,7 @@ const ARTICLES = [
   { slug: "best-roofing-supplement-software", title: "Best Roofing Supplement Software (2027): 5 Types of Tools Compared", desc: "Compare estimating software, documentation tools, photo apps, CRMs and supplement services, with a fair way to test them.", date: "2026-10-23" },
   { slug: "recoverable-depreciation-roof-claims", title: "Recoverable Depreciation on a Roof Claim: How It Works", desc: "ACV vs. RCV, when insurers release held-back depreciation and what paperwork helps.", date: "2026-10-23" },
   { slug: "does-insurance-cover-roof-replacement", title: "Does Insurance Cover Roof Replacement? A Contractor Guide", desc: "When insurance may pay for a roof, when it usually does not, and how to explain it without promising an outcome.", date: "2026-10-23" },
+  { slug: "roof-maintenance-checklist", title: "Roof Maintenance Checklist: Free Printable (PDF and Word)", desc: "What to check in spring, in fall and after a storm, with a free printable checklist and maintenance log.", date: "2026-12-21" },
   { slug: "roofing-certificate-of-completion", title: "Roofing Certificate of Completion: Free Template (PDF and Word)", desc: "Free completion certificate, wording you can copy, who signs it and when the insurance company asks for it.", date: "2026-12-21" },
   { slug: "roof-condition-report", title: "Roof Condition Report: Free Template, Sample and What to Include", desc: "Free PDF and Word template, a filled-in sample, what a roof report includes and how to get one.", date: "2026-11-14" },
   { slug: "roof-inspection-checklist", title: "Roof Inspection Checklist for Roofing Contractors", desc: "Exterior, flashing, attic and decking checklist, plus how to document findings.", date: "2026-10-23" },
@@ -134,7 +135,7 @@ export default function BlogIndex() {
         <div className="grid gap-6 sm:grid-cols-2">
           {ARTICLES.map((a) => (
             <Link key={a.slug} href={`/blog/${a.slug}`} className="rounded-xl border border-zinc-200 bg-white p-6 shadow-sm hover:border-indigo-200 hover:shadow-md transition-all">
-              <p className="text-xs text-zinc-500">{new Date(a.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric" })}</p>
+              <p className="text-xs text-zinc-500">{new Date(a.date).toLocaleDateString("en-US", { month: "long", day: "numeric", year: "numeric", timeZone: "UTC" })}</p>
               <h2 className="mt-2 text-base font-semibold text-zinc-900">{a.title}</h2>
               <p className="mt-2 text-sm leading-relaxed text-zinc-500">{a.desc}</p>
               <p className="mt-3 text-sm font-medium text-indigo-600">Read more &rarr;</p>

@@ -37,6 +37,7 @@ const SENTINELS: Record<string, string[]> = {
   "roof-damage-report-template": ["ROOF DAMAGE REPORT", "Job details", "Roof summary", "Photo index", "Recommendations"],
   "roof-inspection-report-template": ["ROOF INSPECTION REPORT", "Inspection details", "Condition by component", "Recommendations", "Inspector signature"],
   "roof-condition-report-template": ["ROOF CONDITION REPORT", "About this report", "Condition by area", "Not inspected", "Prepared by"],
+  "roof-maintenance-checklist": ["ROOF MAINTENANCE CHECKLIST", "From the ground", "Gutters and drainage", "Attic and ceilings", "Maintenance log"],
   "roofing-certificate-of-completion": ["ROOFING CERTIFICATE OF COMPLETION", "Job details", "Work completed", "Owner signature", "Sign-off"],
   "roof-repair-estimate-template": ["ROOF REPAIR ESTIMATE", "The problem", "Repair scope", "What could change the price", "Workmanship warranty"],
   "good-better-best-roofing-proposal-template": ["ROOFING PROPOSAL: THREE OPTIONS", "Option 1: Good", "Option 2: Better", "Option 3: Best", "Customer choice"],
