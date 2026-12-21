@@ -9,7 +9,7 @@ import { DownloadBox } from "../blog/[slug]/download-box"
 const URL = "https://supplementsnap.io/free-roofing-templates"
 const TITLE = "Free Roofing Templates: Estimate, Supplement, Report"
 const DESCRIPTION =
-  "Free roofing templates: estimate, repair estimate, three-option proposal, supplement and damage report as PDF, fillable PDF, Word or Excel. No sign-up."
+  "Free roofing templates: estimate, repair estimate, proposal, supplement, inspection and damage reports as PDF, fillable PDF, Word or Excel. No sign-up."
 
 export const metadata: Metadata = {
   title: TITLE,
@@ -82,7 +82,7 @@ export default function FreeRoofingTemplatesPage() {
         <p className="text-xs font-semibold uppercase tracking-widest text-indigo-600">Free tools</p>
         <h1 className="mt-3 text-3xl font-extrabold tracking-tight sm:text-4xl">Free Roofing Templates for Contractors</h1>
         <p className="mt-5 text-base leading-relaxed text-zinc-600">
-          The templates roofers ask for most: estimates and proposals for the customer, a supplement package for the adjuster, and a damage report that backs up both. Download them as a printable PDF, a fillable PDF, Word or Excel. No email or account needed.
+          The templates roofers ask for most: estimates and proposals for the customer, a supplement package for the adjuster, and inspection and damage reports that back up both. Download them as a printable PDF, a fillable PDF, Word or Excel. No email or account needed.
         </p>
         <p className="mt-3 text-sm text-zinc-500">
           These are starting points. Fill in your own details and prices, and adjust them to your carrier&apos;s, client&apos;s and state&apos;s requirements. They are general guidance, not legal advice.

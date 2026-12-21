@@ -513,8 +513,8 @@ const ARTICLES: Article[] = [
   {
     slug: "xactimate-codes-for-roofing-supplements",
     title: "Xactimate Codes for Roofing Supplements: Quick Reference",
-    metaTitle: "Xactimate Roofing Supplement Items: How Each Is Counted",
-    metaDescription: "Common roofing supplement items (decking, flashing, ice and water, pipe boots, drip edge), how each is counted and proof to attach. Codes and prices not listed.",
+    metaTitle: "Xactimate Roofing Supplement List: Items, Units and Proof",
+    metaDescription: "The roofing line items most often left off an estimate, the unit each is counted in, and the photo and measurement to attach. Codes and prices not listed.",
     publishedDate: "2026-01-20",
     externalLinks: [
       { text: "Verisk Xactimate Product Page", url: "https://www.verisk.com/insurance/products/xactimate/" },
@@ -1451,11 +1451,12 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "roof-inspection-report",
-    title: "Roof Inspection Report: What to Include and How to Write One",
-    metaTitle: "How to Write a Roof Inspection Report (2027 Guide)",
-    metaDescription: "How to write a professional roof inspection report that supports a claim: what to document, report structure, common mistakes and software tools.",
+    title: "Roof Inspection Report: Free Template, Sample and How to Write One",
+    metaTitle: "Roof Inspection Report: Free Template (PDF, Word) + Sample",
+    metaDescription: "Free roof inspection report template as a PDF, fillable PDF or Word file, a filled-in sample, and what to add for metal, flat, tile and commercial roofs.",
+    downloads: "roof-inspection-report-template",
     publishedDate: "2026-03-27",
-    updatedDate: "2026-10-25",
+    updatedDate: "2026-12-21",
     externalLinks: [
       { text: "NRCA: Roof Inspection Guidelines", url: "https://www.nrca.net" },
       { text: "ASTM Roofing Standards", url: "https://www.astm.org" },
@@ -1465,7 +1466,18 @@ const ARTICLES: Article[] = [
       0: { src: "/blog/roof-inspection-report/roof-inspection.jpg", width: 1024, height: 1536, alt: "Contractor inspecting a roof and documenting damage with a phone" },
     },
     visuals: {
-      1: { type: "checklist", data: {
+      1: { type: "matrix", data: {
+        label: "Finding (fictional sample)",
+        headers: ["What was observed", "Quantity and photos"],
+        rows: [
+          { feature: "1. Rear slope, plumbing vent", values: ["Rubber pipe boot cracked on the uphill side, gap about 1/4 inch", "1 boot. Photos 9, 10"] },
+          { feature: "2. Attic, below the plumbing vent", values: ["Brown stain on the underside of the decking, dry to the touch at inspection", "About 2 sq ft. Photo 14"] },
+          { feature: "3. Front slope, near the ridge", values: ["Shingles creased and unsealed", "6 shingles. Photos 4 to 6"] },
+          { feature: "4. Left side, wall above the porch", values: ["Step flashing rusted through in two places", "9 linear feet. Photos 11 to 13"] },
+          { feature: "5. All slopes", values: ["Granule loss in line with age, no exposed mat seen", "General. Photos 1 to 3, 7, 8"] },
+        ],
+      }},
+      2: { type: "checklist", data: {
         title: "Roof Inspection Report Essentials",
         items: [
           { text: "Property address, owner name, and date of inspection", checked: true },
@@ -1482,7 +1494,7 @@ const ARTICLES: Article[] = [
           { text: "Inspector name, company, license number, and signature", checked: false },
         ],
       }},
-      2: { type: "steps", data: [
+      3: { type: "steps", data: [
         { num: "1", title: "Gather property information", desc: "Record the property address, homeowner name, insurance company, claim number (if applicable), and date of inspection. Get roof measurements from satellite tools or field measurements." },
         { num: "2", title: "Inspect and photograph systematically", desc: "Walk every slope, valley, ridge, eave, and penetration. Take wide-angle context shots of each area, then close-up detail shots of every finding. Use a consistent pattern so nothing gets missed." },
         { num: "3", title: "Document each finding", desc: "For every damage finding, record the damage type, specific location on the roof, severity, and measurements. Tag photos with what they show so you can match them to descriptions later." },
@@ -1490,17 +1502,21 @@ const ARTICLES: Article[] = [
         { num: "5", title: "Add Xactimate codes (for insurance)", desc: "If the report supports an insurance claim, map each finding to the correct Xactimate line code with proper units and quantities. This makes the adjuster's job easier and speeds up approval." },
         { num: "6", title: "Compile and deliver the report", desc: "Assemble everything into a clean, professional PDF. Include a cover page, findings summary, individual finding pages with photos and descriptions, and your recommendation. Email it to the client or adjuster." },
       ]},
-      3: { type: "compare", data: {
+      4: { type: "compare", data: {
         before: { label: "Weak Inspection Report", items: ["Camera roll photos with no labels", "No written descriptions of damage", "Missing measurements and quantities", "No roof diagram or location references", "Submitted as loose photos via text message", "No Xactimate codes or pricing"] },
         after: { label: "Strong Inspection Report", items: ["Tagged photos with damage type and roof area", "Detailed narrative for each finding", "Accurate measurements and quantities included", "Findings mapped to specific roof locations", "Professional branded PDF delivered same day", "Xactimate line codes with current pricing"] },
       }},
-      5: { type: "tip", data: { type: "warning", title: "Common Mistake: Relying on Memory", text: "The number one mistake contractors make is inspecting the roof, taking a few photos, and then trying to write the report days later from memory. By the time you sit down to write, you have forgotten which photo goes with which finding, you cannot remember exact locations, and the report ends up vague and unconvincing. Document everything on the roof, in real time, while you are looking at it." } },
+      6: { type: "tip", data: { type: "warning", title: "Common Mistake: Relying on Memory", text: "The number one mistake contractors make is inspecting the roof, taking a few photos, and then trying to write the report days later from memory. By the time you sit down to write, you have forgotten which photo goes with which finding, you cannot remember exact locations, and the report ends up vague and unconvincing. Document everything on the roof, in real time, while you are looking at it." } },
     },
     related: ["roof-damage-report-template","roof-condition-report","roof-inspection-report-software","roofing-photo-documentation-checklist","hail-damage-roof-inspection"],
     sections: [
       {
         heading: "What is a roof inspection report?",
         content: "A roof inspection report is a formal document that records the current condition of a roofing system. It details the materials, measurements, condition, and any damage or deficiencies found during the inspection. A well-written roof inspection report serves as the foundation for repair estimates, insurance claims, real estate transactions, and maintenance planning.\n\nFor contractors, the roof inspection report is one of the most important documents you produce. It is the evidence that supports your repair recommendation, your insurance supplement, or your bid for the job. A strong report builds credibility with homeowners, earns trust from insurance adjusters, and differentiates you from competitors who show up with a clipboard and a verbal estimate.\n\nFor homeowners, the inspection report provides clarity about the condition of their roof, what needs attention, and what it will cost. For insurance adjusters, the report provides the documentation they need to process claims efficiently. For real estate buyers, it provides an objective assessment of one of the most expensive components of the property.\n\nRegardless of who the audience is, a roof inspection report must be thorough, specific, well-organized, and supported by photographic evidence. Vague reports with blurry photos and generic descriptions fail everyone involved."
+      },
+      {
+        heading: "Sample roof inspection report",
+        content: "Here is what the main parts look like when they are filled in. The property and every detail are made up.\n\n• Property: 118 Example Lane, single-family home, inspected at the owner's request after a leak.\n• Inspection: March 4, dry and overcast. The rear dormer was not walked because it was too steep; it was photographed from a ladder.\n• Roof: Architectural asphalt shingles, one layer, about 22 squares, 6/12 pitch, age about 14 years according to the owner.\n• Summary: The roof is worn for its age. One failed pipe boot lines up with the leak. A small area of front-slope shingles and one run of step flashing also need work.\n\nThe findings table below follows the same order every time: where it is, what was seen, how much, and which photo shows it. Each recommendation then points back to a finding:\n\n• Now: Replace the pipe boot and check the decking around it (Findings 1 and 2).\n• Soon: Replace six creased shingles and nine feet of step flashing (Findings 3 and 4).\n• Watch: Check granule loss again next year (Finding 5).\n\nNotice what the sample leaves out. It does not guess what an insurer will cover, and it says which area was not walked. To see a report made for a supplement instead, open our <a href='/roofing-supplement-report-example'>example supplement report</a>.",
       },
       {
         heading: "What to include in a roof inspection report",
@@ -1523,11 +1539,23 @@ const ARTICLES: Article[] = [
         content: "The traditional approach to roof inspection reports involves taking photos on a phone, scribbling notes on paper or a notepad app, and then spending hours at a desk assembling everything into a document. This manual process is slow, error-prone, and does not scale when you have multiple inspections per day.\n\nModern inspection software changes this by moving the documentation process to the roof. Instead of taking random photos and hoping you remember the details later, you capture findings in a structured format while you are looking at the damage.\n\nSupplement Snap takes this a step further for contractors focused on insurance work and supplement recovery. During the inspection or tear-off, your crew captures each finding in the app: a photo tagged with the damage type (decking, flashing, pipe boot, ice and water shield) and the roof area (front slope, valley, chimney). They can add a voice note describing the finding in Spanish or another supported language.\n\nFrom those structured field captures, Supplement Snap generates:\n\n• Professional damage narratives written in the specific, detailed language that adjusters require for claim processing\n• A starting list of line items with your quantities (Xactimate-style CSV on Team and Pro plans); you add item codes and prices\n• An Xactimate-style CSV export on Team and Pro plans, a starting list you review and price yourself\n• A complete, branded PDF report with cover page, findings summary, individual finding pages, and all supporting photos\n\nThe result is a roof inspection report built from what the crew captured on the roof. Everything is captured in real time on the roof, so nothing gets lost or forgotten. The report goes to the adjuster or homeowner the same day, while the inspection is fresh. For contractors who perform multiple inspections per week, this automation is the difference between thorough documentation on every job and cutting corners because there is not enough time to write proper reports.\n\nOnce damage is documented, the next step is writing the supplement. See <a href='/blog/how-to-write-a-roofing-supplement'>how to write a roofing supplement</a>."
       },
       {
+        heading: "What to add for metal, flat, tile and commercial roofs",
+        content: "The template works for any roof. What changes is what you look at. Add these to the condition table:\n\n• Metal roof inspection report: Panel type and gauge if known, seams, exposed fasteners and washers, coating or rust, movement at clips and end laps, and cut edges.\n• Flat roof inspection report: Membrane type, seams, ponding (measure the area and note how long after rain), blisters, drains and scuppers, parapet and edge metal, and soft spots underfoot.\n• Tile roof inspection report: Cracked, slipped or missing tiles, underlayment where you can see it, valley metal, and ridge mortar or foam. Walking on tile can break it, so record how you inspected it.\n• Commercial roof inspection report: A roof plan split into numbered sections, rooftop units and curbs, penetrations, drainage, earlier repairs, warranty details, and who gave you access.\n• Residential roof inspection report: Attic ventilation, signs of leaks indoors, gutters, chimney and skylights.\n• Roof inspection report for insurance: Date of loss, claim number, and photos of each slope with a count or measurement. Describe what you saw and leave coverage to the carrier. See <a href='/blog/hail-damage-roof-inspection'>hail damage roof inspection</a> for that case.\n\nIf you use a drone, say so in the report. A drone shows the surface well, but it cannot tell you whether the decking is soft or a seam is open.",
+      },
+      {
         heading: "Roof inspection report vs roof condition report",
         content: "People search for both names, and they are often used for the same kind of document: a written record of what a roof looks like at a point in time, with photos and notes. Some organizations use roof condition report for a short summary of age, materials and visible condition, and roof inspection report for the more detailed version with measurements and findings. There is no single standard, so ask whoever requested it, such as an insurer, a lender, a buyer or a property manager, what format and detail they expect.",
       },
     ],
     faq: [
+      {
+        q: "Is there a free roof inspection report template?",
+        a: "Yes. This page has one as a printable PDF, a fillable PDF and a Word file. You do not need an account or an email address.",
+      },
+      {
+        q: "What does a roof inspection report look like?",
+        a: "Most are two to six pages: inspection and roof details, a short summary, a table of findings with locations, quantities and photo numbers, recommendations, and the photos. The sample on this page shows the wording.",
+      },
       {
         q: "What is a roof inspection report?",
         a: "A written record of a roof's condition, including materials, measurements, visible damage or wear, and photos, used for repairs, insurance claims, sales and maintenance planning.",
@@ -2180,6 +2208,81 @@ const ARTICLES: Article[] = [
     ]
   },
   {
+    slug: "companycam-pricing",
+    title: "CompanyCam Pricing in 2027: Plans, Extra Users and Real Crew Costs",
+    metaTitle: "CompanyCam Pricing 2027: Plans and Cost by Crew Size",
+    metaDescription: "What CompanyCam costs: Core, Crew and Scale list prices, the $29 extra-user charge, and the total for crews of 2 to 20. Seen on December 21, 2026.",
+    publishedDate: "2026-12-21",
+    related: ["companycam-alternative-roofing-supplements", "best-app-to-document-roof-damage-for-insurance", "roofing-supplement-software-cost", "roofing-photo-documentation-checklist", "best-roofing-crm"],
+    externalLinks: [
+      { text: "CompanyCam pricing (public page)", url: "https://www.companycam.com/pricing" },
+    ],
+    highlight: { label: "Disclosure", value: "We are not CompanyCam", subtext: "Supplement Snap is a different product. Prices come from CompanyCam's public page, seen on December 21, 2026. Check them before you buy." },
+    visuals: {
+      0: { type: "matrix", data: {
+        label: "Plan",
+        headers: ["List price per month", "Users"],
+        rows: [
+          { feature: "Core", values: ["$63", "1 included, limit of 2"] },
+          { feature: "Crew", values: ["$129", "3 included, then $29 each"] },
+          { feature: "Scale", values: ["$199", "3 included, then $29 each"] },
+          { feature: "Enterprise", values: ["Custom quote", "50 or more"] },
+        ],
+      }},
+      1: { type: "matrix", data: {
+        label: "People with a login",
+        headers: ["Crew plan", "Scale plan"],
+        rows: [
+          { feature: "3 people", values: ["$129", "$199"] },
+          { feature: "5 people", values: ["$187", "$257"] },
+          { feature: "8 people", values: ["$274", "$344"] },
+          { feature: "10 people", values: ["$332", "$402"] },
+          { feature: "20 people", values: ["$622", "$692"] },
+        ],
+      }},
+      3: { type: "checklist", data: { title: "Ask before you pay for any photo app", items: [
+        { text: "Is this price for monthly or annual billing?", checked: true },
+        { text: "How many people need their own login?", checked: true },
+        { text: "Are the reports I need on this plan?", checked: true },
+        { text: "How long is the trial, and does it need a card?", checked: true },
+        { text: "Can I export my photos if I leave?", checked: true },
+      ]}},
+    },
+    faq: [
+      { q: "How much does CompanyCam cost per month?", a: "Its pricing page listed Core at $63, Crew at $129 and Scale at $199 per month when we checked on December 21, 2026. Enterprise is a custom quote. The plan cards said billed annually, so ask what month-to-month billing costs." },
+      { q: "How much does each extra CompanyCam user cost?", a: "The page listed additional users at $29 each. Core includes one user with a limit of two. Crew and Scale include three." },
+      { q: "Is CompanyCam free?", a: "The page offered a free trial, but no free plan was shown. It did not say how long the trial lasts or whether a card is needed." },
+      { q: "Is there a cheaper alternative to CompanyCam?", a: "Some photo apps list lower prices, and at least one says it is free. Our CompanyCam alternatives guide compares five options and what each one lists." },
+      { q: "Does CompanyCam write roofing supplements?", a: "Its pricing page describes photos, checklists, job reports and proposals. It did not mention insurance supplements, so ask CompanyCam if you need that." },
+    ],
+    sections: [
+      {
+        heading: "How much does CompanyCam cost?",
+        content: "CompanyCam's pricing page listed three plans with public prices on December 21, 2026: Core at $63 a month, Crew at $129 and Scale at $199. Enterprise is priced by quote.\n\nThe plan cards said billed annually, and the page advertised 20 percent off for annual billing. The page did not clearly say whether the figures below are the annual or the month-to-month rate, so confirm that at checkout.",
+      },
+      {
+        heading: "What it costs for your crew size",
+        content: "The plan price covers three people on Crew and Scale. Everyone after that is $29. For most roofing companies, the number of logins matters more than the plan.\n\nThe table adds the plan price and the extra users. For example, eight people on Crew is $129 plus five extra users at $29, or $274 a month. It treats the $29 as a monthly charge, does not include tax, and uses the list prices above.\n\nCore stops at two users. Two people on Core come to $92 a month.",
+      },
+      {
+        heading: "What each plan adds",
+        content: "• Core: Time-stamped photos and videos, project history, reports from job photos, offline capture, price book and invoicing.\n• Crew: Everything in Core, plus checklists, auto-generated job reports, task assignment, a live map of jobs and proposals.\n• Scale: Everything in Crew, plus unlimited workflow templates and reports, multi-location view, subcontractor access, room measuring, agreements and translated team messages.\n• Enterprise: Single sign-on, a multi-location hub, setup help and a dedicated contact.\n\nThe page said AI features come with Crew and above, not Core. Some plans also have limits on projects, templates and AI credits, so read the comparison table on CompanyCam's page for the plan you want.",
+      },
+      {
+        heading: "Is CompanyCam worth it for a roofer?",
+        content: "It depends on what is slowing you down.\n\n• Worth a look when: Your photos are spread across phones, several crews work at once, or customers ask for progress updates. CompanyCam serves many trades and is built around job photos.\n• Look closer when: Only two or three people take photos, or your roofing CRM already stores them with the job.\n• Probably not enough alone when: Your bottleneck is writing insurance supplements. Organized photos help, but someone still has to turn them into findings, quantities and a request the adjuster can review.\n\nRun one real job through the trial before you add the whole crew.",
+      },
+      {
+        heading: "CompanyCam and Supplement Snap: different jobs",
+        content: "We make Supplement Snap, so read this part with that in mind. CompanyCam is a general job photo app. Supplement Snap does one thing: it documents damage found during tear-off. Your crew photographs it, tags the roof area and adds a note, and the app drafts a description for you to review before you build the PDF report.\n\nSupplement Snap costs $99 a month for one user, $199 for up to three and $299 for up to five. It is not cheaper for a crew that only needs photo storage. The first project is free, so you can compare the two on a real job. See <a href='/pricing'>our pricing</a> and a <a href='/roofing-supplement-report-example'>sample report</a>.\n\nSome companies use both: a photo app for every job, and a supplement tool for insurance work.",
+      },
+      {
+        heading: "Other options to compare",
+        content: "If the price is the problem, see <a href='/blog/companycam-alternative-roofing-supplements'>five CompanyCam alternatives for roofers</a>, which includes a photo app priced per user and one that says it is free. If you are comparing apps for claims, see <a href='/blog/best-app-to-document-roof-damage-for-insurance'>apps to document roof damage for insurance</a>. For supplement tools, see <a href='/blog/roofing-supplement-software-cost'>what roofing supplement software costs</a>.\n\nWhichever app you choose, the photos still have to show the right things. Our <a href='/blog/roofing-photo-documentation-checklist'>photo documentation checklist</a> covers what to take before and during tear-off.",
+      },
+    ],
+  },
+  {
     slug: "companycam-alternative-roofing-supplements",
     title: "5 CompanyCam Alternatives for Roofers (2027)",
     metaTitle: "5 CompanyCam Alternatives for Roofers (2027)",
@@ -2230,7 +2333,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "Why roofers look for a CompanyCam alternative",
-        content: "CompanyCam's pricing page lists plans at $63, $129 and $199 per month, with extra users at $29. The page does not say which billing cycle those figures use, and it notes annual billing saves 20 percent. Its page describes time-stamped photos, project history and job reports. It does not describe insurance workflows, so if you work claims, confirm that its reports meet what your adjuster needs.\n\nThe alternatives below fall into three groups: other photo apps, tools built around roof damage reports, and the photo tools you may already have in your CRM.",
+        content: "CompanyCam's pricing page lists plans at $63, $129 and $199 per month, with extra users at $29 (see <a href='/blog/companycam-pricing'>CompanyCam pricing by crew size</a>). The page does not say which billing cycle those figures use, and it notes annual billing saves 20 percent. Its page describes time-stamped photos, project history and job reports. It does not describe insurance workflows, so if you work claims, confirm that its reports meet what your adjuster needs.\n\nThe alternatives below fall into three groups: other photo apps, tools built around roof damage reports, and the photo tools you may already have in your CRM.",
       },
       {
         heading: "1. Manifold: photo documentation with PDF export",

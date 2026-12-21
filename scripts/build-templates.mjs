@@ -151,6 +151,33 @@ const damageReport = {
   ],
 }
 
+const inspectionReport = {
+  file: "roof-inspection-report-template",
+  title: "Roof Inspection Report",
+  subtitle: "For residential, commercial, metal, tile and flat roofs. Record what you saw, where, how much, and which photo shows it.",
+  blocks: [
+    { t: "h2", text: "Inspection details" },
+    { t: "fields", rows: [["Property address"], ["Owner or client", "Phone or email"], ["Inspection date", "Weather"], ["Inspector name", "Company and license no."], ["Reason for inspection"]] },
+    { t: "h2", text: "Roof details" },
+    { t: "fields", rows: [["Roof type and material", "Approximate age and source"], ["Total area", "Pitch"], ["Number of slopes or sections", "Number of layers"], ["Areas not inspected and why"]] },
+    { t: "h2", text: "Condition by component" },
+    { t: "note", text: "Condition words: Good, Worn, Damaged, Not present, Not inspected. Use one word, then describe anything other than Good in the findings." },
+    { t: "table", cols: [["Component", 34], ["Condition", 20], ["Notes", 30], ["Photo nos.", 16]], rows: 12 },
+    { t: "note", text: "Components to cover: covering or membrane, ridge and hips, valleys, flashing, drip edge, vents and pipe boots, skylights, chimney, gutters, fascia and soffit, decking, attic or interior." },
+    { t: "h2", text: "Findings" },
+    { t: "note", text: "Sample finding (fictional): Rear slope, around the plumbing vent. Rubber pipe boot cracked on the uphill side, gap about 1/4 inch. One boot. Photos 9 and 10. Water stain on the decking below, seen from the attic, photo 14." },
+    { t: "table", cols: [["No.", 7], ["Location", 25], ["What was observed", 36], ["Quantity", 16], ["Photo nos.", 16]], rows: 8 },
+    { t: "h2", text: "Recommendations" },
+    { t: "note", text: "Tie each one to a finding number, and say whether it is needed now, soon or something to watch." },
+    { t: "table", cols: [["Finding", 14], ["Recommended work", 56], ["When", 30]], rows: 6 },
+    { t: "h2", text: "Before you send it" },
+    { t: "checks", items: ["Every finding has a location, a quantity and a photo number", "Overview photos of every slope or section are included", "Areas you could not inspect are listed", "Observations are kept separate from opinions about cause"] },
+    { t: "h2", text: "Sign-off" },
+    { t: "fields", rows: [["Inspector signature", "Date"]] },
+    { t: "note", text: "This report describes visible conditions on the inspection date. It is not a warranty or an engineering report. General guidance, not legal advice." },
+  ],
+}
+
 const repairEstimate = {
   file: "roof-repair-estimate-template",
   title: "Roof Repair Estimate",
@@ -615,7 +642,7 @@ const crewChecklist = {
 
 const write = (name, buf) => { fs.writeFileSync(path.join(OUT, name), buf); console.log(name.padEnd(46), (buf.length / 1024).toFixed(1) + " KB") }
 
-for (const model of [estimate, supplement, damageReport, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
+for (const model of [estimate, supplement, damageReport, inspectionReport, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
   write(`${model.file}.pdf`, buildPdf(model))
   write(`${model.file}-fillable.pdf`, buildPdf(model, { fillable: true }))
   write(`${model.file}.docx`, await buildDocx(model))
