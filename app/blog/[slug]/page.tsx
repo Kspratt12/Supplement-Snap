@@ -2696,12 +2696,107 @@ const ARTICLES: Article[] = [
     related: ["best-roof-estimating-software","xactimate-pricing","roofing-photo-documentation-checklist","xactimate-roof-estimate-supplements","companycam-pricing"],
   },
   {
+    slug: "companycam-review",
+    socialImage: { src: "/blog/companycam-review/card.png", alt: "Key points from the guide: CompanyCam Review for Roofers: Pros, Cons and What Users Say (2027)", width: 1200, height: 630 },
+    title: "CompanyCam Review for Roofers: Pros, Cons and What Users Say (2027)",
+    metaTitle: "CompanyCam Review 2027: Pros, Cons and User Ratings",
+    metaDescription: "An honest CompanyCam review for roofers: app store and Capterra ratings, what users like and complain about, real monthly cost, and who should skip it.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    externalLinks: [
+      { text: "CompanyCam reviews on Capterra", url: "https://www.capterra.com/p/171143/CompanyCam/reviews/" },
+      { text: "CompanyCam on the App Store", url: "https://apps.apple.com/us/app/companycam/id960043499" },
+      { text: "CompanyCam on Google Play", url: "https://play.google.com/store/apps/details?id=com.agilx.companycam" },
+      { text: "CompanyCam pricing", url: "https://companycam.com/pricing" },
+      { text: "CompanyCam: how to cancel", url: "https://help.companycam.com/en/articles/6974546-canceling-your-companycam-subscription" },
+    ],
+    highlight: { label: "Disclosure", value: "We make a different product", subtext: "We make Supplement Snap and have not tested CompanyCam. This review is based on public user reviews and CompanyCam's own pages, read on December 21, 2026." },
+    midCtaAfter: 3,
+    midCtaTitle: "Photos are step one. The report is step two.",
+    midCtaBody: "Supplement Snap turns tear-off photos and notes into a drafted report for you to review. Your first project is free, so you can compare it on a real job.",
+    visuals: {
+      1: { type: "matrix", data: {
+        label: "Where",
+        headers: ["Rating","Number of ratings"],
+        rows: [
+          { feature: "Apple App Store", values: ["4.8 out of 5","About 33,000"] },
+          { feature: "Google Play", values: ["4.7 out of 5","About 8,600"] },
+          { feature: "Capterra", values: ["4.7 out of 5","105"] },
+        ],
+      }},
+      4: { type: "matrix", data: {
+        label: "People with a login",
+        headers: ["Crew, paid monthly","Crew, paid yearly","Scale, paid monthly"],
+        rows: [
+          { feature: "3", values: ["$149","$119","$299"] },
+          { feature: "5", values: ["$217","$177","$367"] },
+          { feature: "8", values: ["$319","$264","$469"] },
+          { feature: "10", values: ["$387","$322","$537"] },
+        ],
+      }},
+      7: { type: "checklist", data: { title: "Test these during the trial", items: [
+        { text: "Take photos somewhere with a weak signal, then check that they all upload", checked: true },
+        { text: "Connect your CRM and see which way the photos sync", checked: true },
+        { text: "Build one report and send it to yourself", checked: true },
+        { text: "Ask what merging two projects does before you try it", checked: true },
+        { text: "Count how many people need their own login", checked: true },
+        { text: "Download a full project, so you know how to get your photos out", checked: true },
+      ]}},
+    },
+    sections: [
+      {
+        heading: "The short answer",
+        content: "CompanyCam is a well-liked photo app for contractors. Users praise how easy it is and how well it keeps job photos in order. The most common complaints we found were about merging projects, weak signal or crashes, and price.\n\nIt fits a roofing company with several people taking photos every day. It is harder to justify for one or two people, or if your main problem is getting insurance supplements written.\n\nWe make a different product and have not used CompanyCam on a job. Everything here comes from public reviews and CompanyCam's own pages.",
+      },
+      {
+        heading: "CompanyCam ratings",
+        content: "The scores are high and close to each other across all three places we checked on December 21, 2026. Phone app ratings include many trades, not only roofers.",
+      },
+      {
+        heading: "What users like",
+        content: "We read the 25 reviews on the first page of <a href='https://www.capterra.com/p/171143/CompanyCam/reviews/'>Capterra's CompanyCam listing</a>, sorted by most helpful. Of those, 21 gave five stars. These points came up again and again:\n\n• Easy to learn: Several said it is simple to pick up. One office manager said it works well even when the crew and the office speak different languages.\n• Photos stay with the job: Pictures are sorted by project, stamped with the time, and kept off personal phones.\n• Works with the CRM: Six reviewers were happy that photos moved into another system, such as JobNimbus or Jobber.\n• Customers can follow along: Roofers liked sending homeowners a link to photos of work they cannot see from the ground.",
+      },
+      {
+        heading: "What users complain about",
+        content: "Eight of the same 25 reviewers said they had no real complaints. These were the issues others raised:\n\n• Merging projects: Three brought this up. One deleted photos by mistake while merging, and another said notes were lost.\n• Signal and stability: Three mentioned weak signal, crashes or outages. CompanyCam says photos taken offline sync later.\n• Price: Two called it expensive. One small company did not want to move to a higher plan just to get checklists.\n• Support: Most comments were positive, but one reviewer in 2021 gave one star over slow replies and downtime.\n\nThis is a small sample, and some of the reviews are several years old. Read the newest ones before you decide.",
+      },
+      {
+        heading: "What CompanyCam costs",
+        content: "Paid monthly, Core is $79, Crew is $149 and Scale is $299. Paid yearly, they work out to $63, $119 and $249 a month. Crew and Scale include three people. Each extra person is $34 a month, or $29 on a yearly plan.\n\nChecklists start on Crew, so many roofing crews will not find Core enough. See our <a href='/blog/companycam-pricing'>CompanyCam pricing guide</a> for every plan and crew size.",
+      },
+      {
+        heading: "Which roofing software does it connect to?",
+        content: "CompanyCam's <a href='https://companycam.com/integrations'>integrations page</a> includes these:\n\n• AccuLynx: A new job creates a matching project, and photos go back to the job.\n• JobNimbus: Jobs and photos sync between the two.\n• Roofr: Signed proposals and roof reports are saved back to the project.\n• QuickBooks Online: Customers and invoices can create new projects.\n\nCheck whether your CRM already stores photos well enough. If it does, you may be paying twice. Our guides to <a href='/blog/jobnimbus-pricing'>JobNimbus</a>, <a href='/blog/acculynx-pricing'>AccuLynx</a> and <a href='/blog/roofr-pricing'>Roofr</a> cover what those cost.",
+      },
+      {
+        heading: "Canceling and keeping your photos",
+        content: "Only an account admin can cancel, and only on the website. You keep access until the end of the period you paid for. Yearly plans are not refunded.\n\nCompanyCam says it does not delete your photos when you cancel, but it recommends downloading them first because that could change. You can download a whole project at once. We did not find a way to download the entire account in one step, so a company with hundreds of jobs should plan for that.",
+      },
+      {
+        heading: "Who should use it, and who should skip it",
+        content: "• Good fit: You have three or more people taking photos, and pictures are scattered across phones and texts.\n• Good fit: You want to show homeowners the work as it happens.\n• Skip it for now: You work alone, or your CRM already keeps photos with the job.\n• Look at something else: You need help turning damage photos into an insurance supplement. We found nothing about supplements on the CompanyCam pages we read.\n\nWant other choices? See <a href='/blog/companycam-alternative-roofing-supplements'>five CompanyCam alternatives for roofers</a>.",
+      },
+      {
+        heading: "CompanyCam vs. Supplement Snap",
+        content: "These do different jobs. CompanyCam stores and shares photos for every kind of project. <a href='/roofing-supplement-software'>Supplement Snap</a> is for one moment: your crew opens up a roof and finds damage the insurance estimate missed.\n\nYour crew takes the photos, tags the roof area and adds a note. The app drafts a description of each finding for you to review, and paid plans turn it into a PDF you can send to the adjuster. It is not a place to store every job photo.\n\nIt costs <a href='/pricing'>$99 to $299 a month</a>, so it is not a cheaper version of CompanyCam. Some companies will want both. Start with the free project, or look at a <a href='/roofing-supplement-report-example'>sample report</a>.",
+      },
+    ],
+    faq: [
+      { q: "Is CompanyCam worth it?", a: "It can be for a crew of three or more that takes photos every day. If you work alone or your CRM already stores job photos, it is harder to justify the cost." },
+      { q: "What are the main complaints about CompanyCam?", a: "In the 25 Capterra reviews we read, people mentioned trouble merging projects, weak signal or crashes, and price. Most reviewers still gave it five stars." },
+      { q: "Does CompanyCam have a free trial?", a: "Yes. Its roofing page offers a 14-day free trial." },
+      { q: "Does CompanyCam work without service?", a: "CompanyCam says you can take photos offline and they sync when you are connected again. A few reviewers had trouble in weak-signal areas, so test it on one of your own jobs." },
+      { q: "Do I lose my photos if I cancel CompanyCam?", a: "CompanyCam says photos are not deleted when you cancel, but it recommends downloading them first." },
+    ],
+    related: ["companycam-pricing","companycam-alternative-roofing-supplements","roofing-photo-documentation-checklist","best-app-to-document-roof-damage-for-insurance"],
+  },
+  {
     slug: "companycam-pricing",
     title: "CompanyCam Pricing in 2027: Plans, Extra Users and Real Crew Costs",
     metaTitle: "CompanyCam Pricing 2027: Plans and Cost by Crew Size",
-    metaDescription: "What CompanyCam costs: Core, Crew and Scale list prices, the $29 extra-user charge, and the total for crews of 2 to 20. Seen on December 21, 2026.",
+    metaDescription: "CompanyCam costs $79 to $299 a month, or less if you pay yearly. See every plan, the extra-user charge and the total for crews of 2 to 20.",
     publishedDate: "2026-12-21",
-    related: ["companycam-alternative-roofing-supplements", "best-app-to-document-roof-damage-for-insurance", "roofing-supplement-software-cost", "roofing-photo-documentation-checklist", "best-roofing-crm"],
+    related: ["companycam-review", "companycam-alternative-roofing-supplements", "best-app-to-document-roof-damage-for-insurance", "roofing-supplement-software-cost", "roofing-photo-documentation-checklist", "best-roofing-crm"],
     externalLinks: [
       { text: "CompanyCam pricing (public page)", url: "https://www.companycam.com/pricing" },
     ],
@@ -2709,23 +2804,24 @@ const ARTICLES: Article[] = [
     visuals: {
       0: { type: "matrix", data: {
         label: "Plan",
-        headers: ["List price per month", "Users"],
+        headers: ["Paid monthly","Paid yearly, per month","Users included"],
         rows: [
-          { feature: "Core", values: ["$63", "1 included, limit of 2"] },
-          { feature: "Crew", values: ["$129", "3 included, then $29 each"] },
-          { feature: "Scale", values: ["$199", "3 included, then $29 each"] },
-          { feature: "Enterprise", values: ["Custom quote", "50 or more"] },
+          { feature: "Core", values: ["$79","$63","1, limit of 2"] },
+          { feature: "Crew", values: ["$149","$119","3"] },
+          { feature: "Scale", values: ["$299","$249","3"] },
+          { feature: "Extra user", values: ["$34","$29","Each"] },
+          { feature: "Enterprise", values: ["Quote","Quote","50 or more"] },
         ],
       }},
       1: { type: "matrix", data: {
-        label: "People with a login",
-        headers: ["Crew plan", "Scale plan"],
+        label: "People",
+        headers: ["Crew, monthly","Crew, yearly","Scale, monthly","Scale, yearly"],
         rows: [
-          { feature: "3 people", values: ["$129", "$199"] },
-          { feature: "5 people", values: ["$187", "$257"] },
-          { feature: "8 people", values: ["$274", "$344"] },
-          { feature: "10 people", values: ["$332", "$402"] },
-          { feature: "20 people", values: ["$622", "$692"] },
+          { feature: "3", values: ["$149","$119","$299","$249"] },
+          { feature: "5", values: ["$217","$177","$367","$307"] },
+          { feature: "8", values: ["$319","$264","$469","$394"] },
+          { feature: "10", values: ["$387","$322","$537","$452"] },
+          { feature: "20", values: ["$727","$612","$877","$742"] },
         ],
       }},
       3: { type: "checklist", data: { title: "Ask before you pay for any photo app", items: [
@@ -2737,20 +2833,20 @@ const ARTICLES: Article[] = [
       ]}},
     },
     faq: [
-      { q: "How much does CompanyCam cost per month?", a: "Its pricing page listed Core at $63, Crew at $129 and Scale at $199 per month when we checked on December 21, 2026. Enterprise is a custom quote. The plan cards said billed annually, so ask what month-to-month billing costs." },
-      { q: "How much does each extra CompanyCam user cost?", a: "The page listed additional users at $29 each. Core includes one user with a limit of two. Crew and Scale include three." },
-      { q: "Is CompanyCam free?", a: "The page offered a free trial, but no free plan was shown. It did not say how long the trial lasts or whether a card is needed." },
+      { q: "How much does CompanyCam cost per month?", a: "Paid monthly, Core is $79, Crew is $149 and Scale is $299. Paid yearly, they work out to $63, $119 and $249 a month. Enterprise is a custom quote. We checked on December 21, 2026." },
+      { q: "How much does each extra CompanyCam user cost?", a: "$34 a month on monthly billing, or $29 a month on a yearly plan. Core includes one user with a limit of two. Crew and Scale include three." },
+      { q: "Is CompanyCam free?", a: "No free plan was shown. CompanyCam's roofing page offers a 14-day free trial. We did not see whether a card is needed." },
       { q: "Is there a cheaper alternative to CompanyCam?", a: "Some photo apps list lower prices, and at least one says it is free. Our CompanyCam alternatives guide compares five options and what each one lists." },
       { q: "Does CompanyCam write roofing supplements?", a: "Its pricing page describes photos, checklists, job reports and proposals. It did not mention insurance supplements, so ask CompanyCam if you need that." },
     ],
     sections: [
       {
         heading: "How much does CompanyCam cost?",
-        content: "CompanyCam's pricing page listed three plans with public prices on December 21, 2026: Core at $63 a month, Crew at $129 and Scale at $199. Enterprise is priced by quote.\n\nThe plan cards said billed annually, and the page advertised 20 percent off for annual billing. The page did not clearly say whether the figures below are the annual or the month-to-month rate, so confirm that at checkout.",
+        content: "CompanyCam costs $79 a month for Core, $149 for Crew and $299 for Scale when you pay monthly. If you pay for a year up front, that drops to $63, $119 and $249 a month. Enterprise is priced by quote.\n\nThese come from the plan cards on <a href='https://companycam.com/pricing'>CompanyCam's pricing page</a> on December 21, 2026. The comparison table lower on the same page showed different numbers for Crew and Scale, $129 and $199. We used the plan cards, so confirm the price at checkout.",
       },
       {
         heading: "What it costs for your crew size",
-        content: "The plan price covers three people on Crew and Scale. Everyone after that is $29. For most roofing companies, the number of logins matters more than the plan.\n\nThe table adds the plan price and the extra users. For example, eight people on Crew is $129 plus five extra users at $29, or $274 a month. It treats the $29 as a monthly charge, does not include tax, and uses the list prices above.\n\nCore stops at two users. Two people on Core come to $92 a month.",
+        content: "Crew and Scale include three people. Everyone after that is $34 a month, or $29 on a yearly plan. For most roofing companies, the number of logins matters more than the plan.\n\nThe table adds the plan price and the extra users, before tax. For example, eight people on Crew paid monthly is $149 plus five extra users at $34, or $319 a month.\n\nCore stops at two users. Two people on Core come to $113 a month, or $92 on a yearly plan. Yearly plans are paid up front and are not refunded, so make sure of your head count first.",
       },
       {
         heading: "What each plan adds",
@@ -2758,7 +2854,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "Is CompanyCam worth it for a roofer?",
-        content: "It depends on what is slowing you down.\n\n• Worth a look when: Your photos are spread across phones, several crews work at once, or customers ask for progress updates. CompanyCam serves many trades and is built around job photos.\n• Look closer when: Only two or three people take photos, or your roofing CRM already stores them with the job.\n• Probably not enough alone when: Your bottleneck is writing insurance supplements. Organized photos help, but someone still has to turn them into findings, quantities and a request the adjuster can review.\n\nRun one real job through the trial before you add the whole crew.",
+        content: "It depends on what is slowing you down.\n\n• Worth a look when: Your photos are spread across phones, several crews work at once, or customers ask for progress updates. CompanyCam serves many trades and is built around job photos.\n• Look closer when: Only two or three people take photos, or your roofing CRM already stores them with the job.\n• Probably not enough alone when: Your bottleneck is writing insurance supplements. Organized photos help, but someone still has to turn them into findings, quantities and a request the adjuster can review.\n\nRun one real job through the trial before you add the whole crew. For what users like and dislike, read our <a href='/blog/companycam-review'>CompanyCam review</a>.",
       },
       {
         heading: "CompanyCam and Supplement Snap: different jobs",
@@ -2821,7 +2917,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "Why roofers look for a CompanyCam alternative",
-        content: "CompanyCam's pricing page lists plans at $63, $129 and $199 per month, with extra users at $29 (see <a href='/blog/companycam-pricing'>CompanyCam pricing by crew size</a>). The page does not say which billing cycle those figures use, and it notes annual billing saves 20 percent. Its page describes time-stamped photos, project history and job reports. It does not describe insurance workflows, so if you work claims, confirm that its reports meet what your adjuster needs.\n\nThe alternatives below fall into three groups: other photo apps, tools built around roof damage reports, and the photo tools you may already have in your CRM.",
+        content: "CompanyCam's plans cost $79, $149 and $299 a month, or $63, $119 and $249 a month when you pay yearly, as of December 21, 2026. Extra users are $34 or $29 (see <a href='/blog/companycam-pricing'>CompanyCam pricing by crew size</a> and our <a href='/blog/companycam-review'>CompanyCam review</a>). Its page describes time-stamped photos, project history and job reports. It does not describe insurance workflows, so if you work claims, confirm that its reports meet what your adjuster needs.\n\nThe alternatives below fall into three groups: other photo apps, tools built around roof damage reports, and the photo tools you may already have in your CRM.",
       },
       {
         heading: "1. Manifold: photo documentation with PDF export",
@@ -5152,7 +5248,7 @@ const ARTICLES: Article[] = [
       2: { type: "matrix", data: {
         headers: ["Built for", "Price as listed", "Trial as listed"],
         rows: [
-          { feature: "CompanyCam", values: ["General job photos and reports for many trades", "Core $63, Crew $129, Scale $199 per month; extra users $29 (page does not say which billing cycle)", "Free trial; length not shown"] },
+          { feature: "CompanyCam", values: ["General job photos and reports for many trades", "Core $79, Crew $149, Scale $299 per month; extra users $34. Lower if paid yearly", "14-day free trial, per its roofing page"] },
           { feature: "Manifold", values: ["Photo documentation with PDF export and share links", "Photo $16 per user per month; Photo + Scan $24; no seat minimum per its page", "14 days, no card"] },
           { feature: "LibreCam", values: ["Free photo capture for crews, with offline mode", "$0 for unlimited users, per its own page", "Not applicable"] },
           { feature: "Roof Report Pro", values: ["AI damage tagging and PDF inspection reports", "Not checked here", "Not checked here"] },
@@ -5180,7 +5276,7 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "The 5 apps side by side",
-        content: "The table lists what each company publishes. These tools do different jobs, so a lower price is not the same work for less. A few notes on the numbers:\n\nCompanyCam's pricing page shows $63, $129 and $199 per month but does not say which billing cycle those figures use, and it notes annual billing saves 20 percent. Manifold's page lists $16 per user per month with no seat minimum, while one third-party roundup reported a minimum, so confirm with Manifold. LibreCam's figures are its own claims on a page it wrote.",
+        content: "The table lists what each company publishes. These tools do different jobs, so a lower price is not the same work for less. A few notes on the numbers:\n\nCompanyCam's prices are for monthly billing, checked on December 21, 2026. Paid yearly, they drop to $63, $119 and $249 a month. Manifold's page lists $16 per user per month with no seat minimum, while one third-party roundup reported a minimum, so confirm with Manifold. LibreCam's figures are its own claims on a page it wrote.",
       },
       {
         heading: "Photo apps and documentation tools are different things",
