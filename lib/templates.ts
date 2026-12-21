@@ -99,6 +99,19 @@ export const TEMPLATES: Template[] = [
     ],
   },
   {
+    id: "roof-maintenance-checklist",
+    title: "Roof maintenance checklist",
+    description: "What to check from the ground, at the gutters, on the roof and in the attic, plus a repair list and a log for each visit.",
+    guideHref: "/blog/roof-maintenance-checklist",
+    guideLabel: "What to check and when",
+    preview: { src: "/templates/previews/roof-maintenance-checklist-preview.jpg", alt: "First page of the free roof maintenance checklist (PDF version), a blank form ready to fill in", width: 900, height: 1165 },
+    files: [
+      { format: "PDF", href: "/downloads/roof-maintenance-checklist.pdf", note: "Print and fill in by hand" },
+      { format: "Fillable PDF", href: "/downloads/roof-maintenance-checklist-fillable.pdf", note: "Type into it on screen, then save or print" },
+      { format: "Word", href: "/downloads/roof-maintenance-checklist.docx", note: "Edit on your computer" },
+    ],
+  },
+  {
     id: "roofing-certificate-of-completion",
     title: "Roofing certificate of completion",
     description: "Job and claim details, the work completed, permit and inspection, anything still to be done, warranty dates and signatures for the contractor and owner.",
