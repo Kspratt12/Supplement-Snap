@@ -86,6 +86,19 @@ export const TEMPLATES: Template[] = [
     ],
   },
   {
+    id: "roof-condition-report-template",
+    title: "Roof condition report template",
+    description: "A dated snapshot of a roof: overall summary, a condition table for each part, items that need attention, and what could not be inspected. Handy before a sale, a policy review or repair planning.",
+    guideHref: "/blog/roof-condition-report",
+    guideLabel: "See a filled-in sample",
+    preview: { src: "/templates/previews/roof-condition-report-template-preview.jpg", alt: "First page of the free roof condition report template (PDF version), a blank form ready to fill in", width: 900, height: 1165 },
+    files: [
+      { format: "PDF", href: "/downloads/roof-condition-report-template.pdf", note: "Print and fill in by hand" },
+      { format: "Fillable PDF", href: "/downloads/roof-condition-report-template-fillable.pdf", note: "Type into it on screen, then save or print" },
+      { format: "Word", href: "/downloads/roof-condition-report-template.docx", note: "Edit on your computer" },
+    ],
+  },
+  {
     id: "roof-repair-estimate-template",
     title: "Roof repair estimate template",
     description: "For a limited repair rather than a full replacement: the problem, the repair scope, line items, what could change the price, terms and a signature line.",

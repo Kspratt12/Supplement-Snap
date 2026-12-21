@@ -10,6 +10,7 @@
 //   /blog/roofing-estimate-template
 //   /blog/roofing-supplement-template
 //   /blog/roof-damage-report-template
+//   /blog/roof-condition-report
 //   /blog/roof-repair-estimate-template
 //   /blog/good-better-best-roofing-proposal-template
 
@@ -175,6 +176,33 @@ const inspectionReport = {
     { t: "h2", text: "Sign-off" },
     { t: "fields", rows: [["Inspector signature", "Date"]] },
     { t: "note", text: "This report describes visible conditions on the inspection date. It is not a warranty or an engineering report. General guidance, not legal advice." },
+  ],
+}
+
+const conditionReport = {
+  file: "roof-condition-report-template",
+  title: "Roof Condition Report",
+  subtitle: "A dated snapshot of the roof. Record what you saw, what you could not see, and which photo shows it.",
+  blocks: [
+    { t: "h2", text: "About this report" },
+    { t: "fields", rows: [["Property address"], ["Prepared for", "Reason for the report"], ["Date of visit", "Weather"], ["How the roof was viewed (on the roof, ground, drone, attic)"]] },
+    { t: "h2", text: "The roof" },
+    { t: "fields", rows: [["Material", "Approximate age and source"], ["Number of slopes", "Number of layers (if known)"], ["Past repairs, if known"]] },
+    { t: "h2", text: "Overall summary" },
+    { t: "note", text: "Two or three sentences. Example: Normal wear for its age. Two items need repair now, a cracked pipe boot and four creased shingles." },
+    { t: "lines", n: 3 },
+    { t: "h2", text: "Condition by area" },
+    { t: "note", text: "Condition words: Good, Worn, Damaged, Not present, Not inspected. Areas to cover: each slope, ridge and hips, valleys, flashing, vents and pipe boots, skylights, chimney, gutters, fascia and soffit, attic." },
+    { t: "table", cols: [["Area", 26], ["Condition", 18], ["What was seen", 40], ["Photo nos.", 16]], rows: 12 },
+    { t: "h2", text: "Items that need attention" },
+    { t: "note", text: "Keep these apart from the observations above. Say whether each one is needed now, soon or something to watch." },
+    { t: "table", cols: [["Item and location", 40], ["Suggested next step", 40], ["When", 20]], rows: 5 },
+    { t: "h2", text: "Not inspected" },
+    { t: "note", text: "List any area you could not see or reach, and why." },
+    { t: "lines", n: 2 },
+    { t: "h2", text: "Prepared by" },
+    { t: "fields", rows: [["Name", "Company and license no."], ["Signature", "Date"]] },
+    { t: "note", text: "This report describes visible conditions on the date of the visit. It is not a warranty, a certification or an engineering report, and it does not decide insurance coverage." },
   ],
 }
 
@@ -642,7 +670,7 @@ const crewChecklist = {
 
 const write = (name, buf) => { fs.writeFileSync(path.join(OUT, name), buf); console.log(name.padEnd(46), (buf.length / 1024).toFixed(1) + " KB") }
 
-for (const model of [estimate, supplement, damageReport, inspectionReport, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
+for (const model of [estimate, supplement, damageReport, inspectionReport, conditionReport, repairEstimate, goodBetterBest, supplementTracker, tearOffLog, crewChecklist]) {
   write(`${model.file}.pdf`, buildPdf(model))
   write(`${model.file}-fillable.pdf`, buildPdf(model, { fillable: true }))
   write(`${model.file}.docx`, await buildDocx(model))

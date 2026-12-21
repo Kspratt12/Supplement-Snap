@@ -2517,55 +2517,63 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "supplemental-roofing-estimate-explained",
-    images: { 0: { src: "/blog/supplemental-roofing-estimate-explained/card.png", alt: "Key points from the guide: What Is a Supplemental Roofing Estimate? When It Applies and What It Includes", width: 1200, height: 630 } },
+    images: { 0: { src: "/blog/supplemental-roofing-estimate-explained/card.png", alt: "Key points from the guide: Supplemental Roofing Estimate: Example, Template and How to Submit One", width: 1200, height: 630 } },
     downloads: "roofing-supplement-template",
-    title: "What Is a Supplemental Roofing Estimate? When It Applies and What It Includes",
-    metaTitle: "Supplemental Roofing Estimate: What It Is and How It Works",
-    metaDescription: "A supplemental roofing estimate asks the insurer to cover damage found after the first estimate. Learn when it applies, what it includes, and how to submit one.",
+    title: "Supplemental Roofing Estimate: Example, Template and How to Submit One",
+    metaTitle: "Supplemental Roofing Estimate: Example, Template and Steps",
+    metaDescription: "See a sample supplemental roofing estimate with line items and totals, download a free template, and follow the steps to submit one to the insurance company.",
     publishedDate: "2026-10-23",
-    updatedDate: "2026-10-25",
+    updatedDate: "2026-12-21",
     visuals: {
-      5: { type: "matrix", data: {
-        headers: ["Who it goes to", "What it does"],
+      1: { type: "matrix", data: {
+        label: "Item (fictional sample)",
+        headers: ["Where and why","Quantity","Unit price","Amount","Photos"],
         rows: [
-          { feature: "Supplement (supplemental roofing estimate)", values: ["The insurance carrier", "Requests payment for items missing from the original estimate"] },
-          { feature: "Change order", values: ["The property owner", "Changes the scope or price of the contractor's agreement"] },
-          { feature: "Revised estimate", values: ["Issued by the carrier", "Shows what the carrier approved after reviewing a supplement or reinspecting"] },
+          { feature: "Roof decking", values: ["Rear slope. Soft boards found after tear-off","96 SF","$3.25","$312.00","12 to 16"] },
+          { feature: "Drip edge", values: ["Front eave. None installed, not in the first estimate","44 LF","$2.75","$121.00","17, 18"] },
+          { feature: "Ice and water shield", values: ["Rear valley. Left out of the first estimate","120 SF","$1.90","$228.00","19 to 21"] },
+          { feature: "Step flashing", values: ["Left wall. Rusted through, seen once shingles came off","18 LF","$11.50","$207.00","22 to 24"] },
+          { feature: "Supplement total", values: ["Requested in addition to the first estimate","","","$868.00",""] },
+        ],
+      }},
+      5: { type: "matrix", data: {
+        label: "Document",
+        headers: ["Who it goes to","What it does"],
+        rows: [
+          { feature: "Supplemental estimate", values: ["The insurance carrier","Requests payment for items missing from the first estimate"] },
+          { feature: "Change order", values: ["The property owner","Changes the scope or price of the contractor's agreement"] },
+          { feature: "Revised estimate", values: ["Issued by the carrier","Shows what the carrier approved after its review"] },
         ],
       }},
     },
     sections: [
       {
-        heading: "What a supplemental roofing estimate is",
-        content: "A supplemental roofing estimate, usually called a roofing supplement, is a request sent to an insurance company for additional costs that were not in the original claim estimate. It is most often needed when work begins and the crew finds damage or conditions that could not be seen before the old roof came off.\n\nThe insurer decides whether the items are covered. A supplement is a documented request, not a guaranteed payment.",
+        heading: "What is a supplemental roofing estimate?",
+        content: "A supplemental roofing estimate is a request to the insurance company to pay for roof work that was missing from its first estimate. Most contractors just call it a supplement. It lists each added item with a quantity, a price and photo proof, and it is usually sent after tear-off, when the crew can see what was under the shingles.\n\nThe insurer decides whether the items are covered. A supplement is a documented request, not a guaranteed payment.\n\nThe free template below has the cover page, findings and line-item table ready to fill in.",
       },
       {
-        heading: "Why the first estimate is often incomplete",
-        content: "The first estimate is usually written from an inspection of the roof surface, sometimes with aerial measurements. Anything under the shingles is invisible at that point.\n\nCommon reasons a supplement comes up:\n\n• Decking: Soft or rotted boards found after tear-off.\n• Flashing: Corroded or failed flashing at chimneys, walls and valleys.\n• Underlayment and ice and water shield: Conditions that differ from what the estimate assumed.\n• Quantities: Measurements or counts that differ from the original estimate.\n• Code or manufacturer requirements: Items required for the repair that were left out.",
+        heading: "Supplemental roofing estimate example",
+        content: "This sample is made up. The property, quantities and prices are only there to show the layout, so do not use them as a price guide. Say the carrier's first estimate came to $14,200.00. The crew removes the old roof and finds four things that estimate did not include.\n\nIf the carrier approved every line, the claim would go from $14,200.00 to $15,068.00. It might also approve some lines, change a quantity or ask for more photos.\n\nLook at what each line gives the adjuster: where it is, how much, and which photos show it. The decking line is 96 square feet because three sheets of 4 by 8 decking were replaced, and 3 x 32 = 96. For a full package with photos, open the <a href='/roofing-supplement-report-example'>sample supplement report</a>.",
       },
       {
-        heading: "What a supplement request should include",
-        content: "Adjusters respond best to a package they can verify quickly:\n\n1. Claim details: Carrier, claim number, date of loss and adjuster.\n2. Findings: Each item described factually, with its location.\n3. Photos: Wide and close-up shots taken before the condition was covered.\n4. Measurements: Quantities that match the notes and the line items.\n5. Line items: Which estimate items each finding supports.\n6. Supporting documents: Measurement reports, invoices or code references where relevant.\n\nUse the <a href='/free-roofing-supplement-checklist'>free roofing supplement checklist</a> to confirm nothing is missing, and see the <a href='/roofing-supplement-report-example'>sample report</a> for the format.",
+        heading: "Why the first roof estimate is often incomplete",
+        content: "The first estimate is usually written from the roof surface, sometimes with aerial measurements. Nobody can see under the shingles at that point.\n\nCommon reasons a supplement comes up:\n\n• Decking: Soft or rotted boards found after tear-off.\n• Flashing: Rusted or failed flashing at chimneys, walls and valleys.\n• Underlayment and ice and water shield: Missing from the estimate, or different from what it assumed.\n• Quantities: Measurements or counts that do not match the roof.\n• Code or manufacturer requirements: Items the repair needs that were left out.\n\nThe <a href='/blog/what-can-you-supplement-on-a-roof-claim'>roofing supplement list</a> goes through 12 items worth checking on every job.",
       },
       {
-        heading: "How the process usually runs",
-        content: "1. The crew finds a condition during tear-off and photographs it.\n2. The contractor notifies the adjuster and documents the finding.\n3. The contractor submits the supplement package.\n4. The adjuster reviews it, may request more information or reinspect, and then approves, adjusts or denies the items.\n5. The contractor follows up and records the outcome.\n\nTimelines and requirements vary by carrier and claim. If a request is denied, read the stated reason and see <a href='/blog/roofing-supplement-denied-what-to-do'>what to do when a supplement is denied</a>.",
+        heading: "What to include in a supplemental estimate",
+        content: "Send a package the adjuster can check quickly:\n\n1. Claim details: Carrier, claim number, date of loss and adjuster.\n2. Findings: What you found and where, in plain words.\n3. Photos: Wide and close-up shots, taken before the area was covered.\n4. Measurements: Quantities that match your notes and your line items.\n5. Line items: Item, quantity, unit and price, using the same price list as the first estimate.\n6. Backup: Measurement reports, invoices or the code section, when they apply.\n\nRun it through the <a href='/free-roofing-supplement-checklist'>free roofing supplement checklist</a> before you send it.",
       },
       {
-        heading: "Doing it yourself or using software",
-        content: "Plenty of contractors write supplements by hand. The slow parts are matching photos to findings and building a clean report. <a href='/roofing-supplement-software'>Roofing supplement software</a> like Supplement Snap helps with exactly that: you capture and describe findings on the roof, and it assembles the report for the adjuster. Compare approaches in <a href='/roofing-supplement-software-vs-spreadsheets'>software vs. spreadsheets</a>.\n\nNo tool can guarantee coverage or approval. That depends on the claim, the policy and the carrier. For the full walkthrough, read <a href='/blog/how-to-write-a-roofing-supplement'>how to write a roofing supplement</a>.",
+        heading: "How to submit a supplemental roofing estimate",
+        content: "1. Photograph the problem before new materials cover it. Take one wide shot and one close-up with a tape measure in the frame.\n2. Tell the adjuster what you found, and ask whether they want to see it before you continue.\n3. Write each finding as a location, a quantity and a short description. Leave out causes you cannot show.\n4. Put the findings and line items in one PDF, with the claim number on the first page.\n5. Email it with a short note. Here is a <a href='/blog/roofing-supplement-email-to-adjuster'>supplement email you can copy</a>.\n6. Set a follow-up date and record every contact in a <a href='/blog/roofing-supplement-follow-up-log'>follow-up log</a>.\n7. If the carrier cuts or denies an item, read the reason first, then see <a href='/blog/roofing-supplement-denied-what-to-do'>what to do when a supplement is denied</a>.\n\nTiming depends on the carrier and the claim. We cover it in <a href='/blog/how-long-does-a-roofing-supplement-take'>how long a roofing supplement takes</a>.",
       },
       {
-        heading: "Supplemental estimate, supplement and change order: what is the difference?",
-        content: "People use these words loosely, so it helps to separate them. A supplemental roofing estimate, usually called a supplement, is sent to the insurance carrier to request payment for items missing from the original claim estimate. A change order is an agreement between the contractor and the property owner that changes the scope or price of the job. A revised estimate is what the carrier issues after it reviews a supplement or reinspects the roof.\n\nIn insurance work, supplement and supplemental mean the same request. The table shows how they differ from the other terms.",
+        heading: "Supplemental estimate vs. change order vs. revised estimate",
+        content: "These three get mixed up on job sites. The main difference is who receives each one.\n\nIn insurance work, supplement, supplemental and supplemental estimate all mean the same request.",
       },
       {
-        heading: "A fictional example",
-        content: "This example is made up to show the idea, and the quantities are not typical of any real claim.\n\nThe carrier's estimate covers tear-off and new shingles on a two-slope roof. During tear-off, the crew finds three sheets of soft decking on the rear slope and no drip edge along one eave. The crew photographs each area with a tape measure in the frame, notes where it is and when it was found, and records the quantities. The supplement then lists two findings, decking and drip edge, each with its location, quantity, photo numbers and a plain description, in the format the adjuster uses. The adjuster reviews it and decides what to approve.\n\nThe point is the evidence: what was found, where, how much, and proof that it was not visible before work began. See <a href='/roofing-supplement-report-example'>a sample supplement report</a>.",
-      },
-      {
-        heading: "How to request one, step by step",
-        content: "1. Document hidden damage before new materials cover it, with wide and close photos and a measurement.\n2. Write each finding as a location, a quantity and a plain description, without guessing at causes you cannot show.\n3. Put the findings and line items in one organized PDF with the claim number on the first page.\n4. Email it to the adjuster with a short note, using our <a href='/blog/roofing-supplement-email-to-adjuster'>supplement email template</a>.\n5. Note a follow-up date and track every contact in a <a href='/blog/roofing-supplement-follow-up-log'>follow-up log</a>.\n6. If it is denied or reduced, see <a href='/blog/roofing-supplement-denied-what-to-do'>what to do next</a>.\n\nThe <a href='/blog/what-can-you-supplement-on-a-roof-claim'>list of common supplement items</a> shows what contractors typically check for, and <a href='/blog/how-long-does-a-roofing-supplement-take'>how long a supplement takes</a> explains the timing.",
+        heading: "Supplemental estimating services, or doing it yourself",
+        content: "A supplemental estimating service is a company that writes the supplement for you and often deals with the carrier's questions. You still have to send the photos, measurements and notes, because nobody at a desk can see your tear-off. Before you sign up, ask how they charge, who talks to the adjuster, and what your state allows them to do on a claim.\n\nDoing it in-house costs you time instead. The slow part is matching photos to findings and laying out the report. <a href='/roofing-supplement-software'>Supplement Snap</a> handles that part: your crew takes photos and voice notes on the roof, and it drafts a report for you to review. PDF reports and email are on paid plans.\n\nWe compare both routes in <a href='/blog/roofing-supplement-companies-vs-software'>roofing supplement services vs. doing it in-house</a>. Neither one can guarantee approval, because that depends on the claim, the policy and the carrier.",
       },
     ],
     faq: [
@@ -2594,6 +2602,10 @@ const ARTICLES: Article[] = [
         a: "A supplement is a request to the insurance carrier. A change order is an agreement between the contractor and the property owner that changes the scope or price of the work.",
       },
       {
+        q: "What does a supplemental estimating service do?",
+        a: "It writes the supplement for the contractor, using the contractor's photos, measurements and notes, and often handles questions from the carrier. Fees and services differ, so ask how the company charges and who contacts the adjuster.",
+      },
+      {
         q: "Can a homeowner request a supplement?",
         a: "The policyholder can ask the carrier to review additional damage, and contractors often prepare the documentation. Who may submit or negotiate varies by state, so see our guide on what contractors may and may not do on a claim.",
       },
@@ -2602,10 +2614,10 @@ const ARTICLES: Article[] = [
         a: "Ask for the reason in writing, review your documentation, and consider a reinspection or other options in the policy. See our guide on what to do when a supplement is denied.",
       },
     ],
-    midCtaAfter: 1,
+    midCtaAfter: 3,
     midCtaTitle: "Capture this on the roof, not from memory.",
     midCtaBody: "Supplement Snap lets your crew take photos and voice notes at tear-off and drafts a report you review before sending. Your first project is free.",
-    related: ["how-to-write-a-roofing-supplement", "roofing-supplement-email-to-adjuster", "what-can-you-supplement-on-a-roof-claim", "roofing-supplement-denied-what-to-do"],
+    related: ["how-to-write-a-roofing-supplement", "roofing-supplement-companies-vs-software", "roofing-supplement-email-to-adjuster", "what-can-you-supplement-on-a-roof-claim", "roofing-supplement-denied-what-to-do"],
   },
   {
     slug: "xactimate-roofing-estimate-example",
@@ -3174,10 +3186,10 @@ const ARTICLES: Article[] = [
     socialImage: { src: "/blog/roof-damage-report-template/card.png", alt: "Key points from the guide: Roof Damage Report Template: Sections, Example and Checklist", width: 1200, height: 630 },
     images: { 0: { ...{ src: "/templates/previews/roof-damage-report-template-preview.jpg", alt: "First page of the free roof damage report template (PDF version), a blank form ready to fill in", width: 900, height: 1165 }, contain: true } },
     title: "Roof Damage Report Template: Sections, Example and Checklist",
-    metaTitle: "Roof Damage Report Template (Free, Copyable)",
-    metaDescription: "A copyable roof damage report template with the sections to include, a sample finding, a photo checklist and the mistakes that make reports hard to use.",
+    metaTitle: "Roof Damage Report Template: Free PDF and Word",
+    metaDescription: "Free roof damage report template as a PDF, fillable PDF or Word file, with a sample finding, a photo checklist and the mistakes that make reports hard to use.",
     publishedDate: "2026-10-23",
-    updatedDate: "2026-10-23",
+    updatedDate: "2026-12-21",
     externalLinks: [
       { text: "NRCA: National Roofing Contractors Association", url: "https://www.nrca.net" },
       { text: "IBHS: Insurance Institute for Business & Home Safety", url: "https://ibhs.org" },
@@ -3965,17 +3977,32 @@ const ARTICLES: Article[] = [
   },
   {
     slug: "roof-condition-report",
-    downloads: "roof-damage-report-template",
-    title: "Roof Condition Report: What It Is, What to Include and How It Differs from an Inspection Report",
-    metaTitle: "Roof Condition Report: What It Is and What to Include",
-    metaDescription: "A roof condition report records a roof's current state: material, wear, defects and photos. What to include and how it differs from an inspection report.",
+    downloads: "roof-condition-report-template",
+    socialImage: { src: "/blog/roof-condition-report/card.png", alt: "Key points from the guide: Roof Condition Report: Free Template, Sample and What to Include", width: 1200, height: 630 },
+    images: { 0: { src: "/templates/previews/roof-condition-report-template-preview.jpg", alt: "First page of the free roof condition report template (PDF version), a blank form ready to fill in", width: 900, height: 1165, contain: true } },
+    title: "Roof Condition Report: Free Template, Sample and What to Include",
+    metaTitle: "Roof Condition Report: Free Template, Sample and Checklist",
+    metaDescription: "Free roof condition report template in PDF and Word, with a filled-in sample. See what a roof report includes, how to get one, and when an insurer may ask.",
     publishedDate: "2026-11-14",
-    updatedDate: "2026-11-14",
+    updatedDate: "2026-12-21",
     externalLinks: [
       { text: "NRCA: Roofing resources", url: "https://www.nrca.net" },
     ],
     visuals: {
-      3: { type: "checklist", data: { title: "What a roof condition report usually includes", items: [
+      1: { type: "matrix", data: {
+        label: "Part of the roof (fictional sample)",
+        headers: ["Condition","What was seen","Photos"],
+        rows: [
+          { feature: "Shingles, front slope", values: ["Worn","Granule loss in line with age. No missing shingles","1 to 3"] },
+          { feature: "Shingles, rear slope", values: ["Damaged","4 shingles creased near the ridge","4 to 6"] },
+          { feature: "Pipe boots", values: ["Damaged","1 of 3 cracked on the uphill side","7, 8"] },
+          { feature: "Wall flashing", values: ["Good","No gaps or rust seen","9"] },
+          { feature: "Gutters", values: ["Worn","Granules in the rear gutter. Fasteners tight","10"] },
+          { feature: "Attic decking", values: ["Good","Dry, no stains in the area that could be reached","11, 12"] },
+          { feature: "Chimney, uphill side", values: ["Not inspected","Too steep to reach safely",""] },
+        ],
+      }},
+      2: { type: "checklist", data: { title: "What a roof report usually includes", items: [
         { text: "Property address and the date of the visit", checked: true },
         { text: "Who prepared it and how the roof was viewed (on the roof, from the ground, by drone, from the attic)", checked: true },
         { text: "Roof material, number of layers if known, and approximate age", checked: true },
@@ -3986,42 +4013,67 @@ const ARTICLES: Article[] = [
         { text: "What could not be seen, so the limits are clear", checked: true },
         { text: "Recommended next steps, kept separate from the findings", checked: true },
       ]}},
-      5: { type: "tip", data: { type: "info", title: "Say what your report covers", text: "Because the terms overlap, state at the top whether the report is a general condition snapshot, an inspection record or a damage report for a claim. It avoids confusion for the person reading it." } },
+      4: { type: "matrix", data: {
+        label: "Report",
+        headers: ["Main question it answers","Often used for"],
+        rows: [
+          { feature: "Condition report", values: ["What state is the roof in today?","Planning repairs, a sale, an insurance policy review"] },
+          { feature: "Inspection report", values: ["What did the inspector find on this visit?","Finding a problem and recommending work"] },
+          { feature: "Damage report", values: ["What did this storm or event damage?","Insurance claims"] },
+          { feature: "Measurement report", values: ["How big is the roof?","Ordering materials and pricing"] },
+        ],
+      }},
     },
     sections: [
       {
-        heading: "What a roof condition report is",
-        content: "A roof condition report is a written record of the state of a roof at a point in time. It usually covers the roof material and approximate age, the visible condition of the surface, flashing and penetrations, any defects or damage found, and photos that support each note.\n\nThere is no single required format, and the words are used loosely. Some people say condition report, some say inspection report, and some mean a roof damage report. What matters is that the report says what was looked at, when, and what was found.",
+        heading: "What is a roof condition report?",
+        content: "A roof condition report is a dated record of the state of a roof. It covers the material, the approximate age, how each part looks, any defects, and photos that show them. Many people just say roof report. A roof certification is different: it usually needs a licensed professional to sign it.\n\nThere is no single required format. A useful report says what was looked at, when, what was found and what could not be seen. The free template below follows that order.",
       },
       {
-        heading: "How it differs from an inspection report and a damage report",
-        content: "An inspection report describes what an inspector found during a visit and often ends with recommendations. A roof damage report focuses on damage tied to an event such as a hail or wind storm, usually for an insurance claim. A condition report leans toward a snapshot of overall wear, often used for planning repairs or around a sale.\n\nIn practice one document can serve more than one purpose, so say at the top which purpose yours serves. See our guides to <a href='/blog/roof-inspection-report'>writing a roof inspection report</a> and the <a href='/blog/roof-damage-report-template'>roof damage report template</a>.",
+        heading: "Sample roof condition report",
+        content: "This sample is made up. It shows the condition table for a 14-year-old asphalt shingle roof on a two-slope house, viewed from the roof and the attic on a dry day.\n\nThe summary under a table like this can be short: Overall the roof shows normal wear for its age. Two items need repair now, the cracked pipe boot and the four creased shingles. The uphill side of the chimney was not inspected.\n\nThe last row matters as much as the others. Saying what you did not see keeps the report honest and protects you later.",
       },
       {
-        heading: "Who asks for a roof condition report",
-        content: "Property owners planning repairs or a replacement, buyers and sellers during a property transaction, insurers or agents reviewing a policy, and contractors who want a record of the roof before work starts.\n\nRequirements differ by company and by area, so ask the person requesting the report what they expect. Some requesters require a licensed professional to prepare it, so check before you offer one.",
+        heading: "What is included in a roof report?",
+        content: "Start with the facts that identify the visit, then describe the roof area by area. Keep what you saw apart from what you recommend, so the reader can tell them apart too.\n\nThe checklist covers the usual items. Leave out anything you did not look at, and say so.",
       },
       {
-        heading: "What to include",
-        content: "Start with the facts that identify the visit: the address, the date and who prepared the report. Then describe the roof itself and what you saw, area by area. Keep findings and recommendations apart, so a reader can tell what was observed from what you suggest.\n\nThe checklist lists the usual items. Leave out anything you did not actually look at, and say so instead.",
+        heading: "How to get a roof report",
+        content: "If you own the home or are buying it, a roofing contractor or a home inspector can usually prepare one. Ask these questions first:\n\n1. Will you go on the roof and into the attic, or only look from the ground or by drone?\n2. Will the report include dated photos of every problem?\n3. What does it cost, and is that fee separate from any repair quote?\n4. Are you licensed for this in my state, if a license is needed?\n\nThen check with whoever asked for the report. A lender, buyer or insurer may want its own form, a recent date or a licensed professional's signature. If you hire a roofer who also sells repairs, a second opinion is reasonable before a large job.",
       },
       {
-        heading: "Photos and notes that make it credible",
-        content: "Date every photo. Take a wide shot first to show where on the roof the detail is, then a close-up of the detail itself, and name the roof area in the note. Write what you saw, not what you guess caused it, unless you can support the cause.\n\nKeep the photos and the note together by finding, so nobody has to match them up later. Our <a href='/blog/roofing-photo-documentation-checklist'>photo documentation checklist</a> covers what to photograph.",
+        heading: "Condition report vs. inspection report vs. damage report",
+        content: "The names overlap, and one document can do more than one job. The simplest fix is to say at the top what yours is for.\n\nWe have separate free templates for a <a href='/blog/roof-inspection-report'>roof inspection report</a> and a <a href='/blog/roof-damage-report-template'>roof damage report</a>.",
       },
       {
-        heading: "What a condition report does not do",
-        content: "A condition report does not decide insurance coverage, certify that a structure is sound, or guarantee how long a roof will last. Remaining-life estimates are opinions that depend on the material, the installation, the weather and maintenance.\n\nIf a report is going to a lender, buyer, insurer or court, a licensed professional may be needed, and local rules vary.",
+        heading: "Roof reports for insurance",
+        content: "Insurers ask about roofs for two different reasons. When you buy or renew a policy, the company may want to know the roof's age and condition. After a storm, a claim needs proof of what was damaged.\n\nA condition report suits the first case. For a claim, use a damage report, because it ties each finding to the date of loss. An older condition report can still help there, since it shows how the roof looked before the storm.\n\nThe report does not decide insurance coverage in either case. That depends on the policy, the cause of the damage and the carrier. See <a href='/blog/how-insurance-adjusters-determine-roof-damage'>how adjusters look at roof damage</a>.",
+      },
+      {
+        heading: "Photos that make the report believable",
+        content: "Date every photo. Take a wide shot first, so the reader knows where on the roof they are, then a close-up of the problem. Name the roof area in the note.\n\nWrite what you saw. Leave out the cause unless you can support it. Our <a href='/blog/roofing-photo-documentation-checklist'>photo documentation checklist</a> lists what to photograph.",
+      },
+      {
+        heading: "What a condition report cannot tell you",
+        content: "It does not certify that the structure is sound, and it cannot promise how long the roof will last. Remaining-life numbers are opinions that depend on the material, the installation, the weather and maintenance.\n\nIt also only covers what could be seen that day. Decking under the shingles stays hidden until the old roof comes off.",
       },
       {
         heading: "Where Supplement Snap fits",
-        content: "Supplement Snap is built for documenting findings during tear-off and insurance restoration jobs: photos, the roof area, a note by typing or voice, a description drafted by AI for you to review, and a PDF report on paid plans. It does not rate a roof's condition or estimate its remaining life, so it is not a full condition-report tool.\n\nIf your job is documenting damage for a claim, <a href='/roofing-supplement-report-example'>see the sample report</a> and the <a href='/roofing-supplement-software'>workflow page</a>.",
+        content: "Supplement Snap documents what your crew finds during tear-off and insurance restoration jobs: photos, the roof area, a typed or spoken note, a description drafted by AI for you to review, and a PDF report on paid plans. It does not rate a roof's condition or estimate its remaining life, so use the template above for a condition report.\n\nIf you are documenting damage for a claim, <a href='/roofing-supplement-report-example'>see the sample report</a> or <a href='/roofing-supplement-software'>how the software works</a>.",
       },
     ],
     faq: [
       {
         q: "What is a roof condition report?",
         a: "A written record of a roof's state at a point in time: material, approximate age, visible condition, defects and photos, with the date and the limits of what was seen.",
+      },
+      {
+        q: "What is included in a roof report?",
+        a: "The address and date, who prepared it, the roof material and approximate age, the condition of each part, every defect with a dated photo and its location, what could not be inspected, and recommended next steps.",
+      },
+      {
+        q: "How do I get a roof report?",
+        a: "Ask a roofing contractor or a home inspector. Before you book, ask whether they will go on the roof, whether photos are included and what it costs, and check whether the person requesting the report needs a licensed professional.",
       },
       {
         q: "Is a roof condition report the same as a roof inspection report?",
@@ -8560,10 +8612,11 @@ const ARTICLES: Article[] = [
 
 /* ── Inline link parser ── */
 function parseInlineLinks(str: string): React.ReactNode {
-  const parts = str.split(/(<a\s+href='[^']*'>[^<]*<\/a>)/g)
+  const parts = str.split(/(<a\s+href='[^']*'[^>]*>[^<]*<\/a>)/g)
   if (parts.length === 1) return str
   return parts.map((part, i) => {
-    const m = part.match(/<a\s+href='([^']*)'>(.*?)<\/a>/)
+    const m = part.match(/<a\s+href='([^']*)'[^>]*>(.*?)<\/a>/)
+    if (m && /^https?:/.test(m[1])) return <a key={i} href={m[1]} target="_blank" rel="noopener noreferrer" className="text-indigo-600 underline hover:text-indigo-800">{m[2]}</a>
     if (m) return <Link key={i} href={m[1]} className="text-indigo-600 underline hover:text-indigo-800">{m[2]}</Link>
     return part
   })
@@ -8582,27 +8635,27 @@ function RichContent({ text }: { text: string }) {
         if (/^\d+\.\s/.test(trimmed)) {
           const items = trimmed.split("\n").filter((l) => /^\d+\.\s/.test(l.trim()))
           return (
-            <div key={pi} className="space-y-4 my-6">
+            <ol key={pi} className="space-y-4 my-6">
               {items.map((item, ii) => {
                 const match = item.match(/^(\d+)\.\s(.*)$/)
                 if (!match) return null
                 const [, num, rest] = match
                 const colonIdx = rest.indexOf(":")
-                const hasColon = colonIdx > 0 && colonIdx < 60
+                const hasColon = colonIdx > 0 && colonIdx < 60 && !rest.slice(0, colonIdx).includes("<")
                 return (
-                  <div key={ii} className="flex items-start gap-4">
+                  <li key={ii} className="flex items-start gap-4">
                     <div className="flex h-8 w-8 flex-shrink-0 items-center justify-center rounded-lg bg-indigo-600 text-sm font-bold text-white">
                       {num}
                     </div>
                     <p className="text-base leading-relaxed text-zinc-600">
                       {hasColon ? (
-                        <><span className="font-semibold text-zinc-900">{rest.slice(0, colonIdx)}</span>{rest.slice(colonIdx)}</>
-                      ) : rest}
+                        <><span className="font-semibold text-zinc-900">{rest.slice(0, colonIdx)}</span>{parseInlineLinks(rest.slice(colonIdx))}</>
+                      ) : parseInlineLinks(rest)}
                     </p>
-                  </div>
+                  </li>
                 )
               })}
-            </div>
+            </ol>
           )
         }
 
@@ -8610,27 +8663,27 @@ function RichContent({ text }: { text: string }) {
         if (trimmed.startsWith("•")) {
           const items = trimmed.split("\n").filter((l) => l.trim().startsWith("•"))
           return (
-            <div key={pi} className="space-y-3 my-4">
+            <ul key={pi} className="space-y-3 my-4">
               {items.map((item, ii) => {
                 const content = item.replace(/^•\s*/, "").trim()
                 const colonIdx = content.indexOf(":")
-                const hasColon = colonIdx > 0 && colonIdx < 80
+                const hasColon = colonIdx > 0 && colonIdx < 80 && !content.slice(0, colonIdx).includes("<")
                 // Detect if this is a stat/money item
                 const isStat = /^\$[\d,]+/.test(content) || /^\d+[–-]\d+%/.test(content)
                 return (
-                  <div key={ii} className={`flex items-start gap-3 ${isStat ? "rounded-lg border border-zinc-100 bg-zinc-50 p-3" : ""}`}>
+                  <li key={ii} className={`flex items-start gap-3 ${isStat ? "rounded-lg border border-zinc-100 bg-zinc-50 p-3" : ""}`}>
                     <svg className="mt-1 h-4 w-4 flex-shrink-0 text-indigo-600" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
                       <path strokeLinecap="round" strokeLinejoin="round" d="M5 13l4 4L19 7" />
                     </svg>
                     <p className="text-base leading-relaxed text-zinc-600">
                       {hasColon ? (
-                        <><span className="font-semibold text-zinc-900">{content.slice(0, colonIdx)}</span>{content.slice(colonIdx)}</>
-                      ) : content}
+                        <><span className="font-semibold text-zinc-900">{content.slice(0, colonIdx)}</span>{parseInlineLinks(content.slice(colonIdx))}</>
+                      ) : parseInlineLinks(content)}
                     </p>
-                  </div>
+                  </li>
                 )
               })}
-            </div>
+            </ul>
           )
         }
 
@@ -8671,8 +8724,8 @@ function RichContent({ text }: { text: string }) {
                   return (
                     <p key={li} className="text-sm leading-relaxed text-zinc-600">
                       {hasColon ? (
-                        <><span className="font-semibold text-zinc-900">{l.slice(0, colonIdx)}</span>{l.slice(colonIdx)}</>
-                      ) : l}
+                        <><span className="font-semibold text-zinc-900">{l.slice(0, colonIdx)}</span>{parseInlineLinks(l.slice(colonIdx))}</>
+                      ) : parseInlineLinks(l)}
                     </p>
                   )
                 })}
@@ -8692,8 +8745,8 @@ function RichContent({ text }: { text: string }) {
                 return (
                   <p key={li} className="text-base leading-relaxed text-zinc-600">
                     {hasColon ? (
-                      <><span className="font-semibold text-zinc-900">{line.slice(0, ci)}</span>{line.slice(ci)}</>
-                    ) : line}
+                      <><span className="font-semibold text-zinc-900">{line.slice(0, ci)}</span>{parseInlineLinks(line.slice(ci))}</>
+                    ) : parseInlineLinks(line)}
                   </p>
                 )
               })}
@@ -8920,7 +8973,7 @@ export default async function BlogArticle({ params }: { params: Promise<{ slug: 
                     className="h-auto w-full max-w-[440px] rounded border border-zinc-200 bg-white shadow"
                     loading="lazy"
                   />
-                  <figcaption className="mt-3 text-center text-xs text-zinc-500">First page of the PDF version. The Word, Excel and fillable versions follow the same layout.</figcaption>
+                  <figcaption className="mt-3 text-center text-xs text-zinc-500">First page of the PDF version. The other versions follow the same layout.</figcaption>
                 </figure>
               ) : (
                 <div className="mt-6 overflow-hidden rounded-xl border border-zinc-200 shadow-sm">

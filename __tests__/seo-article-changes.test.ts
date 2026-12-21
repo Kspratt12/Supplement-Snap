@@ -27,7 +27,7 @@ describe("snippet rewrites", () => {
     ["xactimate-codes-for-roofing-supplements", "Xactimate Roofing Supplement List: Items, Units and Proof"],
     ["roof-tear-off-cost", "Roof Tear-Off Cost: What Drives the Price"],
     ["roofing-supplement-companies-vs-software", "Roofing Supplement Services vs. Doing It In-House"],
-    ["roof-condition-report", "Roof Condition Report: What It Is and What to Include"],
+    ["roof-condition-report", "Roof Condition Report: Free Template, Sample and Checklist"],
   ])("%s has the intended title tag within length", (slug, title) => {
     expect(field(slug, "metaTitle")).toBe(title)
     expect(title.length).toBeLessThanOrEqual(60)
