@@ -3813,7 +3813,7 @@ const ARTICLES: Article[] = [
     metaTitle: "Recoverable Depreciation on Roof Claims Explained",
     metaDescription: "ACV vs. RCV, what recoverable depreciation is, when insurers release it and what paperwork a roofing contractor needs to help the homeowner collect it.",
     publishedDate: "2026-10-23",
-    updatedDate: "2026-10-23",
+    updatedDate: "2026-12-21",
     externalLinks: [
       { text: "NAIC: Consumer insurance resources", url: "https://content.naic.org" },
       { text: "Insurance Information Institute (iii.org)", url: "https://www.iii.org" },
@@ -3843,11 +3843,11 @@ const ARTICLES: Article[] = [
       },
       {
         heading: "ACV vs. RCV in plain terms",
-        content: "Replacement cost value (RCV) is what it costs to replace the damaged roofing with similar materials. Actual cash value (ACV) is that figure reduced by depreciation, which reflects the age and wear of what was damaged.\n\nA simple example with round numbers: if replacement cost is $15,000 and the carrier applies $5,000 of depreciation, ACV is $10,000. On a policy with replacement cost coverage, the carrier may pay $10,000 up front (less the deductible) and hold $5,000 as recoverable depreciation. These numbers are illustrative only and are not typical of any particular claim.",
+        content: "Replacement cost value (RCV) is what it costs to replace the damaged roofing with similar materials. Actual cash value (ACV) is that figure reduced by depreciation, which reflects the age and wear of what was damaged.\n\nA simple example with round numbers: if replacement cost is $15,000 and the carrier applies $5,000 of depreciation, ACV is $10,000. On a policy with replacement cost coverage, the carrier may pay $10,000 up front (less the deductible) and hold $5,000 as recoverable depreciation. These numbers are illustrative only and are not typical of any particular claim.\n\nTo run your own numbers, use the free <a href='/roof-depreciation-calculator'>roof depreciation calculator</a>.",
       },
       {
         heading: "When recoverable depreciation gets paid",
-        content: "Carriers generally release recoverable depreciation after the repair or replacement is complete and they receive proof, such as the final invoice or a completion certificate. Some policies set a deadline to claim it, so the homeowner should check the time limit in the policy.\n\nSome roof schedules and older roofs are handled differently. Certain policies pay roofs at actual cash value only, and in that case nothing is held back to be recovered later. The estimate from the carrier usually shows whether depreciation is marked recoverable or non-recoverable, so that is the first place to look.",
+        content: "Carriers generally release recoverable depreciation after the repair or replacement is complete and they receive proof, such as the final invoice or a <a href='/blog/roofing-certificate-of-completion'>certificate of completion</a>. Some policies set a deadline to claim it, so the homeowner should check the time limit in the policy.\n\nSome roof schedules and older roofs are handled differently. Certain policies pay roofs at actual cash value only, and in that case nothing is held back to be recovered later. The estimate from the carrier usually shows whether depreciation is marked recoverable or non-recoverable, so that is the first place to look.",
       },
       {
         heading: "How insurers decide the depreciation amount",
@@ -3974,6 +3974,96 @@ const ARTICLES: Article[] = [
       },
     ],
     related: ["roof-shingle-matching-insurance-claim", "how-insurance-adjusters-determine-roof-damage", "hail-damage-roof-insurance-claim-documentation", "roof-leak-insurance-claim-contractor-guide", "what-is-the-25-percent-rule-for-roofing"],
+  },
+  {
+    slug: "roofing-certificate-of-completion",
+    socialImage: { src: "/blog/roofing-certificate-of-completion/card.png", alt: "Key points from the guide: Roofing Certificate of Completion: Free Template (PDF and Word)", width: 1200, height: 630 },
+    images: { 0: { src: "/templates/previews/roofing-certificate-of-completion-preview.jpg", alt: "First page of the free roofing certificate of completion (PDF version), a blank form ready to fill in", width: 900, height: 1165, contain: true } },
+    title: "Roofing Certificate of Completion: Free Template (PDF and Word)",
+    metaTitle: "Roofing Certificate of Completion: Free Template",
+    metaDescription: "Free roofing certificate of completion in PDF, fillable PDF and Word. See what to include, wording you can copy, who signs it and when the insurer needs it.",
+    publishedDate: "2026-12-21",
+    updatedDate: "2026-12-21",
+    downloads: "roofing-certificate-of-completion",
+    midCtaAfter: 2,
+    midCtaTitle: "Keep the proof while the roof is open.",
+    midCtaBody: "Supplement Snap keeps your crew's photos and notes together by finding, so you have a clear record when the carrier asks. Your first project is free.",
+    visuals: {
+      1: { type: "checklist", data: { title: "What a roofing completion certificate includes", items: [
+        { text: "Property address and the owner's name", checked: true },
+        { text: "Contractor name, phone and license number if your state requires one", checked: true },
+        { text: "Contract or invoice number, and the claim number on an insurance job", checked: true },
+        { text: "Start date and completion date", checked: true },
+        { text: "A short list of the work that was done, including approved supplements", checked: true },
+        { text: "Permit number and final inspection date, if a permit was needed", checked: true },
+        { text: "Anything still to be finished, with a date", checked: true },
+        { text: "Warranty start dates for workmanship and materials", checked: true },
+        { text: "Signatures from the contractor and the owner, with dates", checked: true },
+      ]}},
+      5: { type: "matrix", data: {
+        label: "Document",
+        headers: ["What it says", "Who usually signs"],
+        rows: [
+          { feature: "Completion certificate", values: ["The work in the contract is finished", "Contractor and owner"] },
+          { feature: "Final inspection", values: ["The work passed the local permit inspection", "The building department"] },
+          { feature: "Lien waiver", values: ["The contractor gives up lien rights for the amount paid", "Contractor or supplier"] },
+          { feature: "Roof certification", values: ["An opinion on the roof's condition, often for a sale", "A qualified inspector or roofer"] },
+        ],
+      }},
+    },
+    sections: [
+      {
+        heading: "What is a roofing certificate of completion?",
+        content: "A roofing certificate of completion is a signed page that says the roof work is finished. The contractor lists what was done and when. The owner signs to confirm the work was completed as agreed.\n\nIt closes out the job for everyone. The contractor has a record for the final invoice, the owner has a date for the warranty file, and the insurance company has proof that the repair happened.\n\nThe free template below fits on one or two pages. Some carriers and lenders use their own form, so ask before the last day on site.",
+      },
+      {
+        heading: "What to include on the certificate",
+        content: "Keep it short and specific. Someone who never saw the roof should be able to match the certificate to the contract, the invoice and the claim.",
+      },
+      {
+        heading: "Certificate of completion wording you can copy",
+        content: "Use this as a starting point and change it to match your contract:\n\nThe contractor states that the roofing work listed above, under contract number ______ dated ______, was completed on ______ at the property address shown. The owner confirms that the work listed has been completed and that the site was cleaned up, except for the items listed under Work still to be done. Signing this form does not waive any warranty or any claim for defects found later.\n\nThe last sentence matters to owners. Without something like it, people worry that signing gives up their right to call you back.",
+      },
+      {
+        heading: "When the insurance company asks for it",
+        content: "On a replacement cost claim, the carrier often pays part of the money first and holds back the depreciation until the work is done. It then asks for proof, such as the final invoice, photos and a completion certificate.\n\n1. Finish the work and take photos of every slope.\n2. Have the owner sign and date the certificate.\n3. Check that the invoice, the certificate and the carrier's approved scope list the same work.\n4. Send them together with the claim number on each page.\n5. Note the date you sent it, and follow up.\n\nTo see how much may be held back, use the <a href='/roof-depreciation-calculator'>roof depreciation calculator</a>. The full process is in our guide to <a href='/blog/recoverable-depreciation-roof-claims'>recoverable depreciation on roof claims</a>.",
+      },
+      {
+        heading: "When the owner should sign, and when to wait",
+        content: "Owners should sign after they have walked the property, seen the photos and received the final invoice. If something small is left, write it on the form with a date instead of leaving it to memory.\n\nWait if the crew has not finished, if a required inspection has not passed, or if the form says more was done than you can see. A contractor should never ask for a signature before the work is complete, and nobody should sign a blank or undated form.",
+      },
+      {
+        heading: "Completion certificate vs. inspection, lien waiver and roof certification",
+        content: "These four get mixed up because they often arrive in the same week. Each one proves something different, so one does not replace another.",
+      },
+      {
+        heading: "Where Supplement Snap fits",
+        content: "Supplement Snap is for the part before this form: documenting what your crew finds during tear-off. It keeps photos and notes by finding and drafts a report for you to review. PDF reports and email are on paid plans. It does not create or sign completion certificates, so use the free template above for that.\n\n<a href='/roofing-supplement-software'>See how it works</a>, or open the <a href='/roofing-supplement-report-example'>sample report</a>.",
+      },
+    ],
+    faq: [
+      {
+        q: "Is a certificate of completion required for a roof?",
+        a: "It depends on the contract, the lender, the insurer and local rules. Many jobs finish without one, but a carrier may ask for it before it releases recoverable depreciation.",
+      },
+      {
+        q: "Who signs a roofing certificate of completion?",
+        a: "Usually the contractor and the property owner, each with a date. Some carriers and lenders have their own form and may want other signatures.",
+      },
+      {
+        q: "Does signing a completion certificate void my warranty?",
+        a: "It should not, but read the wording. A fair form says that signing does not waive the warranty or claims for defects found later. Ask for that sentence if it is missing.",
+      },
+      {
+        q: "Is it the same as a final permit inspection?",
+        a: "No. The certificate is between the contractor and the owner. The final inspection is done by the local building department when a permit was required.",
+      },
+      {
+        q: "Can I use this template for an insurance claim?",
+        a: "Yes, as a starting point. Add the claim number and ask the carrier whether it needs its own form. The carrier decides whether the proof is enough.",
+      },
+    ],
+    related: ["recoverable-depreciation-roof-claims", "roof-condition-report", "roofing-permit-fees-insurance-claim", "supplemental-roofing-estimate-explained"],
   },
   {
     slug: "roof-condition-report",

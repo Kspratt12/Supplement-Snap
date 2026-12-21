@@ -99,6 +99,19 @@ export const TEMPLATES: Template[] = [
     ],
   },
   {
+    id: "roofing-certificate-of-completion",
+    title: "Roofing certificate of completion",
+    description: "Job and claim details, the work completed, permit and inspection, anything still to be done, warranty dates and signatures for the contractor and owner.",
+    guideHref: "/blog/roofing-certificate-of-completion",
+    guideLabel: "What to include and who signs",
+    preview: { src: "/templates/previews/roofing-certificate-of-completion-preview.jpg", alt: "First page of the free roofing certificate of completion (PDF version), a blank form ready to fill in", width: 900, height: 1165 },
+    files: [
+      { format: "PDF", href: "/downloads/roofing-certificate-of-completion.pdf", note: "Print and fill in by hand" },
+      { format: "Fillable PDF", href: "/downloads/roofing-certificate-of-completion-fillable.pdf", note: "Type into it on screen, then save or print" },
+      { format: "Word", href: "/downloads/roofing-certificate-of-completion.docx", note: "Edit on your computer" },
+    ],
+  },
+  {
     id: "roof-repair-estimate-template",
     title: "Roof repair estimate template",
     description: "For a limited repair rather than a full replacement: the problem, the repair scope, line items, what could change the price, terms and a signature line.",
