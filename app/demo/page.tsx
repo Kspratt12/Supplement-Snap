@@ -7,25 +7,12 @@ const CALENDLY_URL = "https://calendly.com/kelvin-sprattenterprise/30min"
 
 export default function DemoPage() {
   useEffect(() => {
-    // The Calendly widget is ~3 MB. Load it on first interaction (or after 3s)
-    // so it does not compete with the page's own first paint.
-    let script: HTMLScriptElement | null = null
-    const events = ["pointerdown", "scroll", "keydown", "touchstart"] as const
-    const load = () => {
-      if (script) return
-      events.forEach((e) => window.removeEventListener(e, load))
-      script = document.createElement("script")
-      script.src = "https://assets.calendly.com/assets/external/widget.js"
-      script.async = true
-      document.body.appendChild(script)
-    }
-    events.forEach((e) => window.addEventListener(e, load, { passive: true, once: true }))
-    const timer = window.setTimeout(load, 3000)
-    return () => {
-      window.clearTimeout(timer)
-      events.forEach((e) => window.removeEventListener(e, load))
-      if (script && script.parentNode) script.parentNode.removeChild(script)
-    }
+    // Booking a time is the whole point of this page, so load the calendar right away.
+    const script = document.createElement("script")
+    script.src = "https://assets.calendly.com/assets/external/widget.js"
+    script.async = true
+    document.body.appendChild(script)
+    return () => script.remove()
   }, [])
 
   return (
@@ -96,9 +83,21 @@ export default function DemoPage() {
 
           {/* Right: Calendly embed */}
           <div className="lg:col-span-2">
-            <div className="rounded-xl border border-zinc-200 bg-white shadow-sm overflow-hidden">
+            <div className="rounded-xl border border-zinc-200 bg-white shadow-sm overflow-hidden relative">
+              {/* Sits behind the calendar: covered once it loads, still usable if it is slow or blocked */}
+              <div className="absolute inset-0 flex flex-col items-center justify-center gap-3 px-6 text-center">
+                <p className="text-sm text-zinc-500">Loading available times…</p>
+                <a
+                  href={CALENDLY_URL}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="inline-flex min-h-[44px] items-center text-sm font-semibold text-indigo-600 hover:text-indigo-500"
+                >
+                  Not loading? Open the booking page
+                </a>
+              </div>
               <div
-                className="calendly-inline-widget"
+                className="calendly-inline-widget relative"
                 data-url={`${CALENDLY_URL}?hide_gdpr_banner=1&background_color=ffffff&text_color=27272a&primary_color=4f46e5`}
                 style={{ minWidth: "320px", height: "660px" }}
               />
